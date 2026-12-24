@@ -19,6 +19,8 @@ def save():
     tmp.replace(out)
 now=datetime.now(timezone.utc)
 aliases={"Anton Silayev":["Anton Silaev"],"Benjamin Kindel":["Ben Kindel"],"Gabriel Perreault":["Gabe Perreault"],"Yegor Surin":["Egor Surin"],"Michael Brandsegg-Nygård":["Michael Brandsegg-Nygard"]}
+aliases["Tij Iginla"]=[]
+birth_overrides={("Tij Iginla","2006-08-01"):"2006-08-04"} # Verified by Hockey Canada, IIHF and NHLPA
 processed=0
 for p in sorted(players, key=lambda p: (0 if p['name'] in aliases and cache.get(str(p['source_order']),{}).get('status')!='matched' else 1, cache.get(str(p['source_order']),{}).get('checked_at',''))):
     key=str(p["source_order"])
@@ -41,12 +43,13 @@ for p in sorted(players, key=lambda p: (0 if p['name'] in aliases and cache.get(
             d=get(f"https://api-web.nhle.com/v1/player/{i}/landing")
             name=d.get("firstName",{}).get("default","")+" "+d.get("lastName",{}).get("default","")
             if norm(name) not in {norm(n) for n in [p["name"]]+aliases.get(p["name"],[])}: continue
-            if not p.get("birth_date") or d.get("birthDate")!=p["birth_date"]: continue
+            expected_birth=birth_overrides.get((p["name"],p.get("birth_date")),p.get("birth_date"))
+            if not expected_birth or d.get("birthDate")!=expected_birth: continue
             matches.append(d)
         base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat(),"alias_checked":p["name"] in aliases}
         if len(matches)==1:
             d=matches[0]
-            cache[key]={**base,"status":"matched","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
+            cache[key]={**base,"status":"matched","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"shoots_catches":d.get("shootsCatches"),"draft_details":d.get("draftDetails"),"current_team_id":d.get("currentTeamId"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
         else:
             cache[key]={**base,"status":"review" if ids else "not_found","candidate_ids":ids}
         save()
