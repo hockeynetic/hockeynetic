@@ -13,7 +13,7 @@ for p in source:
     status=d.get("status","pending")
     counts[status]+=1
     if status!="matched":
-        if status!="pending": review.append({"name":p["name"],"status":status,"candidate_ids":d.get("candidate_ids",[])})
+        if status!="pending": review.append({"name":p["name"],"status":status,"candidate_ids":d.get("candidate_ids",[]),"candidate_details":d.get("candidate_details",[]),"source_birth_date":p.get("birth_date"),"source_draft":p.get("draft"),"source_team":p.get("team")})
         continue
     rows=d.get("season_totals") or []
     leagues.update({r["leagueAbbrev"] for r in rows if r.get("leagueAbbrev")})
