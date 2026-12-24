@@ -19,7 +19,7 @@ def save():
     tmp.replace(out)
 now=datetime.now(timezone.utc)
 processed=0
-for p in players:
+for p in sorted(players, key=lambda p: cache.get(str(p['source_order']),{}).get('checked_at','')):
     key=str(p["source_order"])
     old=cache.get(key,{})
     if old.get("name")!=p["name"] or old.get("source_birth_date")!=p.get("birth_date"):
