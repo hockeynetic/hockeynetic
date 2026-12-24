@@ -51,12 +51,16 @@ for p in sorted(players, key=lambda p: (0 if (p['name'] in aliases or (p['name']
             if norm(name) not in {norm(n) for n in [p["name"]]+aliases.get(p["name"],[])}: continue
             expected_birth=birth_overrides.get((p["name"],p.get("birth_date")),p.get("birth_date"))
             candidates.append({"nhl_id":d.get("playerId"),"name":name,"birth_date":d.get("birthDate"),"draft_details":d.get("draftDetails"),"position":d.get("position")})
-            if not expected_birth or d.get("birthDate")!=expected_birth: continue
+            if expected_birth:
+                if d.get("birthDate")!=expected_birth: continue
+            else:
+                positions=re.split(r"[,/\s]+",str(p.get("position") or "").replace("LW","L").replace("RW","R"))
+                if not d.get("birthDate") or norm(name)!=norm(p["name"]) or not p.get("team") or (d.get("draftDetails") or {}).get("teamAbbrev")!=p["team"] or d.get("position") not in positions: continue
             matches.append(d)
         base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat(),"alias_checked":p["name"] in aliases or verified is not None}
         if len(matches)==1:
             d=matches[0]
-            cache[key]={**base,"status":"matched","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"shoots_catches":d.get("shootsCatches"),"draft_details":d.get("draftDetails"),"current_team_id":d.get("currentTeamId"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
+            cache[key]={**base,"status":"matched","identity_method":"name_birth_date" if p.get("birth_date") else "name_draft_team_position","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"shoots_catches":d.get("shootsCatches"),"draft_details":d.get("draftDetails"),"current_team_id":d.get("currentTeamId"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
         else:
             cache[key]={**base,"status":"review" if ids else "not_found","candidate_ids":ids,"candidate_details":candidates}
         save()
