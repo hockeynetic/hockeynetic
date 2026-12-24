@@ -6,28 +6,31 @@ on:
       - '.github/workflows/enrich-nhl.yml'
   workflow_dispatch:
   schedule:
-    - cron: '17 */2 * * *'
+    - cron: '17 * * * *'
 permissions:
   contents: write
 concurrency:
   group: nhl-profile-enrichment
-  cancel-in-progress: false
+  queue: max
 jobs:
   enrich:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python scripts/enrich_nhl.py
-      - name: Commit generated profiles only
+      - run: python scripts/audit_coverage.py
+      - name: Commit generated profiles and audit
         run: |
           git config user.name "hockeynetic-bot"
           git config user.email "hockeynetic-bot@users.noreply.github.com"
           if test -f data/nhl-profiles.json; then
-            git add data/nhl-profiles.json
+            git add data/nhl-profiles.json data/coverage-audit.json
             if ! git diff --cached --quiet; then
               git commit -m "Refresh NHL profiles"
               git pull --rebase
