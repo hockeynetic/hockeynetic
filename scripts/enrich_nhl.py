@@ -23,14 +23,14 @@ aliases["Matthew Savoie"]=["Matt Savoie"]
 aliases["Adam Novotný"]=["Adam Novotny"]
 aliases["Tij Iginla"]=[]
 birth_overrides={("Tij Iginla","2006-08-01"):"2006-08-04"} # Verified by Hockey Canada, IIHF and NHLPA
-verified_ids={("Matthew Savoie","2004-01-01"):8483512,("Michael Brandsegg-Nygård","2005-10-05"):8484794,("Tij Iginla","2006-08-04"):8484795}
+verified_ids={("Beckett Hamilton","2008-03-28"):8486044,("Tinus Luc Koblar","2007-07-21"):8485564,("Matthew Savoie","2004-01-01"):8483512,("Michael Brandsegg-Nygård","2005-10-05"):8484794,("Tij Iginla","2006-08-04"):8484795}
 processed=0
-for p in sorted(players, key=lambda p: (0 if p['name'] in aliases and cache.get(str(p['source_order']),{}).get('status')!='matched' else 1, cache.get(str(p['source_order']),{}).get('checked_at',''))):
+for p in sorted(players, key=lambda p: (0 if (p['name'] in aliases or (p['name'],p.get('birth_date')) in verified_ids) and cache.get(str(p['source_order']),{}).get('status')!='matched' else 1, cache.get(str(p['source_order']),{}).get('checked_at',''))):
     key=str(p["source_order"])
     old=cache.get(key,{})
     if old.get("name")!=p["name"] or old.get("source_birth_date")!=p.get("birth_date"):
         old={}
-    if old.get("checked_at","")[:10]==now.date().isoformat() and not (old.get("status")!="matched" and ((p["name"],p.get("birth_date")) in verified_ids or (p["name"] in aliases and not old.get("alias_checked")))): continue
+    if old.get("checked_at","")[:10]==now.date().isoformat() and not (old.get("status")!="matched" and not old.get("alias_checked") and ((p["name"],p.get("birth_date")) in verified_ids or p["name"] in aliases)): continue
     if processed>=100: break
     processed+=1
     try:
@@ -50,7 +50,7 @@ for p in sorted(players, key=lambda p: (0 if p['name'] in aliases and cache.get(
             expected_birth=birth_overrides.get((p["name"],p.get("birth_date")),p.get("birth_date"))
             if not expected_birth or d.get("birthDate")!=expected_birth: continue
             matches.append(d)
-        base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat(),"alias_checked":p["name"] in aliases}
+        base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat(),"alias_checked":p["name"] in aliases or verified is not None}
         if len(matches)==1:
             d=matches[0]
             cache[key]={**base,"status":"matched","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"shoots_catches":d.get("shootsCatches"),"draft_details":d.get("draftDetails"),"current_team_id":d.get("currentTeamId"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
