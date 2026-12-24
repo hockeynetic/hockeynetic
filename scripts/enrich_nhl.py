@@ -19,9 +19,11 @@ def save():
     tmp.replace(out)
 now=datetime.now(timezone.utc)
 aliases={"Anton Silayev":["Anton Silaev"],"Benjamin Kindel":["Ben Kindel"],"Gabriel Perreault":["Gabe Perreault"],"Yegor Surin":["Egor Surin"],"Michael Brandsegg-Nygård":["Michael Brandsegg-Nygard"]}
+aliases["Matthew Savoie"]=["Matt Savoie"]
+aliases["Adam Novotný"]=["Adam Novotny"]
 aliases["Tij Iginla"]=[]
 birth_overrides={("Tij Iginla","2006-08-01"):"2006-08-04"} # Verified by Hockey Canada, IIHF and NHLPA
-verified_ids={("Michael Brandsegg-Nygård","2005-10-05"):8484794,("Tij Iginla","2006-08-04"):8484795}
+verified_ids={("Matthew Savoie","2004-01-01"):8483512,("Michael Brandsegg-Nygård","2005-10-05"):8484794,("Tij Iginla","2006-08-04"):8484795}
 processed=0
 for p in sorted(players, key=lambda p: (0 if p['name'] in aliases and cache.get(str(p['source_order']),{}).get('status')!='matched' else 1, cache.get(str(p['source_order']),{}).get('checked_at',''))):
     key=str(p["source_order"])
