@@ -18,28 +18,32 @@ def save():
     tmp.write_text(json.dumps({"source":"NHL public web endpoints","players":cache},ensure_ascii=False,indent=2)+"\n")
     tmp.replace(out)
 now=datetime.now(timezone.utc)
+aliases={"Anton Silayev":["Anton Silaev"],"Benjamin Kindel":["Ben Kindel"],"Gabriel Perreault":["Gabe Perreault"],"Yegor Surin":["Egor Surin"],"Michael Brandsegg-Nygård":["Michael Brandsegg-Nygard"]}
 processed=0
-for p in sorted(players, key=lambda p: cache.get(str(p['source_order']),{}).get('checked_at','')):
+for p in sorted(players, key=lambda p: (0 if p['name'] in aliases and cache.get(str(p['source_order']),{}).get('status')!='matched' else 1, cache.get(str(p['source_order']),{}).get('checked_at',''))):
     key=str(p["source_order"])
     old=cache.get(key,{})
     if old.get("name")!=p["name"] or old.get("source_birth_date")!=p.get("birth_date"):
         old={}
-    if old.get("checked_at","")[:10]==now.date().isoformat(): continue
+    if old.get("checked_at","")[:10]==now.date().isoformat() and not (p["name"] in aliases and old.get("status")!="matched" and not old.get("alias_checked")): continue
     if processed>=100: break
     processed+=1
     try:
         ids=[old["nhl_id"]] if old.get("nhl_id") else []
         if not ids:
-            hits=get("https://search.d3.nhle.com/api/v1/search/player?"+urlencode({"culture":"en-us","limit":20,"q":p["name"]}))
-            ids=list(dict.fromkeys(h["playerId"] for h in hits if norm(h.get("name"))==norm(p["name"])))
+            hits=[]
+            names=[p["name"]]+aliases.get(p["name"],[])
+            for query in names:
+                hits.extend(get("https://search.d3.nhle.com/api/v1/search/player?"+urlencode({"culture":"en-us","limit":20,"q":query})))
+            ids=list(dict.fromkeys(h["playerId"] for h in hits if norm(h.get("name")) in {norm(n) for n in names}))
         matches=[]
         for i in ids:
             d=get(f"https://api-web.nhle.com/v1/player/{i}/landing")
             name=d.get("firstName",{}).get("default","")+" "+d.get("lastName",{}).get("default","")
-            if norm(name)!=norm(p["name"]): continue
+            if norm(name) not in {norm(n) for n in [p["name"]]+aliases.get(p["name"],[])}: continue
             if not p.get("birth_date") or d.get("birthDate")!=p["birth_date"]: continue
             matches.append(d)
-        base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat()}
+        base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat(),"alias_checked":p["name"] in aliases}
         if len(matches)==1:
             d=matches[0]
             cache[key]={**base,"status":"matched","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
