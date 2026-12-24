@@ -22,6 +22,7 @@ aliases={"Anton Silayev":["Anton Silaev"],"Benjamin Kindel":["Ben Kindel"],"Gabr
 aliases["Matthew Savoie"]=["Matt Savoie"]
 aliases["Adam Novotný"]=["Adam Novotny"]
 aliases["Tij Iginla"]=[]
+aliases.update({"L.J. Mooney":["LJ Mooney"],"William Zellers":["Will Zellers"],"Haoxi Wang":["Simon Wang"],"Cameron Lund":["Cam Lund"],"Oscar Fisker Mølgaard":["Oscar Fisker Molgaard"],"Felix Unger Sorum":["Felix Unger Sörum"],"Lenni Hameenaho":["Lenni Hämeenaho"],"Dmitri Buchelnikov":["Dmitry Buchelnikov"]})
 birth_overrides={("Tij Iginla","2006-08-01"):"2006-08-04"} # Verified by Hockey Canada, IIHF and NHLPA
 verified_ids={("Beckett Hamilton","2008-03-28"):8486044,("Tinus Luc Koblar","2007-07-21"):8485564,("Matthew Savoie","2004-01-01"):8483512,("Michael Brandsegg-Nygård","2005-10-05"):8484794,("Tij Iginla","2006-08-04"):8484795}
 processed=0
