@@ -22,7 +22,13 @@ jobs:
           for line in pathlib.Path('/tmp/draft.txt').read_text().splitlines():
               cols=re.split(r'\s{2,}',line.strip())
               if not cols or cols[0] not in ('NA','ITL'): continue
-              if len(cols)<11: raise ValueError(line)
+              if len(cols)<11:
+                  fixes={'AAS':'MAXIMILLIAM VATN','GRUNDMANIS':'LEONARDS ALEKSANDRS','GULBRANDSEN':'JONAS FROSTESTAD','KONRADS':'KASPARS GABRIELS'}
+                  if cols[2] in fixes: cols.insert(3,fixes[cols[2]])
+                  elif cols[2]=='KIREYEV': cols[-1:]=['SKA-ACADEMY ST. PETERSBURG','RUSSIA-JR.']
+                  elif cols[2]=='MARTINEK': cols.append('CZECHIA-JR. U18')
+                  elif cols[2]=='NIKONOV': cols.insert(9,'RED MACHINE KRASNOGORSK JR.')
+                  else: raise ValueError(line)
               region,grade,last,first,dob,pos,shoots,height,weight,club,league,*college=cols
               rows.append(dict(name=(first+' '+last.rstrip('*')).title(),birth_date=datetime.datetime.strptime(dob,'%d-%b-%y').date().isoformat(),position=pos,shoots=shoots,height=height,weight_lb=int(weight),current_club=club,current_league=league,college=' '.join(college),central_scouting=grade,scouting_region=region,eligibility_year=2027,draft='',source='NHL Central Scouting 2026-10-26'))
           assert len(rows)==433,len(rows)
