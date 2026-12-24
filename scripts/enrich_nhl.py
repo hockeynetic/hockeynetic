@@ -44,11 +44,13 @@ for p in sorted(players, key=lambda p: (0 if (p['name'] in aliases or (p['name']
                 hits.extend(get("https://search.d3.nhle.com/api/v1/search/player?"+urlencode({"culture":"en-us","limit":20,"q":query})))
             ids=list(dict.fromkeys(h["playerId"] for h in hits if norm(h.get("name")) in {norm(n) for n in names}))
         matches=[]
+        candidates=[]
         for i in ids:
             d=get(f"https://api-web.nhle.com/v1/player/{i}/landing")
             name=d.get("firstName",{}).get("default","")+" "+d.get("lastName",{}).get("default","")
             if norm(name) not in {norm(n) for n in [p["name"]]+aliases.get(p["name"],[])}: continue
             expected_birth=birth_overrides.get((p["name"],p.get("birth_date")),p.get("birth_date"))
+            candidates.append({"nhl_id":d.get("playerId"),"name":name,"birth_date":d.get("birthDate"),"draft_details":d.get("draftDetails"),"position":d.get("position")})
             if not expected_birth or d.get("birthDate")!=expected_birth: continue
             matches.append(d)
         base={"name":p["name"],"source_birth_date":p.get("birth_date"),"checked_at":now.isoformat(),"alias_checked":p["name"] in aliases or verified is not None}
@@ -56,7 +58,7 @@ for p in sorted(players, key=lambda p: (0 if (p['name'] in aliases or (p['name']
             d=matches[0]
             cache[key]={**base,"status":"matched","nhl_id":d["playerId"],"birth_date":d.get("birthDate"),"birth_country":d.get("birthCountry"),"nhl_team":d.get("currentTeamAbbrev"),"position":d.get("position"),"shoots_catches":d.get("shootsCatches"),"draft_details":d.get("draftDetails"),"current_team_id":d.get("currentTeamId"),"height_in":d.get("heightInInches"),"weight_lb":d.get("weightInPounds"),"headshot_url":d.get("headshot"),"featured_stats":d.get("featuredStats"),"season_totals":d.get("seasonTotals")}
         else:
-            cache[key]={**base,"status":"review" if ids else "not_found","candidate_ids":ids}
+            cache[key]={**base,"status":"review" if ids else "not_found","candidate_ids":ids,"candidate_details":candidates}
         save()
     except Exception as e:
         print(p["name"],type(e).__name__,str(e)[:200])
