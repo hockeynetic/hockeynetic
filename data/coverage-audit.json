@@ -1,0 +1,2173 @@
+{
+  "total": 1494,
+  "identity_status": {
+    "matched": 387,
+    "pending": 1026,
+    "not_found": 12,
+    "review": 69
+  },
+  "historical_leagues": {
+    "AHL": 205,
+    "WJC-18": 202,
+    "Hlinka Gretzky Cup": 176,
+    "WJC-20": 175,
+    "NHL": 137,
+    "WHC-17": 130,
+    "NCAA": 127,
+    "OHL": 98,
+    "USHL": 96,
+    "Brick Invitational": 94,
+    "QC Int PW": 88,
+    "WSI U12": 86,
+    "WSI U15": 79,
+    "WHL": 79,
+    "WSI U13": 63,
+    "J20 Nationell": 61,
+    "J18 Region": 58,
+    "SHL": 55,
+    "NTDP": 52,
+    "J18 Nationell": 50,
+    "U16 Div.1": 47,
+    "USA-S15": 46,
+    "Prospects Challenge": 44,
+    "CSSHL U15": 43,
+    "TV-Pucken": 43,
+    "WJAC-19": 42,
+    "Memorial Cup": 41,
+    "YOG": 40,
+    "WSI U14": 40,
+    "CSSHL U18": 39,
+    "U16 SM": 39,
+    "Champions HL": 38,
+    "HockeyAllsvenskan": 38,
+    "WC": 32,
+    "14U AAA": 31,
+    "OHL Cup": 31,
+    "15U AAA": 31,
+    "Russia U16": 29,
+    "U18 SM-sarja": 28,
+    "U16 SM-sarja": 28,
+    "MHL": 27,
+    "U20 SM-sarja": 27,
+    "QMJHL": 27,
+    "Russia U17": 26,
+    "U16 Region": 26,
+    "CSSHL U16": 25,
+    "USA-S17": 25,
+    "KHL": 24,
+    "GTHL U16": 24,
+    "Liiga": 23,
+    "CWG": 22,
+    "16U AAA": 21,
+    "U20 Nationell": 20,
+    "USA-S16": 19,
+    "VHL": 17,
+    "Russia U18": 17,
+    "Czechia U17": 17,
+    "EHT": 16,
+    "MNBEL 14U": 16,
+    "USHS-Prep": 14,
+    "EYOF": 14,
+    "Alberta Cup": 14,
+    "USHS-MN": 14,
+    "Czechia U20": 14,
+    "John Reid Memorial": 13,
+    "WHL Cup": 13,
+    "MNHP": 13,
+    "QBAAA": 13,
+    "International": 12,
+    "J18 Elit": 12,
+    "U16 Elit": 12,
+    "U16 AAA": 12,
+    "OJHL": 12,
+    "AMBHL": 12,
+    "SAAHL U15": 11,
+    "SMAAAHL": 11,
+    "ODM": 11,
+    "GOJHL": 11,
+    "MMCR": 11,
+    "ECHL": 11,
+    "PHC": 10,
+    "HPHL 14U": 10,
+    "WYC U15": 10,
+    "Czechia U16": 10,
+    "Slovakia U18": 10,
+    "CSSHL U17": 10,
+    "Slovakia U20": 10,
+    "WJC-18 D1A": 10,
+    "Slovakia": 10,
+    "Czechia": 10,
+    "J18 Div.1": 10,
+    "J18 Allsvenskan": 10,
+    "OGQ": 9,
+    "Slovakia U16": 9,
+    "U16 Div.2": 9,
+    "NEPACK 15U": 9,
+    "CSSHL U15 AAA": 9,
+    "ALLIANCE U16": 9,
+    "Slovakia2": 9,
+    "WJC-20 D1A": 9,
+    "HEO U15": 9,
+    "HPHL 13U": 8,
+    "J18 Div.2": 8,
+    "BCHL": 8,
+    "Circle K Classic": 8,
+    "HPHL 15U": 8,
+    "Svenska Cupen U20": 8,
+    "GTHL U15": 8,
+    "HEO U18": 8,
+    "HEO U14": 8,
+    "AEHL U18": 8,
+    "AJHL": 8,
+    "Mestis": 8,
+    "OG": 7,
+    "SCTA U16": 7,
+    "T1EHL 16U": 7,
+    "UMHSEHL": 7,
+    "US 15U Nationals": 7,
+    "SCTA U15": 6,
+    "AEHL U15": 6,
+    "U18 Region": 6,
+    "QM18AAA": 6,
+    "U20-Elit": 6,
+    "NL": 6,
+    "U17-Elit": 6,
+    "MNHP-14": 6,
+    "WAAA U15": 6,
+    "ALLIANCE U15": 6,
+    "AYHL 16U": 5,
+    "ETAHL U15": 5,
+    "U15 AAA": 5,
+    "QM15AAA E": 5,
+    "U18 Mestis": 5,
+    "MU18HL": 5,
+    "Norway U16": 5,
+    "Norway U18": 5,
+    "QMAAA": 5,
+    "Czechia2": 5,
+    "AMMHL": 5,
+    "NEPACK 14U": 5,
+    "QBAAA R": 5,
+    "Spengler Cup": 5,
+    "QMEAA": 5,
+    "T1EHL 14U": 4,
+    "AYHL 14U": 4,
+    "HPHL 16U": 4,
+    "ETAHL U14": 4,
+    "MNHP 14U": 4,
+    "QM17E": 4,
+    "U16 Mestis": 4,
+    "MNHP-15": 4,
+    "14U AA": 4,
+    "NEPACK 16U": 4,
+    "WAAA U14": 4,
+    "Norway U20": 4,
+    "US 14U Nationals": 4,
+    "U18 AAA": 4,
+    "Division 2": 4,
+    "HCBAA": 4,
+    "DHL Cup": 4,
+    "J20 Div.1": 4,
+    "ETAHL U16": 4,
+    "EBJL": 3,
+    "U20 SM-liiga": 3,
+    "International-Jr": 3,
+    "13U AAA": 3,
+    "NAPHL 14U": 3,
+    "Belarus Vysshaya": 3,
+    "Latvia U17": 3,
+    "DEL": 3,
+    "Top Novizen": 3,
+    "Mini Top": 3,
+    "JPL-Pro": 3,
+    "Norway": 3,
+    "QM15AAA R": 3,
+    "US 16U Nationals": 3,
+    "CAHS": 3,
+    "OMHA U16": 3,
+    "OGC-16": 3,
+    "Slovakia U18 2": 3,
+    "U15-Elit": 3,
+    "ALLIANCE U14": 3,
+    "NAPHL 16U": 3,
+    "LHPS M15 Majeur": 3,
+    "18U AAA": 3,
+    "AMHL": 3,
+    "U18 Nationell": 3,
+    "Continental Cup": 3,
+    "BEAST 15U": 3,
+    "BEAST 16U": 2,
+    "Czechia U19": 2,
+    "AYHL 13U": 2,
+    "MNBEL 15U": 2,
+    "15U AA": 2,
+    "U18 NCC": 2,
+    "U20 Mestis": 2,
+    "Mini A": 2,
+    "SL": 2,
+    "WJC-18 D1B": 2,
+    "NMHL": 2,
+    "WAAA U17": 2,
+    "MJHL": 2,
+    "SCTA U14": 2,
+    "Novizen Elite": 2,
+    "Top Mini": 2,
+    "Austria2": 2,
+    "AlpsHL": 2,
+    "CSSHLV U15": 2,
+    "NAHL U18": 2,
+    "Macs Tournament": 2,
+    "ACC-U14": 2,
+    "ACC-U15": 2,
+    "Czechia U17 2": 2,
+    "CCHL": 2,
+    "Czechia U20 3": 2,
+    "WSI U13 AAA": 2,
+    "WSI U14 AAA": 2,
+    "ETAHL U18": 2,
+    "BCEHL U15": 2,
+    "QGC-16": 2,
+    "NCDC": 2,
+    "BCEHL U17": 2,
+    "MNBEL 13U": 2,
+    "WYC U16": 2,
+    "U15-Top": 2,
+    "Latvia2": 2,
+    "Latvia": 2,
+    "4 Nations": 1,
+    "EHF 18U Elite": 1,
+    "BC Zone U15": 1,
+    "T1EHL 15U": 1,
+    "NAHL": 1,
+    "MNHP 15O": 1,
+    "NAT1HL 15U": 1,
+    "U20 Suomi-sarja": 1,
+    "U19 Suomi-sarja": 1,
+    "Norway U21": 1,
+    "NBU15AAAHL": 1,
+    "NWAHL 18U": 1,
+    "AYHL 15U": 1,
+    "Czech U17": 1,
+    "USHS-MI": 1,
+    "U21-Elit": 1,
+    "WJC-20 D2A": 1,
+    "WJC-18 D2A": 1,
+    "NAHL U15": 1,
+    "NBPEIMMHL": 1,
+    "NBPEIMU18HL": 1,
+    "NBBAAAHL": 1,
+    "TCQ-O": 1,
+    "LHPS M18 Majeur": 1,
+    "LHPS M16": 1,
+    "LHPS M17 Mineur": 1,
+    "LHPS M15 Elite": 1,
+    "Czechia3": 1,
+    "US 18U Nationals": 1,
+    "USHS-NY": 1,
+    "Division 3": 1,
+    "HSL U15": 1,
+    "NEAJBHL": 1,
+    "OJDL": 1,
+    "MNHP-16": 1,
+    "NLBAAAHL": 1,
+    "WSI U16": 1,
+    "EHF 16U Elite": 1,
+    "Czechia U15": 1,
+    "Denmark U20": 1,
+    "Denmark U17": 1,
+    "CSSHLE U18": 1,
+    "ECEL 16U": 1,
+    "Czechia4": 1,
+    "QBAA": 1,
+    "QM15AAA": 1,
+    "Belarus2": 1,
+    "BCEHL U18": 1,
+    "USPHL 18U": 1,
+    "HEO U16": 1,
+    "Czechia U16 2": 1,
+    "U17 SM-sarja": 1,
+    "NOJHL": 1,
+    "T1EHL 13U": 1,
+    "NAPHL 15U": 1,
+    "QIHL B1": 1,
+    "Czechia U20 2": 1,
+    "Germany3": 1,
+    "Germany U15": 1,
+    "Germany U15 2": 1,
+    "Germany U17": 1,
+    "DNL U20": 1,
+    "U17-Top": 1,
+    "Elite Novizen": 1,
+    "ICEHL": 1
+  },
+  "review": [
+    {
+      "name": "Macklin Celebrini",
+      "nhl_id": 8484801,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Matthew Schaefer",
+      "nhl_id": 8485366,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Connor Bedard",
+      "nhl_id": 8484144,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Leo Carlsson",
+      "nhl_id": 8484153,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Lane Hutson",
+      "nhl_id": 8483457,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ivan Demidov",
+      "nhl_id": 8484984,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Beckett Sennecke",
+      "nhl_id": 8484762,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cole Hutson",
+      "nhl_id": 8484873,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Logan Cooley",
+      "nhl_id": 8483431,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cutter Gauthier",
+      "nhl_id": 8483445,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Adam Fantilli",
+      "nhl_id": 8484166,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Juraj Slafkovský",
+      "nhl_id": 8483515,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Gavin McKenna",
+      "nhl_id": 8486067,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ivar Stenberg",
+      "nhl_id": 8486103,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Michael Misa",
+      "nhl_id": 8485402,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Caleb Malhotra",
+      "nhl_id": 8486065,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Porter Martone",
+      "nhl_id": 8485406,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Viggo Björck",
+      "nhl_id": 8486025,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ryan Leonard",
+      "nhl_id": 8484186,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Will Smith",
+      "nhl_id": 8484227,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Zach Benson",
+      "nhl_id": 8484145,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "James Hagens",
+      "nhl_id": 8485395,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Zeev Buium",
+      "nhl_id": 8484798,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Matvei Michkov",
+      "nhl_id": 8484387,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Chase Reid",
+      "nhl_id": 8486087,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Berkly Catton",
+      "nhl_id": 8484800,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Roman Kantserov",
+      "nhl_id": 8484390,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Carson Carels",
+      "nhl_id": 8486029,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Dmitri Simashev",
+      "nhl_id": 8484386,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Daxon Rudolph",
+      "nhl_id": 8486093,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Wyatt Cullen",
+      "nhl_id": 8486032,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Anton Silayev",
+      "nhl_id": 8484987,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Benjamin Kindel",
+      "nhl_id": 8485414,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Frank Nazar",
+      "nhl_id": 8483493,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Anton Frondell",
+      "nhl_id": 8485391,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Keaton Verhoeff",
+      "nhl_id": 8486112,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Malte Gustafsson",
+      "nhl_id": 8486042,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Caleb Desnoyers",
+      "nhl_id": 8485387,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ilya Protas",
+      "nhl_id": 8484999,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Alberts Smits",
+      "nhl_id": 8485957,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Igor Chernyshov",
+      "nhl_id": 8484994,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jake O'Brien",
+      "nhl_id": 8485383,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Brady Martin",
+      "nhl_id": 8485405,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Roger McQueen",
+      "nhl_id": 8485400,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "David Reinbacher",
+      "nhl_id": 8484220,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Gabriel Perreault",
+      "nhl_id": 8484210,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Alexander Zharovsky",
+      "nhl_id": 8485562,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jimmy Snuggerud",
+      "nhl_id": 8483516,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Victor Eklund",
+      "nhl_id": 8485388,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Trevor Connelly",
+      "nhl_id": 8484803,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Michael Hage",
+      "nhl_id": 8484799,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Carter Bear",
+      "nhl_id": 8485362,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Sam Dickinson",
+      "nhl_id": 8484806,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Simon Nemec",
+      "nhl_id": 8483495,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Zayne Parekh",
+      "nhl_id": 8484768,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Artyom Levshunov",
+      "nhl_id": 8484783,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Yegor Surin",
+      "nhl_id": 8484993,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Oscar Hemming",
+      "nhl_id": 8486046,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Denton Mateychuk",
+      "nhl_id": 8483485,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cole Reschny",
+      "nhl_id": 8485371,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Konsta Helenius",
+      "nhl_id": 8484797,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Kashawn Aitcheson",
+      "nhl_id": 8485352,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Stian Solberg",
+      "nhl_id": 8484859,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Justin Carbonneau",
+      "nhl_id": 8485382,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Daniil But",
+      "nhl_id": 8484388,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Lynden Lakovic",
+      "nhl_id": 8485412,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Tristan Luneau",
+      "nhl_id": 8483482,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Adam Jiricek",
+      "nhl_id": 8484790,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Tynan Lawrence",
+      "nhl_id": 8486059,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Dean Letourneau",
+      "nhl_id": 8484879,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ryan Lin",
+      "nhl_id": 8486062,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ethan Belchetz",
+      "nhl_id": 8486022,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Tom Willander",
+      "nhl_id": 8484240,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jackson Smith",
+      "nhl_id": 8485361,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Calum Ritchie",
+      "nhl_id": 8484221,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Oliver Bonk",
+      "nhl_id": 8484148,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Eddie Genborg",
+      "nhl_id": 8485394,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Danila Yurov",
+      "nhl_id": 8483525,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Nikita Klepov",
+      "nhl_id": 8486052,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Easton Cowan",
+      "nhl_id": 8484158,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Sam Rinzel",
+      "nhl_id": 8483506,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Gleb Pugachyov",
+      "nhl_id": 8486086,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Radim Mrtka",
+      "nhl_id": 8485404,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Lian Bichsel",
+      "nhl_id": 8483425,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Shane Wright",
+      "nhl_id": 8483524,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Matvei Gridin",
+      "nhl_id": 8484860,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Carter Yakemchuk",
+      "nhl_id": 8484759,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Dalibor Dvorský",
+      "nhl_id": 8484164,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Maveric Lamoureux",
+      "nhl_id": 8483472,
+      "missing": [
+        "current_regular_season_stats",
+        "handedness"
+      ]
+    },
+    {
+      "name": "Marco Kasper",
+      "nhl_id": 8483464,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Oliver Suvanto",
+      "nhl_id": 8486104,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Axel Sandin Pellikka",
+      "nhl_id": 8484223,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Matthew Wood",
+      "nhl_id": 8484241,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Fraser Minten",
+      "nhl_id": 8483489,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Sam O'Reilly",
+      "nhl_id": 8484770,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Maddox Dagenais",
+      "nhl_id": 8486033,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Julius Miettinen",
+      "nhl_id": 8484773,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Xavier Villeneuve",
+      "nhl_id": 8486113,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Alexander Command",
+      "nhl_id": 8486030,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Brooks Rogowski",
+      "nhl_id": 8486088,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cayden Lindstrom",
+      "nhl_id": 8484780,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Noah Ostlund",
+      "nhl_id": 8483500,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Conor Geekie",
+      "nhl_id": 8483447,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Harrison Brunicke",
+      "nhl_id": 8484839,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Vaclav Nestrasil",
+      "nhl_id": 8485410,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Simas Ignatavicius",
+      "nhl_id": 8486050,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ryker Lee",
+      "nhl_id": 8485411,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "William Horcoff",
+      "nhl_id": 8485415,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Braeden Cootes",
+      "nhl_id": 8485385,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Reid Schaefer",
+      "nhl_id": 8483513,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cameron Reid",
+      "nhl_id": 8485372,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Liam Greentree",
+      "nhl_id": 8484802,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Charlie Stramel",
+      "nhl_id": 8484231,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jack Nesbitt",
+      "nhl_id": 8485409,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Oliver Moore",
+      "nhl_id": 8484197,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Nate Danielson",
+      "nhl_id": 8484160,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Danny Nelson",
+      "nhl_id": 8484205,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Sascha Boumedienne",
+      "nhl_id": 8485377,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Sandis Vilmanis",
+      "nhl_id": 8483771,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Bradly Nadeau",
+      "nhl_id": 8484203,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jonathan Lekkerimaki",
+      "nhl_id": 8483476,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jiri Kulich",
+      "nhl_id": 8483468,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Samuel Honzek",
+      "nhl_id": 8484180,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Emmitt Finnie",
+      "nhl_id": 8484471,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Maksim Sokolovskii",
+      "nhl_id": 8486101,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ivan Miroshnichenko",
+      "nhl_id": 8483491,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jett Luchanko",
+      "nhl_id": 8484779,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Brayden Yager",
+      "nhl_id": 8484242,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "William Håkansson",
+      "nhl_id": 8486043,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Nikita Shcherbakov",
+      "nhl_id": 8486098,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Casey Mutryn",
+      "nhl_id": 8486070,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cole Beaudoin",
+      "nhl_id": 8484786,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jack Berglund",
+      "nhl_id": 8484837,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Gavin Brindley",
+      "nhl_id": 8484149,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Tomas Lavoie",
+      "nhl_id": 8484880,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Sacha Boisvert",
+      "nhl_id": 8484793,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ethan Wyttenbach",
+      "nhl_id": 8485614,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cole Eiserman",
+      "nhl_id": 8484807,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Chase Harrington",
+      "nhl_id": 8486045,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Rutger McGroarty",
+      "nhl_id": 8483487,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Denver Barkey",
+      "nhl_id": 8484142,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Kevin Korchinski",
+      "nhl_id": 8483466,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Nick Lardis",
+      "nhl_id": 8484185,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Elias Salomonsson",
+      "nhl_id": 8483510,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "David Jiricek",
+      "nhl_id": 8483460,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Daniil Prokhorov",
+      "nhl_id": 8485448,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Andrew Cristall",
+      "nhl_id": 8484159,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Tanner Molendyk",
+      "nhl_id": 8484196,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Owen Pickering",
+      "nhl_id": 8483503,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jacob Rombach",
+      "nhl_id": 8485369,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Liam Ohgren",
+      "nhl_id": 8483499,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Isaac Howard",
+      "nhl_id": 8483455,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "J.P. Hurlbert",
+      "nhl_id": 8486049,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Benjamin Rautiainen",
+      "nhl_id": 8485587,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Tommy Bleyl",
+      "nhl_id": 8486026,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Terik Parascak",
+      "nhl_id": 8484769,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Elton Hermansson",
+      "nhl_id": 8486047,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Otto Stenberg",
+      "nhl_id": 8484230,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Blake Fiddler",
+      "nhl_id": 8485389,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Adam Engstrom",
+      "nhl_id": 8483686,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Cullen Potter",
+      "nhl_id": 8485376,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Logan Hensler",
+      "nhl_id": 8485397,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jonas Lagerberg Hoen",
+      "nhl_id": 8486057,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Marek Vanacker",
+      "nhl_id": 8484761,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Theo Lindstein",
+      "nhl_id": 8484188,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ilia Morozov",
+      "nhl_id": 8486068,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Leo Sahlin Wallenius",
+      "nhl_id": 8484763,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Eric Nilson",
+      "nhl_id": 8485417,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Carter Amico",
+      "nhl_id": 8485360,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Niklas Aaram-Olsen",
+      "nhl_id": 8486016,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Liam Ruck",
+      "nhl_id": 8486091,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Malcolm Spence",
+      "nhl_id": 8485359,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "David Edstrom",
+      "nhl_id": 8484165,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Filip Bystedt",
+      "nhl_id": 8483428,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Bill Zonnon",
+      "nhl_id": 8485351,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Bryce Pickford",
+      "nhl_id": 8485218,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Milton Gastrin",
+      "nhl_id": 8485393,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Juho Piiparinen",
+      "nhl_id": 8486083,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Ryder Cali",
+      "nhl_id": 8486028,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jack Hextall",
+      "nhl_id": 8486048,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jani Nyman",
+      "nhl_id": 8483497,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Florian Xhekaj",
+      "nhl_id": 8484403,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Owen Beck",
+      "nhl_id": 8483424,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Jaxon Cover",
+      "nhl_id": 8486031,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Charlie Cerrato",
+      "nhl_id": 8485563,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Pavel Mintyukov",
+      "nhl_id": 8483490,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Joakim Kemell",
+      "nhl_id": 8483465,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Colby Barlow",
+      "nhl_id": 8484143,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Quentin Musty",
+      "nhl_id": 8484200,
+      "missing": [
+        "current_regular_season_stats",
+        "handedness"
+      ]
+    },
+    {
+      "name": "L.J. Mooney",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Haoxi Wang",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Jacob Battaglia",
+      "status": "review",
+      "candidate_ids": [
+        "8484785"
+      ]
+    },
+    {
+      "name": "Jack Pridham",
+      "status": "review",
+      "candidate_ids": [
+        "8484868"
+      ]
+    },
+    {
+      "name": "Ryan Winterton",
+      "status": "review",
+      "candidate_ids": [
+        "8482751"
+      ]
+    },
+    {
+      "name": "Timofei Runtso",
+      "status": "review",
+      "candidate_ids": [
+        "8486096"
+      ]
+    },
+    {
+      "name": "John Mustard",
+      "status": "review",
+      "candidate_ids": [
+        "8484771"
+      ]
+    },
+    {
+      "name": "Artyom Duda",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Oleg Kulebyakin",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Nathan Aspinall",
+      "status": "review",
+      "candidate_ids": [
+        "8485039"
+      ]
+    },
+    {
+      "name": "Max Psenicka",
+      "status": "review",
+      "candidate_ids": [
+        "8485375"
+      ]
+    },
+    {
+      "name": "Kristian Epperson",
+      "status": "review",
+      "candidate_ids": [
+        "8485432"
+      ]
+    },
+    {
+      "name": "Benjamin Kevan",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Kirill Kudryavtsev",
+      "status": "review",
+      "candidate_ids": [
+        "8483467"
+      ]
+    },
+    {
+      "name": "Jayden Kurtz",
+      "status": "review",
+      "candidate_ids": [
+        "8486082"
+      ]
+    },
+    {
+      "name": "Spencer Gill",
+      "status": "review",
+      "candidate_ids": [
+        "8484804"
+      ]
+    },
+    {
+      "name": "Miroslav Holinka",
+      "status": "review",
+      "candidate_ids": [
+        "8485049"
+      ]
+    },
+    {
+      "name": "Hayden Paupanekis",
+      "status": "review",
+      "candidate_ids": [
+        "8485380"
+      ]
+    },
+    {
+      "name": "Matvei Korotky",
+      "status": "review",
+      "candidate_ids": [
+        "8485104"
+      ]
+    },
+    {
+      "name": "Connor Clattenburg",
+      "status": "review",
+      "candidate_ids": [
+        "8484529"
+      ]
+    },
+    {
+      "name": "Jaroslav Chmelar",
+      "status": "review",
+      "candidate_ids": [
+        "8482877"
+      ]
+    },
+    {
+      "name": "Mateo Nobert",
+      "status": "review",
+      "candidate_ids": [
+        "8485575"
+      ]
+    },
+    {
+      "name": "Charlie Trethewey",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Blake Zielinski",
+      "status": "review",
+      "candidate_ids": [
+        "8486115"
+      ]
+    },
+    {
+      "name": "Luke Osburn",
+      "status": "review",
+      "candidate_ids": [
+        "8485015"
+      ]
+    },
+    {
+      "name": "Artyom Gonchar",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Yegor Borikov",
+      "status": "review",
+      "candidate_ids": [
+        "8485594"
+      ]
+    },
+    {
+      "name": "Noel Fransen",
+      "status": "review",
+      "candidate_ids": [
+        "8484998"
+      ]
+    },
+    {
+      "name": "Francesco Dell'Elce",
+      "status": "review",
+      "candidate_ids": [
+        "8485571"
+      ]
+    },
+    {
+      "name": "Dans Locmelis",
+      "status": "review",
+      "candidate_ids": [
+        "8483704"
+      ]
+    },
+    {
+      "name": "Zach Lansard",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Mans Gudmundsson",
+      "status": "review",
+      "candidate_ids": [
+        "8486040"
+      ]
+    },
+    {
+      "name": "Tommy Lafreniere",
+      "status": "review",
+      "candidate_ids": [
+        "8485439"
+      ]
+    },
+    {
+      "name": "Teddy Mutryn",
+      "status": "review",
+      "candidate_ids": [
+        "8485578"
+      ]
+    },
+    {
+      "name": "Melvin Fernstrom",
+      "status": "review",
+      "candidate_ids": [
+        "8484852"
+      ]
+    },
+    {
+      "name": "Herman Traff",
+      "status": "review",
+      "candidate_ids": [
+        "8484853"
+      ]
+    },
+    {
+      "name": "Sawyer Mynio",
+      "status": "review",
+      "candidate_ids": [
+        "8484202"
+      ]
+    },
+    {
+      "name": "Frederic Brunet",
+      "status": "review",
+      "candidate_ids": [
+        "8483017"
+      ]
+    },
+    {
+      "name": "Mikey Berchild",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Adam Andersson",
+      "status": "review",
+      "candidate_ids": [
+        "8486019"
+      ]
+    },
+    {
+      "name": "Gabe Smith",
+      "status": "review",
+      "candidate_ids": [
+        "8485007"
+      ]
+    },
+    {
+      "name": "Noah Chadwick",
+      "status": "review",
+      "candidate_ids": [
+        "8484464"
+      ]
+    },
+    {
+      "name": "Anthony Romani",
+      "status": "review",
+      "candidate_ids": [
+        "8484565"
+      ]
+    },
+    {
+      "name": "Jacob Kvasnicka",
+      "status": "review",
+      "candidate_ids": [
+        "8485669"
+      ]
+    },
+    {
+      "name": "Logan Sawyer",
+      "status": "review",
+      "candidate_ids": [
+        "8485001"
+      ]
+    },
+    {
+      "name": "Quinn Finley",
+      "status": "review",
+      "candidate_ids": [
+        "8483441"
+      ]
+    },
+    {
+      "name": "Blake Montgomery",
+      "status": "review",
+      "candidate_ids": [
+        "8485016"
+      ]
+    },
+    {
+      "name": "Vadim Moroz",
+      "status": "review",
+      "candidate_ids": [
+        "8484399"
+      ]
+    },
+    {
+      "name": "Zach Olsen",
+      "status": "review",
+      "candidate_ids": [
+        "8486076"
+      ]
+    },
+    {
+      "name": "Alexander Karmanov",
+      "status": "review",
+      "candidate_ids": [
+        "8486340"
+      ]
+    },
+    {
+      "name": "Jonas Woo",
+      "status": "review",
+      "candidate_ids": [
+        "8485746"
+      ]
+    },
+    {
+      "name": "Colin Ralph",
+      "status": "review",
+      "candidate_ids": [
+        "8484865"
+      ]
+    },
+    {
+      "name": "Danny Zhilkin",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Matvei Kotkov",
+      "status": "review",
+      "candidate_ids": [
+        "8486248"
+      ]
+    },
+    {
+      "name": "Louis-Felix Bourque",
+      "status": "review",
+      "candidate_ids": [
+        "8486240"
+      ]
+    },
+    {
+      "name": "Harry Nansi",
+      "status": "review",
+      "candidate_ids": [
+        "8485622"
+      ]
+    },
+    {
+      "name": "Liam Pettersson",
+      "status": "review",
+      "candidate_ids": [
+        "8485565"
+      ]
+    },
+    {
+      "name": "David Bedkowski",
+      "status": "review",
+      "candidate_ids": [
+        "8485364"
+      ]
+    },
+    {
+      "name": "Brandon Gorzynski",
+      "status": "review",
+      "candidate_ids": [
+        "8485601"
+      ]
+    },
+    {
+      "name": "Tyler Thorpe",
+      "status": "review",
+      "candidate_ids": [
+        "8484533"
+      ]
+    },
+    {
+      "name": "Petr Sikora",
+      "status": "review",
+      "candidate_ids": [
+        "8485080"
+      ]
+    },
+    {
+      "name": "Owen Protz",
+      "status": "review",
+      "candidate_ids": [
+        "8485008"
+      ]
+    },
+    {
+      "name": "AJ Spellacy",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Jonathan Castagna",
+      "status": "review",
+      "candidate_ids": [
+        "8484154"
+      ]
+    },
+    {
+      "name": "Viktor Fedorov",
+      "status": "review",
+      "candidate_ids": [
+        "8486078"
+      ]
+    },
+    {
+      "name": "Rian Chudzinski",
+      "status": "review",
+      "candidate_ids": [
+        "8486231"
+      ]
+    },
+    {
+      "name": "Blake Vanek",
+      "status": "review",
+      "candidate_ids": [
+        "8485579"
+      ]
+    },
+    {
+      "name": "Maxim Schafer",
+      "status": "review",
+      "candidate_ids": [
+        "8485577"
+      ]
+    },
+    {
+      "name": "Jeremy Loranger",
+      "status": "review",
+      "candidate_ids": [
+        "8485667"
+      ]
+    },
+    {
+      "name": "Heikki Ruohonen",
+      "status": "review",
+      "candidate_ids": [
+        "8485014"
+      ]
+    },
+    {
+      "name": "Filip Eriksson",
+      "status": "review",
+      "candidate_ids": [
+        "8484448"
+      ]
+    },
+    {
+      "name": "Cameron Allen",
+      "status": "not_found",
+      "candidate_ids": []
+    },
+    {
+      "name": "Zac Funk",
+      "status": "review",
+      "candidate_ids": [
+        "8484757"
+      ]
+    },
+    {
+      "name": "Nikita Prishchepov",
+      "status": "review",
+      "candidate_ids": [
+        "8485105"
+      ]
+    },
+    {
+      "name": "Vertti Svensk",
+      "status": "review",
+      "candidate_ids": [
+        "8486282"
+      ]
+    },
+    {
+      "name": "Shea Busch",
+      "status": "review",
+      "candidate_ids": [
+        "8485597"
+      ]
+    },
+    {
+      "name": "Owen Martin",
+      "status": "review",
+      "candidate_ids": [
+        "8485444"
+      ]
+    },
+    {
+      "name": "Victor Johansson",
+      "status": "review",
+      "candidate_ids": [
+        "8485029"
+      ]
+    },
+    {
+      "name": "Zam Plante",
+      "status": "review",
+      "candidate_ids": [
+        "8483504"
+      ]
+    },
+    {
+      "name": "Arttu Karki",
+      "status": "review",
+      "candidate_ids": [
+        "8484397"
+      ]
+    },
+    {
+      "name": "Vsevolod Komarov",
+      "status": "review",
+      "candidate_ids": [
+        "8483732"
+      ]
+    }
+  ]
+}
