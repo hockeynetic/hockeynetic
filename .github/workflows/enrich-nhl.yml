@@ -1,0 +1,32 @@
+name: NHL profile enrichment
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 8 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: nhl-profile-enrichment
+  cancel-in-progress: false
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/enrich_nhl.py
+      - name: Commit generated profiles only
+        run: |
+          git config user.name "hockeynetic-bot"
+          git config user.email "hockeynetic-bot@users.noreply.github.com"
+          if test -f data/nhl-profiles.json; then
+            git add data/nhl-profiles.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Refresh NHL profiles"
+              git pull --rebase
+              git push
+            fi
+          fi
