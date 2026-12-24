@@ -289423,6 +289423,7595 @@
       "status": "not_found",
       "candidate_ids": [],
       "candidate_details": []
+    },
+    "1054": {
+      "identity_version": 2,
+      "name": "Marcus Kearsey",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485116"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485116,
+          "name": "Marcus Kearsey",
+          "birth_date": "2006-03-17",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1055": {
+      "identity_version": 2,
+      "name": "Luken Huff",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1056": {
+      "identity_version": 2,
+      "name": "Keith McInnis",
+      "source_birth_date": "2006-01-08",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8486353,
+      "birth_date": "2006-01-08",
+      "birth_country": null,
+      "nhl_team": null,
+      "position": "D",
+      "shoots_catches": null,
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": null,
+      "weight_lb": null,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8486353.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "SCAHL U15",
+          "pim": 0,
+          "points": 0,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "West Central Tigers U15 AA"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 3,
+          "leagueAbbrev": "AMBHL",
+          "pim": 56,
+          "points": 27,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Red Deer Rebels U15 AAA"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "John Reid Memorial",
+          "pim": 0,
+          "points": 5,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Red Deer Rebels U15 AAA"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 1,
+          "leagueAbbrev": "AMBHL",
+          "pim": 8,
+          "points": 3,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Red Deer Rebels U15 AAA"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 3,
+          "leagueAbbrev": "CSSHL U15",
+          "pim": 10,
+          "points": 4,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Yale Hockey Academy U15 Prep"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 24,
+          "goals": 1,
+          "leagueAbbrev": "CSSHL U18",
+          "pim": 32,
+          "points": 10,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Yale Hockey Academy U18 Prep"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 2,
+          "leagueAbbrev": "WHL Cup",
+          "pim": 6,
+          "points": 3,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Team Alberta"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 9,
+          "goals": 1,
+          "leagueAbbrev": "USHL",
+          "pim": 4,
+          "plusMinus": 1,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Waterloo Black Hawks"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 24,
+          "goals": 0,
+          "leagueAbbrev": "USHL",
+          "pim": 37,
+          "plusMinus": -7,
+          "points": 2,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Waterloo Black Hawks"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 2,
+          "leagueAbbrev": "AJHL",
+          "pim": 8,
+          "points": 5,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Brooks Bandits"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 2,
+          "gamesPlayed": 20,
+          "goals": 4,
+          "leagueAbbrev": "BCHL",
+          "pim": 43,
+          "points": 11,
+          "season": 20232024,
+          "sequence": 13,
+          "teamName": {
+            "default": "Brooks Bandits"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 12,
+          "goals": 1,
+          "leagueAbbrev": "BCHL",
+          "pim": 10,
+          "points": 2,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Brooks Bandits"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 51,
+          "goals": 13,
+          "leagueAbbrev": "BCHL",
+          "pim": 61,
+          "points": 37,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Brooks Bandits"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 3,
+          "gamesPlayed": 21,
+          "goals": 7,
+          "leagueAbbrev": "BCHL",
+          "pim": 18,
+          "points": 17,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Brooks Bandits"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 2,
+          "gamesPlayed": 34,
+          "goals": 6,
+          "leagueAbbrev": "WHL",
+          "pim": 42,
+          "plusMinus": -11,
+          "points": 21,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Red Deer Rebels"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 31,
+          "goals": 4,
+          "leagueAbbrev": "WHL",
+          "pim": 17,
+          "plusMinus": 14,
+          "points": 12,
+          "season": 20252026,
+          "sequence": 12,
+          "teamName": {
+            "default": "Kelowna Rockets"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "Memorial Cup",
+          "pim": 0,
+          "plusMinus": -6,
+          "points": 0,
+          "season": 20252026,
+          "sequence": 13,
+          "teamName": {
+            "default": "Kelowna Rockets"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 0,
+          "leagueAbbrev": "WHL",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 2,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kelowna Rockets"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 20,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 25,
+          "plusMinus": -5,
+          "points": 1,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of Minnesota-Duluth"
+          }
+        }
+      ]
+    },
+    "1057": {
+      "identity_version": 2,
+      "name": "Gabriel Frasca",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8484809"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8484809,
+          "name": "Gabriel Frasca",
+          "birth_date": "2006-02-18",
+          "draft_details": null,
+          "position": "C"
+        }
+      ]
+    },
+    "1058": {
+      "identity_version": 2,
+      "name": "Eric Burger",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1059": {
+      "identity_version": 2,
+      "name": "Diego Buttazoni",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1060": {
+      "identity_version": 2,
+      "name": "Daniil Anatsky",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1061": {
+      "identity_version": 2,
+      "name": "Daniel Shlaine",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1062": {
+      "identity_version": 2,
+      "name": "Conor Walton",
+      "source_birth_date": "2006-04-22",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8485195,
+      "birth_date": "2006-04-22",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "D",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 76,
+      "weight_lb": 205,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8485195.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 7,
+          "gameTypeId": 2,
+          "gamesPlayed": 47,
+          "goals": 3,
+          "leagueAbbrev": "U16 AAA",
+          "points": 10,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "North York Rangers U16 AAA"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "OHL Cup",
+          "pim": 2,
+          "plusMinus": -3,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "North York Rangers U16 AAA"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 46,
+          "goals": 4,
+          "leagueAbbrev": "NOJHL",
+          "pim": 22,
+          "points": 28,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Espanola Paper Kings"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 0,
+          "plusMinus": 3,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "NOJHL",
+          "pim": 4,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Espanola Paper Kings"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 14,
+          "gameTypeId": 2,
+          "gamesPlayed": 64,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 32,
+          "plusMinus": -24,
+          "points": 15,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Windsor Spitfires"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 2,
+          "gamesPlayed": 65,
+          "goals": 3,
+          "leagueAbbrev": "OHL",
+          "pim": 53,
+          "plusMinus": 19,
+          "points": 13,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Windsor Spitfires"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 12,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 4,
+          "plusMinus": 3,
+          "points": 2,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Windsor Spitfires"
+          }
+        },
+        {
+          "assists": 12,
+          "gameTypeId": 2,
+          "gamesPlayed": 65,
+          "goals": 5,
+          "leagueAbbrev": "OHL",
+          "pim": 70,
+          "plusMinus": 12,
+          "points": 17,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Windsor Spitfires"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 13,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 17,
+          "plusMinus": 7,
+          "points": 3,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Windsor Spitfires"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 54,
+          "plusMinus": 28,
+          "points": 11,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Windsor Spitfires"
+          }
+        }
+      ]
+    },
+    "1063": {
+      "identity_version": 2,
+      "name": "Carson Woodall",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485777"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485777,
+          "name": "Carson Woodall",
+          "birth_date": "2006-05-26",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1064": {
+      "identity_version": 2,
+      "name": "Bobby Cowan",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1065": {
+      "identity_version": 2,
+      "name": "Artemi Nizameyev",
+      "source_birth_date": "2005-11-20",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1066": {
+      "identity_version": 2,
+      "name": "Yegor Klimovich",
+      "source_birth_date": "2005-05-14",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1067": {
+      "identity_version": 2,
+      "name": "Yaroslav Tsulygin",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1068": {
+      "identity_version": 2,
+      "name": "Veit Oswald",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1069": {
+      "identity_version": 2,
+      "name": "Tyler Duke",
+      "source_birth_date": "2004-07-19",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8486372,
+      "birth_date": "2004-07-19",
+      "birth_country": "USA",
+      "nhl_team": null,
+      "position": "D",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 69,
+      "weight_lb": 190,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8486372.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 20,
+          "goals": 3,
+          "leagueAbbrev": "HPHL 14U",
+          "pim": 10,
+          "points": 11,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Compuware 14U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "WSI U15",
+          "pim": 6,
+          "points": 0,
+          "season": 20172018,
+          "sequence": 12,
+          "teamName": {
+            "default": "Pro Hockey Selects U15"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 2,
+          "leagueAbbrev": "HPHL 16U",
+          "pim": 14,
+          "points": 7,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Compuware 16U AAA"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "USA-S15",
+          "pim": 8,
+          "points": 5,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Team Gold"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 14,
+          "goals": 5,
+          "leagueAbbrev": "HPHL 16U",
+          "pim": 12,
+          "points": 13,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Compuware 16U AAA"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "YOG",
+          "pim": 8,
+          "plusMinus": 2,
+          "points": 3,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "USA U16"
+          }
+        },
+        {
+          "assists": 22,
+          "gameTypeId": 2,
+          "gamesPlayed": 44,
+          "goals": 3,
+          "leagueAbbrev": "NTDP",
+          "pim": 28,
+          "points": 25,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "U.S. National U17 Team"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 28,
+          "goals": 1,
+          "leagueAbbrev": "USHL",
+          "pim": 22,
+          "plusMinus": -2,
+          "points": 12,
+          "season": 20202021,
+          "sequence": 12,
+          "teamName": {
+            "default": "USNTDP Juniors"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 2,
+          "gamesPlayed": 54,
+          "goals": 3,
+          "leagueAbbrev": "NTDP",
+          "pim": 95,
+          "plusMinus": 60,
+          "points": 18,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "U.S. National U18 Team"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 24,
+          "goals": 2,
+          "leagueAbbrev": "USHL",
+          "pim": 56,
+          "plusMinus": 35,
+          "points": 11,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "USNTDP Juniors"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "WJC-18",
+          "pim": 4,
+          "plusMinus": 12,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 13,
+          "teamName": {
+            "default": "USA U18"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 40,
+          "goals": 4,
+          "leagueAbbrev": "NCAA",
+          "pim": 45,
+          "plusMinus": 9,
+          "points": 12,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Ohio State Univ."
+          }
+        },
+        {
+          "assists": 14,
+          "gameTypeId": 2,
+          "gamesPlayed": 38,
+          "goals": 2,
+          "leagueAbbrev": "NCAA",
+          "pim": 50,
+          "plusMinus": 12,
+          "points": 16,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of Michigan"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 5,
+          "leagueAbbrev": "NCAA",
+          "pim": 33,
+          "plusMinus": -2,
+          "points": 13,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of Michigan"
+          }
+        },
+        {
+          "assists": 16,
+          "gameTypeId": 2,
+          "gamesPlayed": 40,
+          "goals": 2,
+          "leagueAbbrev": "NCAA",
+          "pim": 83,
+          "plusMinus": 27,
+          "points": 18,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of Michigan"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 24,
+          "goals": 3,
+          "leagueAbbrev": "ECHL",
+          "pim": 29,
+          "plusMinus": 18,
+          "points": 16,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Florida Everblades"
+          }
+        }
+      ]
+    },
+    "1070": {
+      "identity_version": 2,
+      "name": "Thomas Verdon",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1071": {
+      "identity_version": 2,
+      "name": "Rico Gredig",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8485058,
+      "birth_date": "2005-02-01",
+      "birth_country": "CHE",
+      "nhl_team": "NYR",
+      "position": "L",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2024,
+        "teamAbbrev": "NYR",
+        "round": 6,
+        "pickInRound": 30,
+        "overallPick": 191
+      },
+      "current_team_id": 3,
+      "height_in": 73,
+      "weight_lb": 189,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/NYR/8485058.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "Mini A",
+          "pim": 4,
+          "points": 3,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Chur U15"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 0,
+          "points": 1,
+          "season": 20172018,
+          "sequence": 12,
+          "teamName": {
+            "default": "ZSC Lions"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 28,
+          "goals": 9,
+          "leagueAbbrev": "Mini Top",
+          "pim": 30,
+          "points": 18,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Davos U15"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 6,
+          "leagueAbbrev": "Mini A",
+          "pim": 0,
+          "points": 11,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Chur U15"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "Mini Top",
+          "pim": 0,
+          "points": 2,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Davos U15"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 27,
+          "goals": 21,
+          "leagueAbbrev": "U15-Elit",
+          "pim": 42,
+          "points": 34,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Davos U15"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "U17-Elit",
+          "pim": 2,
+          "points": 0,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Davos U17"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "U17-Elit",
+          "pim": 2,
+          "points": 0,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Davos U17"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 37,
+          "goals": 14,
+          "leagueAbbrev": "U17-Elit",
+          "pim": 18,
+          "points": 27,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos U17"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 25,
+          "goals": 6,
+          "leagueAbbrev": "U17-Elit",
+          "pim": 52,
+          "points": 15,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos U17"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "U17-Elit",
+          "pim": 4,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Davos U17"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "U17-Elit",
+          "pim": 4,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos U17"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 25,
+          "goals": 6,
+          "leagueAbbrev": "U20-Elit",
+          "pim": 20,
+          "points": 19,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "WJC-18",
+          "pim": 2,
+          "plusMinus": -5,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Switzerland U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 2,
+          "leagueAbbrev": "U20-Elit",
+          "pim": 0,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Davos U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 2,
+          "leagueAbbrev": "U20-Elit",
+          "pim": 0,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 28,
+          "goals": 2,
+          "leagueAbbrev": "NL",
+          "pim": 6,
+          "plusMinus": -4,
+          "points": 4,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 17,
+          "goals": 7,
+          "leagueAbbrev": "U20-Elit",
+          "pim": 33,
+          "points": 15,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "HC Davos U20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "WJC-20",
+          "pim": 0,
+          "plusMinus": 2,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 13,
+          "teamName": {
+            "default": "Switzerland U20"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 40,
+          "goals": 2,
+          "leagueAbbrev": "NL",
+          "pim": 10,
+          "plusMinus": -4,
+          "points": 5,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "WJC-20",
+          "pim": 6,
+          "plusMinus": -4,
+          "points": 1,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Switzerland U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 10,
+          "goals": 1,
+          "leagueAbbrev": "NL",
+          "pim": 4,
+          "plusMinus": -1,
+          "points": 3,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 47,
+          "goals": 3,
+          "leagueAbbrev": "NL",
+          "pim": 14,
+          "plusMinus": 11,
+          "points": 7,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "HC Davos"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "SL",
+          "pim": 29,
+          "plusMinus": -1,
+          "points": 1,
+          "season": 20252026,
+          "sequence": 12,
+          "teamName": {
+            "default": "EHC Arosa"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 1,
+          "leagueAbbrev": "U21-Elit",
+          "pim": 0,
+          "points": 1,
+          "season": 20252026,
+          "sequence": 13,
+          "teamName": {
+            "default": "HC Davos U21"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 3,
+          "leagueAbbrev": "NL",
+          "pim": 8,
+          "plusMinus": 4,
+          "points": 9,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "EV Zug"
+          }
+        }
+      ]
+    },
+    "1072": {
+      "identity_version": 2,
+      "name": "Remi Gelinas",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485704"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485704,
+          "name": "Remi Gelinas",
+          "birth_date": "2005-05-25",
+          "draft_details": null,
+          "position": "C"
+        }
+      ]
+    },
+    "1073": {
+      "identity_version": 2,
+      "name": "Peteris Bulans",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485703"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485703,
+          "name": "Peteris Bulans",
+          "birth_date": "2005-03-08",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1074": {
+      "identity_version": 2,
+      "name": "Ondrej Molnar",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1075": {
+      "identity_version": 2,
+      "name": "Oleg Maistrenko",
+      "source_birth_date": "2005-01-06",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1076": {
+      "identity_version": 2,
+      "name": "Niks Fenenko",
+      "source_birth_date": "2004-08-18",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1077": {
+      "identity_version": 2,
+      "name": "Nikita Telegin",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1078": {
+      "identity_version": 2,
+      "name": "Michael Hagens",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1079": {
+      "identity_version": 2,
+      "name": "Magomed Sharakanov",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1080": {
+      "identity_version": 2,
+      "name": "Kyle Chyzowski",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485250"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485250,
+          "name": "Kyle Chyzowski",
+          "birth_date": "2004-08-16",
+          "draft_details": null,
+          "position": "C"
+        }
+      ]
+    },
+    "1081": {
+      "identity_version": 2,
+      "name": "Kenta Isogai",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485215"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485215,
+          "name": "Kenta Isogai",
+          "birth_date": "2004-08-28",
+          "draft_details": null,
+          "position": "L"
+        }
+      ]
+    },
+    "1082": {
+      "identity_version": 2,
+      "name": "Kalem Parker",
+      "source_birth_date": "2004-10-12",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8484460,
+      "birth_date": "2004-10-12",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "D",
+      "shoots_catches": "R",
+      "draft_details": {
+        "year": 2023,
+        "teamAbbrev": "MIN",
+        "round": 6,
+        "pickInRound": 21,
+        "overallPick": 181
+      },
+      "current_team_id": null,
+      "height_in": 72,
+      "weight_lb": 192,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8484460.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "Brick Invitational",
+          "pim": 2,
+          "points": 2,
+          "season": 20132014,
+          "sequence": 11,
+          "teamName": {
+            "default": "Saskatchewan Jr. Pats"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 28,
+          "goals": 4,
+          "leagueAbbrev": "SAAHL U15",
+          "pim": 22,
+          "points": 15,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Warman Wildcats U15 AA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "SAAHL U15",
+          "pim": 4,
+          "points": 0,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Warman Wildcats U15 AA"
+          }
+        },
+        {
+          "assists": 30,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 6,
+          "leagueAbbrev": "SAAHL U15",
+          "pim": 52,
+          "points": 36,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Martensville Marauders U15 AA"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 1,
+          "leagueAbbrev": "SAAHL U18",
+          "pim": 0,
+          "points": 2,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Martensville Marauders U18 AA"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 0,
+          "leagueAbbrev": "SAAHL U15",
+          "pim": 8,
+          "points": 7,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Martensville Marauders U15 AA"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 3,
+          "leagueAbbrev": "SMAAAHL",
+          "pim": 14,
+          "points": 12,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Saskatoon Blazers U18 AAA"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "SMAAAHL",
+          "pim": 6,
+          "points": 1,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Saskatoon Blazers U18 AAA"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "SMAAAHL",
+          "pim": 8,
+          "points": 3,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Saskatoon Blazers U18 AAA"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 21,
+          "goals": 0,
+          "leagueAbbrev": "WHL",
+          "pim": 19,
+          "plusMinus": -17,
+          "points": 6,
+          "season": 20202021,
+          "sequence": 12,
+          "teamName": {
+            "default": "Victoria Royals"
+          }
+        },
+        {
+          "assists": 18,
+          "gameTypeId": 2,
+          "gamesPlayed": 66,
+          "goals": 2,
+          "leagueAbbrev": "WHL",
+          "pim": 70,
+          "plusMinus": -36,
+          "points": 20,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Victoria Royals"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 1,
+          "leagueAbbrev": "WJC-18",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U18"
+          }
+        },
+        {
+          "assists": 32,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 6,
+          "leagueAbbrev": "WHL",
+          "pim": 64,
+          "plusMinus": -44,
+          "points": 38,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Victoria Royals"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "WHL",
+          "pim": 4,
+          "plusMinus": -6,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Victoria Royals"
+          }
+        },
+        {
+          "assists": 36,
+          "gameTypeId": 2,
+          "gamesPlayed": 63,
+          "goals": 6,
+          "leagueAbbrev": "WHL",
+          "pim": 38,
+          "plusMinus": 21,
+          "points": 42,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Moose Jaw Warriors"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "Memorial Cup",
+          "pim": 5,
+          "plusMinus": -5,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 13,
+          "teamName": {
+            "default": "Moose Jaw Warriors"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 3,
+          "gamesPlayed": 20,
+          "goals": 2,
+          "leagueAbbrev": "WHL",
+          "pim": 18,
+          "plusMinus": 9,
+          "points": 9,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Moose Jaw Warriors"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 3,
+          "leagueAbbrev": "WHL",
+          "pim": 18,
+          "plusMinus": -6,
+          "points": 12,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Moose Jaw Warriors"
+          }
+        },
+        {
+          "assists": 21,
+          "gameTypeId": 2,
+          "gamesPlayed": 47,
+          "goals": 7,
+          "leagueAbbrev": "WHL",
+          "pim": 36,
+          "plusMinus": 40,
+          "points": 28,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Calgary Hitmen"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 11,
+          "goals": 1,
+          "leagueAbbrev": "WHL",
+          "pim": 10,
+          "plusMinus": -1,
+          "points": 4,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Calgary Hitmen"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 39,
+          "goals": 4,
+          "leagueAbbrev": "NCAA",
+          "pim": 16,
+          "plusMinus": 10,
+          "points": 13,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Michigan Tech"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 18,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 12,
+          "plusMinus": 11,
+          "points": 6,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Michigan Tech"
+          }
+        }
+      ]
+    },
+    "1083": {
+      "identity_version": 2,
+      "name": "Justin Larose",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485234"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485234,
+          "name": "Justin Larose",
+          "birth_date": "2005-04-26",
+          "draft_details": null,
+          "position": "L"
+        }
+      ]
+    },
+    "1084": {
+      "identity_version": 2,
+      "name": "Justin Cloutier",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485141"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485141,
+          "name": "Justin Cloutier",
+          "birth_date": "2005-06-20",
+          "draft_details": null,
+          "position": "R"
+        }
+      ]
+    },
+    "1085": {
+      "identity_version": 2,
+      "name": "Janne Peltonen",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8484473,
+      "birth_date": "2005-03-22",
+      "birth_country": "FIN",
+      "nhl_team": "CHI",
+      "position": "D",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2023,
+        "teamAbbrev": "CHI",
+        "round": 7,
+        "pickInRound": 3,
+        "overallPick": 195
+      },
+      "current_team_id": 16,
+      "height_in": 75,
+      "weight_lb": 174,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/CHI/8484473.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 8,
+          "goals": 1,
+          "leagueAbbrev": "WSI U14",
+          "points": 5,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Finland Selects U14"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 2,
+          "leagueAbbrev": "U16 SM-sarja",
+          "pim": 16,
+          "points": 15,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U16"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 2,
+          "points": 1,
+          "season": 20202021,
+          "sequence": 12,
+          "teamName": {
+            "default": "Kärpät U18"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 42,
+          "goals": 0,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 24,
+          "points": 11,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U18"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 40,
+          "goals": 3,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 10,
+          "plusMinus": -12,
+          "points": 9,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 1,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 4,
+          "points": 3,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Kärpät U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 0,
+          "points": 1,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "Liiga",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 46,
+          "goals": 6,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 47,
+          "plusMinus": 17,
+          "points": 15,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 2,
+          "plusMinus": 1,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "Liiga",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 31,
+          "goals": 1,
+          "leagueAbbrev": "Mestis",
+          "pim": 8,
+          "plusMinus": -3,
+          "points": 6,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Hermes"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 1,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 0,
+          "plusMinus": 3,
+          "points": 4,
+          "season": 20242025,
+          "sequence": 13,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "Spengler Cup",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 14,
+          "teamName": {
+            "default": "Kärpät"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 4,
+          "plusMinus": -4,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 14,
+          "goals": 1,
+          "leagueAbbrev": "Liiga",
+          "pim": 0,
+          "plusMinus": -3,
+          "points": 2,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 1,
+          "season": 20252026,
+          "sequence": 12,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "Mestis",
+          "pim": 8,
+          "plusMinus": -4,
+          "points": 2,
+          "season": 20252026,
+          "sequence": 13,
+          "teamName": {
+            "default": "Hermes"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 4,
+          "plusMinus": 1,
+          "points": 1,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Kärpät U20"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 3,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 10,
+          "plusMinus": -12,
+          "points": 6,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Visby/Roma"
+          }
+        }
+      ]
+    },
+    "1086": {
+      "identity_version": 2,
+      "name": "Isac Hedqvist",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1087": {
+      "identity_version": 2,
+      "name": "Ignat Lutfullin",
+      "source_birth_date": "2005-02-11",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1088": {
+      "identity_version": 2,
+      "name": "Hunter Anderson",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1089": {
+      "identity_version": 2,
+      "name": "Hannes Hellberg",
+      "source_birth_date": "2004-09-03",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1090": {
+      "identity_version": 2,
+      "name": "Grayson Burzynski",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485744"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485744,
+          "name": "Grayson Burzynski",
+          "birth_date": "2005-06-04",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1091": {
+      "identity_version": 2,
+      "name": "Elmeri Laakso",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1092": {
+      "identity_version": 2,
+      "name": "Deagen McMillan",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1093": {
+      "identity_version": 2,
+      "name": "Daniel Alexander Jencko",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1094": {
+      "identity_version": 2,
+      "name": "Connor MacPherson",
+      "source_birth_date": "2005-03-02",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1095": {
+      "identity_version": 2,
+      "name": "Connor Hvidston",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8483744"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483744,
+          "name": "Connor Hvidston",
+          "birth_date": "2004-09-11",
+          "draft_details": {
+            "year": 2022,
+            "teamAbbrev": "ANA",
+            "round": 5,
+            "pickInRound": 10,
+            "overallPick": 139
+          },
+          "position": "L"
+        }
+      ]
+    },
+    "1096": {
+      "identity_version": 2,
+      "name": "Charlie Major",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1097": {
+      "identity_version": 2,
+      "name": "Carter Kowalyk",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485188"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485188,
+          "name": "Carter Kowalyk",
+          "birth_date": "2005-07-08",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1098": {
+      "identity_version": 2,
+      "name": "Arvid Bergstrom",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1099": {
+      "identity_version": 2,
+      "name": "Artyom Kashtanov",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1100": {
+      "identity_version": 2,
+      "name": "Antonin Verreault",
+      "source_birth_date": "2004-07-28",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8484600,
+      "birth_date": "2004-07-28",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "L",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 68,
+      "weight_lb": 165,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8484600.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 4,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 0,
+          "points": 5,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Jr. Armada"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 12,
+          "leagueAbbrev": "QBAAA",
+          "pim": 4,
+          "points": 25,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Nord Sélects M15 AAA E"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 2,
+          "leagueAbbrev": "QMEAA",
+          "pim": 2,
+          "points": 2,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Nord Sélects M17 AAA"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 18,
+          "goals": 25,
+          "leagueAbbrev": "QBAAA",
+          "pim": 8,
+          "points": 36,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Nord Sélects M15 AAA E"
+          }
+        },
+        {
+          "assists": 31,
+          "gameTypeId": 2,
+          "gamesPlayed": 39,
+          "goals": 17,
+          "leagueAbbrev": "QMAAA",
+          "pim": 18,
+          "plusMinus": 8,
+          "points": 48,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Saint-Eustache Vikings"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 3,
+          "leagueAbbrev": "YOG",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 5,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U16"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "QMAAA",
+          "pim": 2,
+          "plusMinus": -1,
+          "points": 6,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Saint-Eustache Vikings"
+          }
+        },
+        {
+          "assists": 23,
+          "gameTypeId": 2,
+          "gamesPlayed": 31,
+          "goals": 6,
+          "leagueAbbrev": "QMJHL",
+          "pim": 12,
+          "plusMinus": 2,
+          "points": 29,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Gatineau Olympiques"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "QMJHL",
+          "pim": 2,
+          "plusMinus": -2,
+          "points": 3,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Gatineau Olympiques"
+          }
+        },
+        {
+          "assists": 32,
+          "gameTypeId": 2,
+          "gamesPlayed": 56,
+          "goals": 14,
+          "leagueAbbrev": "QMJHL",
+          "pim": 12,
+          "plusMinus": 14,
+          "points": 46,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Gatineau Olympiques"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 2,
+          "leagueAbbrev": "QMJHL",
+          "pim": 0,
+          "plusMinus": 3,
+          "points": 7,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Gatineau Olympiques"
+          }
+        },
+        {
+          "assists": 19,
+          "gameTypeId": 2,
+          "gamesPlayed": 38,
+          "goals": 10,
+          "leagueAbbrev": "QMJHL",
+          "pim": 18,
+          "plusMinus": 21,
+          "points": 29,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Gatineau Olympiques"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 3,
+          "gamesPlayed": 13,
+          "goals": 5,
+          "leagueAbbrev": "QMJHL",
+          "pim": 2,
+          "plusMinus": 12,
+          "points": 9,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Gatineau Olympiques"
+          }
+        },
+        {
+          "assists": 71,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 36,
+          "leagueAbbrev": "QMJHL",
+          "pim": 48,
+          "plusMinus": 43,
+          "points": 107,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Rouyn-Noranda Huskies"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 3,
+          "gamesPlayed": 10,
+          "goals": 3,
+          "leagueAbbrev": "QMJHL",
+          "pim": 2,
+          "plusMinus": 1,
+          "points": 14,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Rouyn-Noranda Huskies"
+          }
+        },
+        {
+          "assists": 48,
+          "gameTypeId": 2,
+          "gamesPlayed": 63,
+          "goals": 37,
+          "leagueAbbrev": "QMJHL",
+          "pim": 38,
+          "plusMinus": 4,
+          "points": 85,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Rouyn-Noranda Huskies"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 3,
+          "gamesPlayed": 13,
+          "goals": 3,
+          "leagueAbbrev": "QMJHL",
+          "pim": 6,
+          "plusMinus": 5,
+          "points": 16,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Rouyn-Noranda Huskies"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 40,
+          "goals": 16,
+          "leagueAbbrev": "NCAA",
+          "pim": 14,
+          "plusMinus": 18,
+          "points": 40,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Quinnipiac Univ."
+          }
+        },
+        {
+          "assists": 19,
+          "gameTypeId": 2,
+          "gamesPlayed": 17,
+          "goals": 5,
+          "leagueAbbrev": "NCAA",
+          "pim": 10,
+          "plusMinus": 6,
+          "points": 24,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Quinnipiac Univ."
+          }
+        }
+      ]
+    },
+    "1101": {
+      "identity_version": 2,
+      "name": "Vladislav Romanov",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1102": {
+      "identity_version": 2,
+      "name": "Topi Ronni",
+      "source_birth_date": "2004-05-05",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8483508,
+      "birth_date": "2004-05-05",
+      "birth_country": "FIN",
+      "nhl_team": null,
+      "position": "C",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2022,
+        "teamAbbrev": "CGY",
+        "round": 2,
+        "pickInRound": 27,
+        "overallPick": 59
+      },
+      "current_team_id": null,
+      "height_in": 73,
+      "weight_lb": 179,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8483508.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 15,
+          "goals": 8,
+          "leagueAbbrev": "U16 SM-sarja",
+          "pim": 12,
+          "points": 16,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara U16"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 4,
+          "leagueAbbrev": "U16 SM-sarja",
+          "pim": 2,
+          "points": 7,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara U16"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 2,
+          "gamesPlayed": 36,
+          "goals": 9,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 40,
+          "points": 24,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "YOG",
+          "pim": 41,
+          "plusMinus": -7,
+          "points": 1,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Finland U16"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 3,
+          "leagueAbbrev": "U16 SM-sarja",
+          "pim": 0,
+          "points": 4,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "Tappara U16"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 39,
+          "goals": 9,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 24,
+          "plusMinus": 15,
+          "points": 26,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 2,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 2,
+          "leagueAbbrev": "Liiga",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 4,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 2,
+          "leagueAbbrev": "Hlinka Gretzky Cup",
+          "pim": 8,
+          "plusMinus": -4,
+          "points": 6,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Finland U18"
+          }
+        },
+        {
+          "assists": 18,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 11,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 53,
+          "plusMinus": 9,
+          "points": 29,
+          "season": 20212022,
+          "sequence": 13,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 1,
+          "leagueAbbrev": "Champions HL",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 14,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "EYOF",
+          "pim": 6,
+          "plusMinus": 3,
+          "points": 4,
+          "season": 20212022,
+          "sequence": 15,
+          "teamName": {
+            "default": "Finland U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "Liiga",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 16,
+          "teamName": {
+            "default": "HPK"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 1,
+          "leagueAbbrev": "Mestis",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 17,
+          "teamName": {
+            "default": "KeuPa HT"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 2,
+          "leagueAbbrev": "WJC-18",
+          "pim": 0,
+          "plusMinus": 1,
+          "points": 4,
+          "season": 20212022,
+          "sequence": 18,
+          "teamName": {
+            "default": "Finland U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "Liiga",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 22,
+          "goals": 2,
+          "leagueAbbrev": "Liiga",
+          "pim": 2,
+          "plusMinus": 1,
+          "points": 5,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "Champions HL",
+          "pim": 4,
+          "plusMinus": 0,
+          "points": 1,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 2,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 4,
+          "plusMinus": 12,
+          "points": 10,
+          "season": 20222023,
+          "sequence": 13,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "WJC-20",
+          "pim": 4,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 14,
+          "teamName": {
+            "default": "Finland U20"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 3,
+          "gamesPlayed": 12,
+          "goals": 5,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 6,
+          "plusMinus": 7,
+          "points": 15,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 22,
+          "goals": 1,
+          "leagueAbbrev": "Liiga",
+          "pim": 6,
+          "plusMinus": -1,
+          "points": 2,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "Champions HL",
+          "pim": 4,
+          "plusMinus": -1,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Tappara"
+          }
+        },
+        {
+          "assists": 22,
+          "gameTypeId": 2,
+          "gamesPlayed": 20,
+          "goals": 10,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 42,
+          "plusMinus": 12,
+          "points": 32,
+          "season": 20232024,
+          "sequence": 13,
+          "teamName": {
+            "default": "Tappara U20"
+          }
+        },
+        {
+          "assists": 16,
+          "gameTypeId": 2,
+          "gamesPlayed": 44,
+          "goals": 10,
+          "leagueAbbrev": "Slovakia",
+          "pim": 26,
+          "plusMinus": 3,
+          "points": 26,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "HK Dukla Michalovce"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "Slovakia",
+          "pim": 4,
+          "plusMinus": 4,
+          "points": 3,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "HK Dukla Michalovce"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "ICEHL",
+          "pim": 4,
+          "plusMinus": 2,
+          "points": 4,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Ferencvárosi TC"
+          }
+        }
+      ]
+    },
+    "1103": {
+      "identity_version": 2,
+      "name": "Tommi Mannisto",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1104": {
+      "identity_version": 2,
+      "name": "Spencer Sova",
+      "source_birth_date": "2004-01-10",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8483811,
+      "birth_date": "2004-01-10",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "D",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 73,
+      "weight_lb": 185,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8483811.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 9,
+          "goals": 2,
+          "leagueAbbrev": "WSI U12",
+          "pim": 6,
+          "points": 3,
+          "season": 20152016,
+          "sequence": 11,
+          "teamName": {
+            "default": "Draftday Hockey Selects U12"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "WSI U13",
+          "pim": 2,
+          "points": 1,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Draftday Hockey Selects U13"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 15,
+          "goals": 3,
+          "leagueAbbrev": "T1EHL 13U",
+          "pim": 4,
+          "points": 5,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Belle Tire 13U AAA"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 14,
+          "goals": 2,
+          "leagueAbbrev": "HPHL 15U",
+          "pim": 15,
+          "points": 7,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Honeybaked 15U AAA"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "USA-S15",
+          "pim": 4,
+          "points": 3,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Team Red"
+          }
+        },
+        {
+          "assists": 38,
+          "gameTypeId": 2,
+          "gamesPlayed": 57,
+          "goals": 19,
+          "leagueAbbrev": "15U AAA",
+          "points": 57,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "Honeybaked 15U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "16U AAA",
+          "pim": 2,
+          "points": 0,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Honeybaked 16U AAA"
+          }
+        },
+        {
+          "assists": 19,
+          "gameTypeId": 2,
+          "gamesPlayed": 64,
+          "goals": 9,
+          "leagueAbbrev": "OHL",
+          "pim": 14,
+          "plusMinus": -24,
+          "points": 28,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "WJC-18",
+          "pim": 25,
+          "plusMinus": -4,
+          "points": 3,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U18"
+          }
+        },
+        {
+          "assists": 23,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 16,
+          "leagueAbbrev": "OHL",
+          "pim": 22,
+          "plusMinus": -37,
+          "points": 39,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 58,
+          "goals": 14,
+          "leagueAbbrev": "OHL",
+          "pim": 35,
+          "plusMinus": -5,
+          "points": 31,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 2,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 27,
+          "gameTypeId": 2,
+          "gamesPlayed": 58,
+          "goals": 5,
+          "leagueAbbrev": "OHL",
+          "pim": 26,
+          "plusMinus": 18,
+          "points": 32,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Brampton Steelheads"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Brampton Steelheads"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 2,
+          "gamesPlayed": 35,
+          "goals": 2,
+          "leagueAbbrev": "NCAA",
+          "pim": 23,
+          "plusMinus": -10,
+          "points": 9,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of Nebraska-Omaha"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 18,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 6,
+          "plusMinus": 2,
+          "points": 4,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of Nebraska-Omaha"
+          }
+        }
+      ]
+    },
+    "1105": {
+      "identity_version": 2,
+      "name": "Sloan Stanick",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8485137"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485137,
+          "name": "Sloan Stanick",
+          "birth_date": "2003-08-01",
+          "draft_details": null,
+          "position": "L"
+        }
+      ]
+    },
+    "1106": {
+      "identity_version": 2,
+      "name": "Shea Van Olm",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8486359"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486359,
+          "name": "Shea Van Olm",
+          "birth_date": "2004-03-05",
+          "draft_details": null,
+          "position": "L"
+        }
+      ]
+    },
+    "1107": {
+      "identity_version": 2,
+      "name": "Robert Orr",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8482755"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8482755,
+          "name": "Robert Orr",
+          "birth_date": "2003-09-01",
+          "draft_details": {
+            "year": 2021,
+            "teamAbbrev": "CAR",
+            "round": 5,
+            "pickInRound": 8,
+            "overallPick": 136
+          },
+          "position": "R"
+        }
+      ]
+    },
+    "1108": {
+      "identity_version": 2,
+      "name": "Phillip Sinn",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8486205"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486205,
+          "name": "Phillip Sinn",
+          "birth_date": "2004-01-13",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1109": {
+      "identity_version": 2,
+      "name": "Nolan Collins",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8483759,
+      "birth_date": "2004-04-28",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "D",
+      "shoots_catches": "R",
+      "draft_details": {
+        "year": 2022,
+        "teamAbbrev": "PIT",
+        "round": 6,
+        "pickInRound": 6,
+        "overallPick": 167
+      },
+      "current_team_id": null,
+      "height_in": 75,
+      "weight_lb": 194,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8483759.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 4,
+          "points": 2,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Whitby Wildcats"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 2,
+          "gamesPlayed": 9,
+          "goals": 4,
+          "leagueAbbrev": "ETAHL U15",
+          "pim": 15,
+          "points": 11,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Whitby Wildcats U15 AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "ETAHL U16",
+          "pim": 4,
+          "points": 0,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Whitby Wildcats U16 AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "WSI U15",
+          "pim": 2,
+          "points": 0,
+          "season": 20182019,
+          "sequence": 14,
+          "teamName": {
+            "default": "Ontario Selects U15"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "ETAHL U16",
+          "pim": 4,
+          "points": 1,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Whitby Wildcats U16 AAA"
+          }
+        },
+        {
+          "assists": 25,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 10,
+          "leagueAbbrev": "ETAHL U16",
+          "pim": 31,
+          "points": 35,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Whitby Wildcats U16 AAA"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 8,
+          "goals": 1,
+          "leagueAbbrev": "ETAHL U16",
+          "pim": 6,
+          "points": 4,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Whitby Wildcats U16 AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "ETAHL U18",
+          "pim": 2,
+          "points": 0,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Whitby Wildcats U18 AAA"
+          }
+        },
+        {
+          "assists": 14,
+          "gameTypeId": 2,
+          "gamesPlayed": 65,
+          "goals": 4,
+          "leagueAbbrev": "OHL",
+          "pim": 56,
+          "plusMinus": -1,
+          "points": 18,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "WJC-18",
+          "pim": 0,
+          "plusMinus": 2,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U18"
+          }
+        },
+        {
+          "assists": 22,
+          "gameTypeId": 2,
+          "gamesPlayed": 63,
+          "goals": 8,
+          "leagueAbbrev": "OHL",
+          "pim": 52,
+          "plusMinus": 11,
+          "points": 30,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 20,
+          "gameTypeId": 2,
+          "gamesPlayed": 65,
+          "goals": 6,
+          "leagueAbbrev": "OHL",
+          "pim": 60,
+          "plusMinus": 20,
+          "points": 26,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 11,
+          "plusMinus": -2,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 36,
+          "goals": 4,
+          "leagueAbbrev": "OHL",
+          "pim": 52,
+          "plusMinus": 8,
+          "points": 17,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Flint Firebirds"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 37,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 50,
+          "plusMinus": 8,
+          "points": 3,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Penn State Univ."
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 17,
+          "goals": 2,
+          "leagueAbbrev": "NCAA",
+          "pim": 10,
+          "plusMinus": 3,
+          "points": 5,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Penn State Univ."
+          }
+        }
+      ]
+    },
+    "1110": {
+      "identity_version": 2,
+      "name": "Nikita Nikora",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1111": {
+      "identity_version": 2,
+      "name": "Nikita Khoruzhev",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1112": {
+      "identity_version": 2,
+      "name": "Nicholas VanTassell",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8484485,
+      "birth_date": "2004-04-18",
+      "birth_country": "USA",
+      "nhl_team": "OTT",
+      "position": "R",
+      "shoots_catches": "R",
+      "draft_details": {
+        "year": 2023,
+        "teamAbbrev": "OTT",
+        "round": 7,
+        "pickInRound": 23,
+        "overallPick": 215
+      },
+      "current_team_id": 9,
+      "height_in": 76,
+      "weight_lb": 214,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8484485.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 0,
+          "points": 1,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "New Jersey Devils"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 21,
+          "goals": 11,
+          "leagueAbbrev": "USHS-NJ",
+          "points": 28,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Morristown Beard School"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "WSI U15",
+          "pim": 0,
+          "points": 0,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "XHP Selects U15"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "USA-S15",
+          "pim": 0,
+          "points": 2,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Team Forest"
+          }
+        },
+        {
+          "assists": 55,
+          "gameTypeId": 2,
+          "gamesPlayed": 76,
+          "goals": 47,
+          "leagueAbbrev": "15U AAA",
+          "points": 102,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "New Jersey Rockets 15U AAA"
+          }
+        },
+        {
+          "assists": 26,
+          "gameTypeId": 2,
+          "gamesPlayed": 20,
+          "goals": 22,
+          "leagueAbbrev": "USPHL 16U",
+          "pim": 20,
+          "points": 48,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "New Jersey Rockets 16U AAA 3"
+          }
+        },
+        {
+          "assists": 19,
+          "gameTypeId": 2,
+          "gamesPlayed": 24,
+          "goals": 16,
+          "leagueAbbrev": "USHS-NJ",
+          "points": 35,
+          "season": 20192020,
+          "sequence": 14,
+          "teamName": {
+            "default": "Morristown Beard School"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 3,
+          "leagueAbbrev": "USPHL 16U",
+          "pim": 4,
+          "points": 3,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "New Jersey Rockets 16U AAA 3"
+          }
+        },
+        {
+          "assists": 20,
+          "gameTypeId": 2,
+          "gamesPlayed": 39,
+          "goals": 15,
+          "leagueAbbrev": "16U AAA",
+          "points": 35,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "New Jersey Rockets 16U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "USA-S17",
+          "pim": 0,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Team Grey"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 2,
+          "gamesPlayed": 58,
+          "goals": 11,
+          "leagueAbbrev": "USHL",
+          "pim": 18,
+          "plusMinus": -18,
+          "points": 18,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Green Bay Gamblers"
+          }
+        },
+        {
+          "assists": 18,
+          "gameTypeId": 2,
+          "gamesPlayed": 62,
+          "goals": 19,
+          "leagueAbbrev": "USHL",
+          "pim": 39,
+          "plusMinus": -4,
+          "points": 37,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Green Bay Gamblers"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 1,
+          "leagueAbbrev": "JPL-Pro",
+          "points": 3,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Lab Elite Hockey Training"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 1,
+          "leagueAbbrev": "USHL",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 1,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Green Bay Gamblers"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 24,
+          "goals": 1,
+          "leagueAbbrev": "NCAA",
+          "pim": 19,
+          "plusMinus": -4,
+          "points": 2,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "UMass"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 2,
+          "leagueAbbrev": "JPL-Pro",
+          "points": 3,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Team Broadway"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 37,
+          "goals": 2,
+          "leagueAbbrev": "NCAA",
+          "pim": 11,
+          "plusMinus": -10,
+          "points": 4,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "UMass"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 2,
+          "leagueAbbrev": "JPL-Pro",
+          "points": 4,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Team Goose Foundation"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 2,
+          "gamesPlayed": 26,
+          "goals": 2,
+          "leagueAbbrev": "NCAA",
+          "pim": 10,
+          "plusMinus": -4,
+          "points": 12,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "UMass"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 6,
+          "leagueAbbrev": "NCAA",
+          "pim": 12,
+          "plusMinus": 3,
+          "points": 10,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of New Hampshire"
+          }
+        }
+      ]
+    },
+    "1113": {
+      "identity_version": 2,
+      "name": "Michael La Starza",
+      "source_birth_date": "2004-01-14",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1114": {
+      "identity_version": 2,
+      "name": "Michael Emerson",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8484469,
+      "birth_date": "2003-12-26",
+      "birth_country": "USA",
+      "nhl_team": "CAR",
+      "position": "R",
+      "shoots_catches": "R",
+      "draft_details": {
+        "year": 2023,
+        "teamAbbrev": "CAR",
+        "round": 6,
+        "pickInRound": 30,
+        "overallPick": 190
+      },
+      "current_team_id": 12,
+      "height_in": 73,
+      "weight_lb": 192,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/CAR/8484469.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 3,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 0,
+          "points": 4,
+          "season": 20152016,
+          "sequence": 11,
+          "teamName": {
+            "default": "New York Jr. Rangers"
+          }
+        },
+        {
+          "assists": 13,
+          "gameTypeId": 2,
+          "gamesPlayed": 21,
+          "goals": 11,
+          "leagueAbbrev": "AYHL 14U",
+          "pim": 4,
+          "points": 24,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "North Jersey Avalanche 14U AAA"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 12,
+          "goals": 4,
+          "leagueAbbrev": "T1EHL 14U",
+          "pim": 2,
+          "points": 8,
+          "season": 20172018,
+          "sequence": 12,
+          "teamName": {
+            "default": "North Jersey Avalanche 14U AAA"
+          }
+        },
+        {
+          "assists": 30,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 23,
+          "leagueAbbrev": "AYHL 15U",
+          "pim": 6,
+          "points": 53,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "North Jersey Avalanche 15U AAA"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 15,
+          "goals": 8,
+          "leagueAbbrev": "T1EHL 15U",
+          "pim": 4,
+          "points": 14,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "North Jersey Avalanche 15U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 10,
+          "goals": 1,
+          "leagueAbbrev": "T1EHL 16U",
+          "pim": 0,
+          "points": 1,
+          "season": 20182019,
+          "sequence": 13,
+          "teamName": {
+            "default": "North Jersey Avalanche 16U AAA"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "WSI U16",
+          "pim": 2,
+          "points": 2,
+          "season": 20182019,
+          "sequence": 14,
+          "teamName": {
+            "default": "Hockey Essentials U16"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 20,
+          "leagueAbbrev": "AYHL 16U",
+          "pim": 0,
+          "points": 44,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "North Jersey Avalanche 16U AAA"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 8,
+          "goals": 2,
+          "leagueAbbrev": "BEAST 16U",
+          "pim": 2,
+          "points": 4,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "North Jersey Avalanche 16U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 2,
+          "leagueAbbrev": "BEAST 16U",
+          "pim": 2,
+          "points": 2,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "North Jersey Avalanche 16U AAA"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 10,
+          "goals": 10,
+          "leagueAbbrev": "AYHL 18U",
+          "pim": 10,
+          "points": 21,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "North Jersey Avalanche 18U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "USHL",
+          "pim": 0,
+          "plusMinus": -2,
+          "points": 0,
+          "season": 20202021,
+          "sequence": 12,
+          "teamName": {
+            "default": "Chicago Steel"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 36,
+          "goals": 4,
+          "leagueAbbrev": "USHL",
+          "pim": 16,
+          "plusMinus": -11,
+          "points": 7,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Chicago Steel"
+          }
+        },
+        {
+          "assists": 34,
+          "gameTypeId": 2,
+          "gamesPlayed": 60,
+          "goals": 30,
+          "leagueAbbrev": "USHL",
+          "pim": 20,
+          "plusMinus": 18,
+          "points": 64,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Chicago Steel"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 3,
+          "leagueAbbrev": "USHL",
+          "pim": 2,
+          "plusMinus": 0,
+          "points": 3,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Chicago Steel"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 2,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Univ. of North Dakota"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 27,
+          "goals": 9,
+          "leagueAbbrev": "USHL",
+          "pim": 12,
+          "plusMinus": 3,
+          "points": 20,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Chicago Steel"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "USHL",
+          "pim": 0,
+          "plusMinus": -2,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Chicago Steel"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 6,
+          "leagueAbbrev": "NCAA",
+          "pim": 0,
+          "plusMinus": 1,
+          "points": 12,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Merrimack College"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 37,
+          "goals": 4,
+          "leagueAbbrev": "NCAA",
+          "pim": 8,
+          "plusMinus": -2,
+          "points": 9,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Merrimack College"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 17,
+          "plusMinus": -2,
+          "points": 0,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Merrimack College"
+          }
+        }
+      ]
+    },
+    "1115": {
+      "identity_version": 2,
+      "name": "Max Namestnikov",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8483912"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483912,
+          "name": "Max Namestnikov",
+          "birth_date": "2004-02-06",
+          "draft_details": null,
+          "position": "C"
+        }
+      ]
+    },
+    "1116": {
+      "identity_version": 2,
+      "name": "Matvei Polyakov",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1117": {
+      "identity_version": 2,
+      "name": "Mathew Ward",
+      "source_birth_date": "2004-01-24",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1118": {
+      "identity_version": 2,
+      "name": "Markus Vidicek",
+      "source_birth_date": "2004-03-21",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8483891,
+      "birth_date": "2004-03-21",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "C",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 70,
+      "weight_lb": 162,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8483891.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 1,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 2,
+          "points": 2,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Montréal Jr. Canadiens"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 26,
+          "leagueAbbrev": "QBAAA",
+          "pim": 14,
+          "points": 43,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lac St-Louis Lions Sud U15 AAA"
+          }
+        },
+        {
+          "assists": 31,
+          "gameTypeId": 2,
+          "gamesPlayed": 27,
+          "goals": 25,
+          "leagueAbbrev": "QBAAA",
+          "pim": 60,
+          "plusMinus": 0,
+          "points": 56,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lac St-Louis Lions Sud Bntm AAA"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "QMEAA",
+          "pim": 2,
+          "points": 1,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Lac St-Louis Lions Espoir"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 1,
+          "leagueAbbrev": "WSI U15",
+          "pim": 0,
+          "points": 4,
+          "season": 20182019,
+          "sequence": 13,
+          "teamName": {
+            "default": "Pro Hockey Selects U15"
+          }
+        },
+        {
+          "assists": 18,
+          "gameTypeId": 2,
+          "gamesPlayed": 39,
+          "goals": 15,
+          "leagueAbbrev": "QMAAA",
+          "pim": 14,
+          "plusMinus": 6,
+          "points": 33,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lac St-Louis Lions"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 1,
+          "leagueAbbrev": "QMAAA",
+          "pim": 4,
+          "plusMinus": 4,
+          "points": 7,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lac St-Louis Lions"
+          }
+        },
+        {
+          "assists": 21,
+          "gameTypeId": 2,
+          "gamesPlayed": 43,
+          "goals": 10,
+          "leagueAbbrev": "QMJHL",
+          "pim": 12,
+          "plusMinus": 3,
+          "points": 31,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 47,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 18,
+          "leagueAbbrev": "QMJHL",
+          "pim": 34,
+          "plusMinus": -3,
+          "points": 65,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 4,
+          "leagueAbbrev": "QMJHL",
+          "pim": 2,
+          "plusMinus": -1,
+          "points": 5,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 48,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 32,
+          "leagueAbbrev": "QMJHL",
+          "pim": 20,
+          "plusMinus": 38,
+          "points": 80,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 3,
+          "gamesPlayed": 21,
+          "goals": 8,
+          "leagueAbbrev": "QMJHL",
+          "pim": 10,
+          "plusMinus": 10,
+          "points": 17,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 43,
+          "gameTypeId": 2,
+          "gamesPlayed": 64,
+          "goals": 45,
+          "leagueAbbrev": "QMJHL",
+          "pim": 27,
+          "plusMinus": 35,
+          "points": 88,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "QMJHL",
+          "pim": 2,
+          "plusMinus": -7,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Halifax Mooseheads"
+          }
+        },
+        {
+          "assists": 26,
+          "gameTypeId": 2,
+          "gamesPlayed": 64,
+          "goals": 38,
+          "leagueAbbrev": "QMJHL",
+          "pim": 30,
+          "plusMinus": 42,
+          "points": 64,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Moncton Wildcats"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 3,
+          "gamesPlayed": 19,
+          "goals": 5,
+          "leagueAbbrev": "QMJHL",
+          "pim": 4,
+          "plusMinus": -6,
+          "points": 10,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Moncton Wildcats"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 2,
+          "gamesPlayed": 40,
+          "goals": 20,
+          "leagueAbbrev": "NCAA",
+          "pim": 6,
+          "plusMinus": 11,
+          "points": 35,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Quinnipiac Univ."
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 17,
+          "goals": 9,
+          "leagueAbbrev": "NCAA",
+          "pim": 12,
+          "plusMinus": 15,
+          "points": 18,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Quinnipiac Univ."
+          }
+        }
+      ]
+    },
+    "1119": {
+      "identity_version": 2,
+      "name": "Lucas Lagerberg Hoen",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1120": {
+      "identity_version": 2,
+      "name": "Kocha Delic",
+      "source_birth_date": "2004-03-11",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8484536,
+      "birth_date": "2004-03-11",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "C",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 70,
+      "weight_lb": 185,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8484536.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 1,
+          "leagueAbbrev": "Brick Invitational",
+          "pim": 2,
+          "points": 4,
+          "season": 20132014,
+          "sequence": 11,
+          "teamName": {
+            "default": "Toronto Bulldogs"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "Brick Invitational",
+          "pim": 15,
+          "points": 1,
+          "season": 20132014,
+          "sequence": 11,
+          "teamName": {
+            "default": "Toronto Bulldogs"
+          }
+        },
+        {
+          "assists": 8,
+          "gameTypeId": 2,
+          "gamesPlayed": 8,
+          "goals": 2,
+          "leagueAbbrev": "WSI U13",
+          "pim": 10,
+          "points": 10,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pro Hockey McDonald U13"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 6,
+          "leagueAbbrev": "WSI U14",
+          "points": 11,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pro Hockey Selects 2 U14"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 2,
+          "leagueAbbrev": "WSI U15",
+          "pim": 10,
+          "points": 8,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pro Hockey Selects U15"
+          }
+        },
+        {
+          "assists": 20,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 22,
+          "leagueAbbrev": "GTHL U16",
+          "pim": 36,
+          "points": 42,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Toronto Titans U16 AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "YOG",
+          "pim": 0,
+          "plusMinus": 2,
+          "points": 0,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U16"
+          }
+        },
+        {
+          "assists": 45,
+          "gameTypeId": 2,
+          "gamesPlayed": 59,
+          "goals": 31,
+          "leagueAbbrev": "U16 AAA",
+          "pim": 58,
+          "points": 76,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "Toronto Titans U16 AAA"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "GTHL U16",
+          "pim": 6,
+          "points": 12,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Toronto Titans U16 AAA"
+          }
+        },
+        {
+          "assists": 29,
+          "gameTypeId": 2,
+          "gamesPlayed": 65,
+          "goals": 17,
+          "leagueAbbrev": "OHL",
+          "pim": 29,
+          "plusMinus": 6,
+          "points": 46,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "WJC-18",
+          "pim": 6,
+          "plusMinus": 0,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U18"
+          }
+        },
+        {
+          "assists": 30,
+          "gameTypeId": 2,
+          "gamesPlayed": 46,
+          "goals": 22,
+          "leagueAbbrev": "OHL",
+          "pim": 27,
+          "plusMinus": 19,
+          "points": 52,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 4,
+          "plusMinus": -3,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 34,
+          "gameTypeId": 2,
+          "gamesPlayed": 57,
+          "goals": 30,
+          "leagueAbbrev": "OHL",
+          "pim": 43,
+          "plusMinus": 10,
+          "points": 64,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 4,
+          "leagueAbbrev": "OHL",
+          "pim": 10,
+          "plusMinus": -7,
+          "points": 6,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 32,
+          "gameTypeId": 2,
+          "gamesPlayed": 46,
+          "goals": 22,
+          "leagueAbbrev": "OHL",
+          "pim": 56,
+          "plusMinus": -3,
+          "points": 54,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 4,
+          "plusMinus": -2,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sudbury Wolves"
+          }
+        },
+        {
+          "assists": 14,
+          "gameTypeId": 2,
+          "gamesPlayed": 36,
+          "goals": 11,
+          "leagueAbbrev": "NCAA",
+          "pim": 43,
+          "plusMinus": 1,
+          "points": 25,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Miami Univ. (Ohio)"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 10,
+          "goals": 4,
+          "leagueAbbrev": "NCAA",
+          "pim": 16,
+          "plusMinus": 6,
+          "points": 9,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Miami Univ. (Ohio)"
+          }
+        }
+      ]
+    },
+    "1121": {
+      "identity_version": 2,
+      "name": "Kent Anderson",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1122": {
+      "identity_version": 2,
+      "name": "Kasper Lundell",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8486430"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486430,
+          "name": "Kasper Lundell",
+          "birth_date": "2004-03-11",
+          "draft_details": null,
+          "position": "C"
+        }
+      ]
+    },
+    "1123": {
+      "identity_version": 2,
+      "name": "Joshua Davies",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1124": {
+      "identity_version": 2,
+      "name": "Jonathan Fauchon",
+      "source_birth_date": "2004-01-13",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8484500,
+      "birth_date": "2004-01-13",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "C",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 70,
+      "weight_lb": 175,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8484500.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "QC Int PW",
+          "pim": 4,
+          "points": 4,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Québec Remparts"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 16,
+          "leagueAbbrev": "QBAAA R",
+          "pim": 18,
+          "points": 40,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pointe-Lévy Corsaires M15 AAA"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 2,
+          "leagueAbbrev": "QBAAA R",
+          "pim": 2,
+          "points": 6,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pointe-Lévy Corsaires M15 AAA"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 23,
+          "leagueAbbrev": "QBAAA",
+          "pim": 28,
+          "points": 34,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pointe-Lévy Corsaires M15 AAA E"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "QMEAA",
+          "pim": 0,
+          "points": 3,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Pointe-Lévy Corsaires M17 AAA"
+          }
+        },
+        {
+          "assists": 23,
+          "gameTypeId": 2,
+          "gamesPlayed": 42,
+          "goals": 11,
+          "leagueAbbrev": "QMAAA",
+          "pim": 22,
+          "plusMinus": 23,
+          "points": 34,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lévis Chevaliers"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 7,
+          "leagueAbbrev": "QMAAA",
+          "pim": 2,
+          "plusMinus": 11,
+          "points": 10,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lévis Chevaliers"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 22,
+          "goals": 1,
+          "leagueAbbrev": "QMJHL",
+          "pim": 8,
+          "plusMinus": -3,
+          "points": 3,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 2,
+          "gamesPlayed": 64,
+          "goals": 16,
+          "leagueAbbrev": "QMJHL",
+          "pim": 36,
+          "plusMinus": -2,
+          "points": 31,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "QMJHL",
+          "pim": 2,
+          "plusMinus": -4,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 40,
+          "gameTypeId": 2,
+          "gamesPlayed": 53,
+          "goals": 25,
+          "leagueAbbrev": "QMJHL",
+          "pim": 34,
+          "plusMinus": 5,
+          "points": 65,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "QMJHL",
+          "pim": 8,
+          "plusMinus": -5,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 41,
+          "gameTypeId": 2,
+          "gamesPlayed": 56,
+          "goals": 30,
+          "leagueAbbrev": "QMJHL",
+          "pim": 46,
+          "plusMinus": 1,
+          "points": 71,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "QMJHL",
+          "pim": 4,
+          "plusMinus": -2,
+          "points": 6,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 25,
+          "gameTypeId": 2,
+          "gamesPlayed": 31,
+          "goals": 25,
+          "leagueAbbrev": "QMJHL",
+          "pim": 26,
+          "plusMinus": 15,
+          "points": 50,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Blainville-Boisbriand Armada"
+          }
+        },
+        {
+          "assists": 32,
+          "gameTypeId": 2,
+          "gamesPlayed": 33,
+          "goals": 21,
+          "leagueAbbrev": "QMJHL",
+          "pim": 24,
+          "plusMinus": 32,
+          "points": 53,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Rimouski Océanic"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 3,
+          "gamesPlayed": 23,
+          "goals": 7,
+          "leagueAbbrev": "QMJHL",
+          "pim": 4,
+          "plusMinus": -2,
+          "points": 22,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Rimouski Océanic"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 2,
+          "gamesPlayed": 36,
+          "goals": 8,
+          "leagueAbbrev": "NCAA",
+          "pim": 18,
+          "plusMinus": 2,
+          "points": 18,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Providence College"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 16,
+          "goals": 10,
+          "leagueAbbrev": "NCAA",
+          "pim": 8,
+          "plusMinus": 10,
+          "points": 15,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Providence College"
+          }
+        }
+      ]
+    },
+    "1125": {
+      "identity_version": 2,
+      "name": "Jeremy Wilmer",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8486377"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486377,
+          "name": "Jeremy Wilmer",
+          "birth_date": "2003-08-16",
+          "draft_details": null,
+          "position": "L"
+        }
+      ]
+    },
+    "1126": {
+      "identity_version": 2,
+      "name": "Jere Lassila",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1127": {
+      "identity_version": 2,
+      "name": "Jake Karabela",
+      "source_birth_date": "2004-03-07",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8483462,
+      "birth_date": "2004-03-07",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "C",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2022,
+        "teamAbbrev": "WSH",
+        "round": 5,
+        "pickInRound": 20,
+        "overallPick": 149
+      },
+      "current_team_id": null,
+      "height_in": 70,
+      "weight_lb": 165,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8483462.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 16,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 19,
+          "leagueAbbrev": "SCTA U15",
+          "pim": 6,
+          "points": 35,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Jr. Gryphons U15 AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 1,
+          "leagueAbbrev": "WSI U15",
+          "pim": 0,
+          "points": 1,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Ontario Selects U15"
+          }
+        },
+        {
+          "assists": 12,
+          "gameTypeId": 3,
+          "gamesPlayed": 12,
+          "goals": 7,
+          "leagueAbbrev": "SCTA U15",
+          "pim": 0,
+          "points": 19,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Jr. Gryphons U15 AAA"
+          }
+        },
+        {
+          "assists": 23,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 27,
+          "leagueAbbrev": "SCTA U16",
+          "pim": 24,
+          "points": 50,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Jr. Gryphons U16 AAA"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 3,
+          "gamesPlayed": 8,
+          "goals": 6,
+          "leagueAbbrev": "SCTA U16",
+          "pim": 2,
+          "points": 10,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Jr. Gryphons U16 AAA"
+          }
+        },
+        {
+          "assists": 33,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 12,
+          "leagueAbbrev": "OHL",
+          "pim": 28,
+          "plusMinus": 14,
+          "points": 45,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 2,
+          "leagueAbbrev": "OHL",
+          "pim": 4,
+          "plusMinus": -8,
+          "points": 4,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 21,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 18,
+          "leagueAbbrev": "OHL",
+          "pim": 26,
+          "plusMinus": -28,
+          "points": 39,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 3,
+          "leagueAbbrev": "OHL",
+          "pim": 2,
+          "plusMinus": -2,
+          "points": 3,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 30,
+          "gameTypeId": 2,
+          "gamesPlayed": 65,
+          "goals": 25,
+          "leagueAbbrev": "OHL",
+          "pim": 56,
+          "plusMinus": -16,
+          "points": 55,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 4,
+          "plusMinus": -3,
+          "points": 2,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 21,
+          "gameTypeId": 2,
+          "gamesPlayed": 48,
+          "goals": 11,
+          "leagueAbbrev": "OHL",
+          "pim": 38,
+          "plusMinus": -23,
+          "points": 32,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Guelph Storm"
+          }
+        },
+        {
+          "assists": 22,
+          "gameTypeId": 2,
+          "gamesPlayed": 37,
+          "goals": 15,
+          "leagueAbbrev": "NCAA",
+          "pim": 20,
+          "plusMinus": 8,
+          "points": 37,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Ohio State Univ."
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 18,
+          "goals": 8,
+          "leagueAbbrev": "NCAA",
+          "pim": 8,
+          "plusMinus": -4,
+          "points": 19,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Ohio State Univ."
+          }
+        }
+      ]
+    },
+    "1128": {
+      "identity_version": 2,
+      "name": "Isa Parekh",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1129": {
+      "identity_version": 2,
+      "name": "Ilya Kvochko",
+      "source_birth_date": "2004-02-22",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1130": {
+      "identity_version": 2,
+      "name": "Gustav Stjernberg",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8486118"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486118,
+          "name": "Gustav Stjernberg",
+          "birth_date": "2002-10-12",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1131": {
+      "identity_version": 2,
+      "name": "German Tochilkin",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1132": {
+      "identity_version": 2,
+      "name": "Eli Sebastian",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1133": {
+      "identity_version": 2,
+      "name": "Dennis Good Bogg",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8484482,
+      "birth_date": "2004-03-02",
+      "birth_country": "SWE",
+      "nhl_team": "NYI",
+      "position": "D",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2023,
+        "teamAbbrev": "NYI",
+        "round": 7,
+        "pickInRound": 17,
+        "overallPick": 209
+      },
+      "current_team_id": 2,
+      "height_in": 73,
+      "weight_lb": 191,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8484482.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 9,
+          "goals": 0,
+          "leagueAbbrev": "WSI U14",
+          "points": 1,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Sweden Selects U14"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 22,
+          "goals": 3,
+          "leagueAbbrev": "U16 Div.1",
+          "pim": 12,
+          "points": 7,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK U16"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "U16 SM",
+          "pim": 2,
+          "points": 1,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "AIK U16"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "U16 Div.1",
+          "pim": 2,
+          "points": 1,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK U16"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 2,
+          "gamesPlayed": 14,
+          "goals": 5,
+          "leagueAbbrev": "U16 Div.1",
+          "pim": 35,
+          "points": 15,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK U16"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 16,
+          "goals": 0,
+          "leagueAbbrev": "J18 Elit",
+          "pim": 8,
+          "plusMinus": 11,
+          "points": 0,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 13,
+          "goals": 0,
+          "leagueAbbrev": "J18 Allsvenskan",
+          "pim": 2,
+          "plusMinus": 9,
+          "points": 5,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 5,
+          "goals": 1,
+          "leagueAbbrev": "U16 Div.1",
+          "pim": 10,
+          "points": 3,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK U16"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 5,
+          "leagueAbbrev": "J18 Region",
+          "pim": 12,
+          "plusMinus": 9,
+          "points": 7,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "J18 Region",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "J18 Region",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "Hlinka Gretzky Cup",
+          "pim": 4,
+          "plusMinus": -4,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Sweden U18"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 32,
+          "goals": 2,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 65,
+          "plusMinus": -2,
+          "points": 6,
+          "season": 20212022,
+          "sequence": 13,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 14,
+          "teamName": {
+            "default": "AIK"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "J18 Nationell",
+          "pim": 12,
+          "plusMinus": -3,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 15,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "WJC-18",
+          "pim": 8,
+          "plusMinus": 0,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 16,
+          "teamName": {
+            "default": "Sweden U18"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 1,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 8,
+          "plusMinus": 5,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 1,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 8,
+          "plusMinus": 5,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "J18 Nationell",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "J18 Nationell",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "AIK J18"
+          }
+        },
+        {
+          "assists": 24,
+          "gameTypeId": 2,
+          "gamesPlayed": 39,
+          "goals": 4,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 62,
+          "plusMinus": 4,
+          "points": 28,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "AIK"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 10,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 0,
+          "plusMinus": 1,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "AIK"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 18,
+          "goals": 1,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 45,
+          "plusMinus": -5,
+          "points": 5,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "AIK J20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 10,
+          "plusMinus": -1,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 13,
+          "teamName": {
+            "default": "Vallentuna Hockey"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 2,
+          "plusMinus": -2,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 14,
+          "teamName": {
+            "default": "Brödernas/Väsby"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 8,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 6,
+          "plusMinus": -4,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 15,
+          "teamName": {
+            "default": "Östersunds IK"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Östersunds IK"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 15,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 9,
+          "plusMinus": -7,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Östersunds IK"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 20,
+          "goals": 1,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 25,
+          "plusMinus": -3,
+          "points": 3,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Mariestad BoIS"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 8,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 6,
+          "plusMinus": 0,
+          "points": 1,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Mariestad BoIS"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 1,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 6,
+          "plusMinus": -5,
+          "points": 2,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Väsby IK"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 41,
+          "plusMinus": 9,
+          "points": 3,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Karlskrona HK"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 13,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 8,
+          "plusMinus": -3,
+          "points": 1,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Karlskrona HK"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 18,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 76,
+          "plusMinus": 0,
+          "points": 3,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Mariestad BoIS"
+          }
+        }
+      ]
+    },
+    "1134": {
+      "identity_version": 2,
+      "name": "Daniil Lazutin",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1135": {
+      "identity_version": 2,
+      "name": "Charles Cote",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8483824"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483824,
+          "name": "Charles Cote",
+          "birth_date": "2004-07-02",
+          "draft_details": null,
+          "position": "D"
+        }
+      ]
+    },
+    "1136": {
+      "identity_version": 2,
+      "name": "Casper Nassen",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8484488,
+      "birth_date": "2004-04-11",
+      "birth_country": "SWE",
+      "nhl_team": "BOS",
+      "position": "R",
+      "shoots_catches": "R",
+      "draft_details": {
+        "year": 2023,
+        "teamAbbrev": "BOS",
+        "round": 7,
+        "pickInRound": 22,
+        "overallPick": 214
+      },
+      "current_team_id": 6,
+      "height_in": 76,
+      "weight_lb": 205,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/BOS/8484488.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 9,
+          "goals": 3,
+          "leagueAbbrev": "Division 3",
+          "pim": 0,
+          "points": 7,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Norrtälje IK"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 2,
+          "leagueAbbrev": "WSI U15",
+          "pim": 0,
+          "points": 2,
+          "season": 20182019,
+          "sequence": 12,
+          "teamName": {
+            "default": "Pro Hockey Sweden U15"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 19,
+          "goals": 19,
+          "leagueAbbrev": "U16 Div.1",
+          "pim": 20,
+          "points": 36,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "SDE HF U16"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "TV-Pucken",
+          "pim": 4,
+          "points": 4,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Uppland"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 10,
+          "goals": 4,
+          "leagueAbbrev": "J18 Elit",
+          "pim": 33,
+          "plusMinus": -2,
+          "points": 7,
+          "season": 20192020,
+          "sequence": 13,
+          "teamName": {
+            "default": "SDE HF J18"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 9,
+          "goals": 3,
+          "leagueAbbrev": "J18 Region",
+          "pim": 4,
+          "plusMinus": 5,
+          "points": 7,
+          "season": 20202021,
+          "sequence": 11,
+          "teamName": {
+            "default": "Växjö Lakers HC U18"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 13,
+          "goals": 8,
+          "leagueAbbrev": "J18 Region",
+          "pim": 6,
+          "plusMinus": 11,
+          "points": 14,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Växjö Lakers HC U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Växjö Lakers HC U20"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 2,
+          "leagueAbbrev": "J18 Region",
+          "pim": 0,
+          "points": 3,
+          "season": 20212022,
+          "sequence": 13,
+          "teamName": {
+            "default": "Västerås IK U18"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 8,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": -3,
+          "points": 1,
+          "season": 20212022,
+          "sequence": 14,
+          "teamName": {
+            "default": "Västerås IK U20"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 15,
+          "goals": 4,
+          "leagueAbbrev": "J18 Nationell",
+          "pim": 6,
+          "plusMinus": 1,
+          "points": 7,
+          "season": 20212022,
+          "sequence": 15,
+          "teamName": {
+            "default": "Västerås IK U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Västerås IK J20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Västerås IK U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 2,
+          "leagueAbbrev": "J18 Nationell",
+          "pim": 0,
+          "plusMinus": -5,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Västerås IK J18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 2,
+          "goals": 2,
+          "leagueAbbrev": "J18 Nationell",
+          "pim": 0,
+          "plusMinus": -5,
+          "points": 2,
+          "season": 20212022,
+          "sequence": 12,
+          "teamName": {
+            "default": "Västerås IK U18"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 48,
+          "goals": 23,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 35,
+          "plusMinus": 14,
+          "points": 40,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Västerås IK U20"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "HockeyAllsvenskan",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Västerås IK"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "HockeyEttan",
+          "pim": 0,
+          "plusMinus": -1,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 13,
+          "teamName": {
+            "default": "Surahammars IF"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": -4,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Västerås IK J20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 0,
+          "plusMinus": -4,
+          "points": 2,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Västerås IK U20"
+          }
+        },
+        {
+          "assists": 15,
+          "gameTypeId": 2,
+          "gamesPlayed": 41,
+          "goals": 16,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 8,
+          "plusMinus": 10,
+          "points": 31,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Frölunda HC U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 4,
+          "plusMinus": 8,
+          "points": 5,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Frölunda HC J20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "J20 Nationell",
+          "pim": 4,
+          "plusMinus": 8,
+          "points": 5,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Frölunda HC U20"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 34,
+          "goals": 6,
+          "leagueAbbrev": "NCAA",
+          "pim": 10,
+          "plusMinus": -22,
+          "points": 10,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Miami Univ. (Ohio)"
+          }
+        },
+        {
+          "assists": 12,
+          "gameTypeId": 2,
+          "gamesPlayed": 36,
+          "goals": 6,
+          "leagueAbbrev": "NCAA",
+          "pim": 6,
+          "plusMinus": -5,
+          "points": 18,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Miami Univ. (Ohio)"
+          }
+        },
+        {
+          "assists": 7,
+          "gameTypeId": 2,
+          "gamesPlayed": 16,
+          "goals": 8,
+          "leagueAbbrev": "NCAA",
+          "pim": 2,
+          "plusMinus": -7,
+          "points": 15,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Lake Superior State Univ."
+          }
+        }
+      ]
+    },
+    "1137": {
+      "identity_version": 2,
+      "name": "C.J. Foley",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1138": {
+      "identity_version": 2,
+      "name": "Bennet Rossmy",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8483851"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483851,
+          "name": "Bennet Rossmy",
+          "birth_date": "2003-08-01",
+          "draft_details": null,
+          "position": "L"
+        }
+      ]
+    },
+    "1139": {
+      "identity_version": 2,
+      "name": "Ben Boyd",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8482885"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8482885,
+          "name": "Ben Boyd",
+          "birth_date": "2003-08-23",
+          "draft_details": {
+            "year": 2021,
+            "teamAbbrev": "CBJ",
+            "round": 6,
+            "pickInRound": 5,
+            "overallPick": 165
+          },
+          "position": "L"
+        }
+      ]
+    },
+    "1140": {
+      "identity_version": 2,
+      "name": "Beau Jelsma",
+      "source_birth_date": "2004-04-28",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_birth_date",
+      "nhl_id": 8483776,
+      "birth_date": "2004-04-28",
+      "birth_country": "CAN",
+      "nhl_team": null,
+      "position": "L",
+      "shoots_catches": "L",
+      "draft_details": null,
+      "current_team_id": null,
+      "height_in": 70,
+      "weight_lb": 183,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/latest/8483776.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 3,
+          "gameTypeId": 2,
+          "gamesPlayed": 7,
+          "goals": 3,
+          "leagueAbbrev": "WSI U13",
+          "pim": 4,
+          "points": 6,
+          "season": 20162017,
+          "sequence": 11,
+          "teamName": {
+            "default": "Draftday Hockey Selects U13"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 6,
+          "goals": 0,
+          "leagueAbbrev": "WSI U14",
+          "points": 1,
+          "season": 20172018,
+          "sequence": 11,
+          "teamName": {
+            "default": "Draftday Hockey Selects U14"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 2,
+          "leagueAbbrev": "WSI U15",
+          "pim": 0,
+          "points": 3,
+          "season": 20182019,
+          "sequence": 11,
+          "teamName": {
+            "default": "Draftday Selects U15 2"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 53,
+          "goals": 26,
+          "leagueAbbrev": "15U AAA",
+          "pim": 64,
+          "points": 43,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Buffalo Jr. Sabres 15U AAA"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 1,
+          "leagueAbbrev": "ALLIANCE U16",
+          "pim": 0,
+          "points": 1,
+          "season": 20192020,
+          "sequence": 12,
+          "teamName": {
+            "default": "Brantford 99ers U16 AAA"
+          }
+        },
+        {
+          "assists": 10,
+          "gameTypeId": 3,
+          "gamesPlayed": 12,
+          "goals": 11,
+          "leagueAbbrev": "ALLIANCE U16",
+          "pim": 39,
+          "points": 21,
+          "season": 20192020,
+          "sequence": 11,
+          "teamName": {
+            "default": "Brantford 99ers U16 AAA"
+          }
+        },
+        {
+          "assists": 20,
+          "gameTypeId": 2,
+          "gamesPlayed": 68,
+          "goals": 27,
+          "leagueAbbrev": "OHL",
+          "pim": 23,
+          "plusMinus": 12,
+          "points": 47,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 3,
+          "gamesPlayed": 3,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 0,
+          "season": 20212022,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 30,
+          "gameTypeId": 2,
+          "gamesPlayed": 67,
+          "goals": 31,
+          "leagueAbbrev": "OHL",
+          "pim": 20,
+          "plusMinus": 12,
+          "points": 61,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 5,
+          "leagueAbbrev": "OHL",
+          "pim": 4,
+          "plusMinus": 7,
+          "points": 11,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 44,
+          "gameTypeId": 2,
+          "gamesPlayed": 67,
+          "goals": 37,
+          "leagueAbbrev": "OHL",
+          "pim": 31,
+          "plusMinus": 0,
+          "points": 81,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "AHL",
+          "pim": 2,
+          "plusMinus": 2,
+          "points": 3,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Wilkes-Barre/Scranton Penguins"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 3,
+          "gamesPlayed": 6,
+          "goals": 4,
+          "leagueAbbrev": "OHL",
+          "pim": 2,
+          "plusMinus": 3,
+          "points": 6,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 32,
+          "gameTypeId": 2,
+          "gamesPlayed": 57,
+          "goals": 20,
+          "leagueAbbrev": "OHL",
+          "pim": 38,
+          "plusMinus": 6,
+          "points": 52,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 3,
+          "gamesPlayed": 16,
+          "goals": 7,
+          "leagueAbbrev": "OHL",
+          "pim": 8,
+          "plusMinus": -2,
+          "points": 16,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Barrie Colts"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 35,
+          "goals": 3,
+          "leagueAbbrev": "NCAA",
+          "pim": 20,
+          "plusMinus": 11,
+          "points": 12,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Providence College"
+          }
+        },
+        {
+          "assists": 6,
+          "gameTypeId": 2,
+          "gamesPlayed": 12,
+          "goals": 0,
+          "leagueAbbrev": "NCAA",
+          "pim": 4,
+          "plusMinus": 3,
+          "points": 6,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Providence College"
+          }
+        }
+      ]
+    },
+    "1141": {
+      "identity_version": 2,
+      "name": "Artyom Barabosha",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1142": {
+      "identity_version": 2,
+      "name": "Tobias Tomik",
+      "source_birth_date": "2007-12-18",
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1143": {
+      "identity_version": 2,
+      "name": "Ryland Cunningham",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1144": {
+      "identity_version": 2,
+      "name": "Ryan Miller",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8468011",
+        "8485608"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8468011,
+          "name": "Ryan Miller",
+          "birth_date": "1980-07-17",
+          "draft_details": {
+            "year": 1999,
+            "teamAbbrev": "BUF",
+            "round": 5,
+            "pickInRound": 12,
+            "overallPick": 138
+          },
+          "position": "G"
+        },
+        {
+          "nhl_id": 8485608,
+          "name": "Ryan Miller",
+          "birth_date": "2007-05-03",
+          "draft_details": {
+            "year": 2025,
+            "teamAbbrev": "PIT",
+            "round": 5,
+            "pickInRound": 2,
+            "overallPick": 130
+          },
+          "position": "C"
+        }
+      ]
+    },
+    "1145": {
+      "identity_version": 2,
+      "name": "Max Isaksson",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1146": {
+      "identity_version": 2,
+      "name": "Luka Arkko",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8486305,
+      "birth_date": "2008-01-14",
+      "birth_country": "FIN",
+      "nhl_team": "DET",
+      "position": "L",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2026,
+        "teamAbbrev": "DET",
+        "round": 6,
+        "pickInRound": 15,
+        "overallPick": 175
+      },
+      "current_team_id": 17,
+      "height_in": 75,
+      "weight_lb": 212,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/DET/8486305.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 30,
+          "goals": 18,
+          "leagueAbbrev": "U16 SM-sarja",
+          "pim": 10,
+          "points": 35,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pelicans U16"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 0,
+          "points": 0,
+          "season": 20222023,
+          "sequence": 12,
+          "teamName": {
+            "default": "Pelicans U18"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 12,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 8,
+          "points": 17,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pelicans U18"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 12,
+          "leagueAbbrev": "U16 SM-sarja",
+          "pim": 2,
+          "points": 17,
+          "season": 20232024,
+          "sequence": 12,
+          "teamName": {
+            "default": "Pelicans U16"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "YOG",
+          "pim": 2,
+          "plusMinus": -2,
+          "points": 4,
+          "season": 20232024,
+          "sequence": 13,
+          "teamName": {
+            "default": "Finland U16"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 1,
+          "goals": 0,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 0,
+          "points": 1,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pelicans U18"
+          }
+        },
+        {
+          "assists": 14,
+          "gameTypeId": 2,
+          "gamesPlayed": 38,
+          "goals": 21,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 2,
+          "points": 35,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pelicans U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 2,
+          "leagueAbbrev": "WHC-17",
+          "pim": 2,
+          "points": 2,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Finland U17"
+          }
+        },
+        {
+          "assists": 4,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 1,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 0,
+          "plusMinus": 6,
+          "points": 5,
+          "season": 20242025,
+          "sequence": 13,
+          "teamName": {
+            "default": "Pelicans U20"
+          }
+        },
+        {
+          "assists": 3,
+          "gameTypeId": 3,
+          "gamesPlayed": 8,
+          "goals": 9,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 0,
+          "points": 12,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pelicans U18"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 3,
+          "leagueAbbrev": "Hlinka Gretzky Cup",
+          "pim": 2,
+          "plusMinus": 1,
+          "points": 3,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Finland U18"
+          }
+        },
+        {
+          "assists": 14,
+          "gameTypeId": 2,
+          "gamesPlayed": 42,
+          "goals": 11,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 10,
+          "plusMinus": 3,
+          "points": 25,
+          "season": 20252026,
+          "sequence": 12,
+          "teamName": {
+            "default": "Pelicans U20"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 4,
+          "goals": 6,
+          "leagueAbbrev": "U18 SM-sarja",
+          "pim": 4,
+          "points": 8,
+          "season": 20252026,
+          "sequence": 13,
+          "teamName": {
+            "default": "Pelicans U18"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 4,
+          "goals": 1,
+          "leagueAbbrev": "U20 SM-sarja",
+          "pim": 0,
+          "plusMinus": 0,
+          "points": 2,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Pelicans U20"
+          }
+        },
+        {
+          "assists": 5,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 10,
+          "leagueAbbrev": "OHL",
+          "pim": 6,
+          "plusMinus": -10,
+          "points": 15,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        }
+      ]
+    },
+    "1147": {
+      "identity_version": 2,
+      "name": "Lucas Ambrosio",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "matched",
+      "identity_method": "name_draft_team_position",
+      "nhl_id": 8486350,
+      "birth_date": "2008-01-06",
+      "birth_country": "CAN",
+      "nhl_team": "LAK",
+      "position": "D",
+      "shoots_catches": "L",
+      "draft_details": {
+        "year": 2026,
+        "teamAbbrev": "LAK",
+        "round": 7,
+        "pickInRound": 31,
+        "overallPick": 223
+      },
+      "current_team_id": 26,
+      "height_in": 76,
+      "weight_lb": 194,
+      "headshot_url": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8486350.png",
+      "featured_stats": null,
+      "season_totals": [
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 34,
+          "goals": 4,
+          "leagueAbbrev": "GTHL U15",
+          "pim": 18,
+          "points": 15,
+          "season": 20222023,
+          "sequence": 11,
+          "teamName": {
+            "default": "Toronto Jr. Canadiens U15 AAA"
+          }
+        },
+        {
+          "assists": 17,
+          "gameTypeId": 2,
+          "gamesPlayed": 31,
+          "goals": 3,
+          "leagueAbbrev": "GTHL U16",
+          "pim": 18,
+          "points": 20,
+          "season": 20232024,
+          "sequence": 11,
+          "teamName": {
+            "default": "Toronto Jr. Canadiens U16 AAA"
+          }
+        },
+        {
+          "assists": 9,
+          "gameTypeId": 2,
+          "gamesPlayed": 52,
+          "goals": 4,
+          "leagueAbbrev": "OHL",
+          "pim": 44,
+          "plusMinus": 1,
+          "points": 13,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 0,
+          "gameTypeId": 2,
+          "gamesPlayed": 2,
+          "goals": 0,
+          "leagueAbbrev": "WHC-17",
+          "pim": 0,
+          "points": 0,
+          "season": 20242025,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada Red U17"
+          }
+        },
+        {
+          "assists": 1,
+          "gameTypeId": 3,
+          "gamesPlayed": 9,
+          "goals": 0,
+          "leagueAbbrev": "OHL",
+          "pim": 6,
+          "plusMinus": -6,
+          "points": 1,
+          "season": 20242025,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 19,
+          "gameTypeId": 2,
+          "gamesPlayed": 64,
+          "goals": 1,
+          "leagueAbbrev": "OHL",
+          "pim": 63,
+          "plusMinus": -36,
+          "points": 20,
+          "season": 20252026,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        },
+        {
+          "assists": 2,
+          "gameTypeId": 2,
+          "gamesPlayed": 5,
+          "goals": 0,
+          "leagueAbbrev": "WJC-18",
+          "pim": 0,
+          "plusMinus": 3,
+          "points": 2,
+          "season": 20252026,
+          "sequence": 12,
+          "teamName": {
+            "default": "Canada U18"
+          }
+        },
+        {
+          "assists": 11,
+          "gameTypeId": 2,
+          "gamesPlayed": 29,
+          "goals": 3,
+          "leagueAbbrev": "OHL",
+          "pim": 32,
+          "plusMinus": 8,
+          "points": 14,
+          "season": 20262027,
+          "sequence": 11,
+          "teamName": {
+            "default": "Erie Otters"
+          }
+        }
+      ]
+    },
+    "1148": {
+      "identity_version": 2,
+      "name": "Liam Elofsson",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1149": {
+      "identity_version": 2,
+      "name": "Layne Gallacher",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "review",
+      "candidate_ids": [
+        "8486038"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486038,
+          "name": "Layne Gallacher",
+          "birth_date": "2008-02-16",
+          "draft_details": null,
+          "position": "C"
+        }
+      ]
+    },
+    "1150": {
+      "identity_version": 2,
+      "name": "Kornei Korneyev",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1151": {
+      "identity_version": 2,
+      "name": "Jimmy Rieber",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1152": {
+      "identity_version": 2,
+      "name": "James MacGregor",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
+    },
+    "1153": {
+      "identity_version": 2,
+      "name": "Jakub Dubravik",
+      "source_birth_date": null,
+      "checked_at": "2026-12-24T11:54:26.784572+00:00",
+      "alias_checked": false,
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": []
     }
   }
 }

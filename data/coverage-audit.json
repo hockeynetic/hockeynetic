@@ -1,132 +1,132 @@
 {
   "total": 1494,
   "identity_status": {
-    "matched": 825,
-    "pending": 451,
-    "not_found": 106,
-    "review": 112
+    "matched": 846,
+    "pending": 351,
+    "not_found": 160,
+    "review": 137
   },
   "historical_leagues": {
-    "WJC-18": 309,
-    "AHL": 306,
-    "NCAA": 293,
-    "Hlinka Gretzky Cup": 253,
-    "WJC-20": 234,
-    "USHL": 221,
-    "WHC-17": 195,
-    "OHL": 193,
-    "QC Int PW": 167,
-    "WHL": 161,
+    "WJC-18": 318,
+    "NCAA": 307,
+    "AHL": 307,
+    "Hlinka Gretzky Cup": 256,
+    "WJC-20": 236,
+    "USHL": 225,
+    "OHL": 201,
+    "WHC-17": 197,
+    "QC Int PW": 174,
+    "WHL": 163,
     "NHL": 152,
-    "WSI U15": 142,
-    "Brick Invitational": 139,
-    "WSI U12": 122,
-    "J20 Nationell": 122,
-    "J18 Region": 118,
-    "J18 Nationell": 103,
+    "WSI U15": 150,
+    "Brick Invitational": 141,
+    "J20 Nationell": 124,
+    "WSI U12": 123,
+    "J18 Region": 120,
+    "J18 Nationell": 105,
+    "U16 Div.1": 101,
     "SHL": 100,
-    "U16 Div.1": 99,
-    "USA-S15": 91,
+    "USA-S15": 94,
+    "WSI U13": 90,
+    "TV-Pucken": 90,
     "WJAC-19": 90,
-    "TV-Pucken": 89,
-    "WSI U13": 87,
-    "NTDP": 87,
-    "USA-S17": 84,
-    "QMJHL": 84,
-    "CSSHL U15": 79,
-    "Champions HL": 78,
-    "U16 SM": 72,
-    "Memorial Cup": 72,
-    "HockeyAllsvenskan": 71,
-    "CSSHL U18": 70,
-    "16U AAA": 70,
+    "NTDP": 88,
+    "QMJHL": 87,
+    "USA-S17": 85,
+    "CSSHL U15": 80,
+    "Champions HL": 79,
+    "Memorial Cup": 74,
+    "HockeyAllsvenskan": 74,
+    "U16 SM": 73,
+    "16U AAA": 72,
+    "CSSHL U18": 71,
+    "15U AAA": 70,
     "MHL": 68,
     "Russia U16": 68,
-    "15U AAA": 67,
-    "U18 SM-sarja": 65,
-    "U20 SM-sarja": 64,
-    "WSI U14": 60,
+    "U18 SM-sarja": 68,
+    "U20 SM-sarja": 67,
+    "WSI U14": 64,
+    "U16 SM-sarja": 61,
+    "YOG": 60,
     "Prospects Challenge": 58,
-    "U16 SM-sarja": 58,
-    "OHL Cup": 57,
+    "OHL Cup": 58,
     "Russia U17": 57,
     "KHL": 56,
     "USA-S16": 56,
-    "YOG": 55,
     "14U AAA": 54,
-    "ECHL": 53,
-    "Liiga": 52,
+    "Liiga": 54,
+    "ECHL": 54,
     "U16 Region": 48,
     "CSSHL U16": 47,
     "VHL": 47,
     "U20 Nationell": 46,
     "Russia U18": 44,
     "USHS-Prep": 41,
+    "GTHL U16": 40,
     "CWG": 38,
-    "GTHL U16": 38,
     "Czechia U17": 37,
     "WC": 36,
+    "BCHL": 33,
     "MNBEL 14U": 33,
-    "BCHL": 32,
     "OJHL": 32,
     "J18 Div.1": 32,
     "USHS-MN": 31,
     "Czechia U20": 31,
     "U16 Elit": 29,
+    "J18 Elit": 28,
+    "John Reid Memorial": 27,
     "MNHP": 27,
     "GOJHL": 27,
-    "John Reid Memorial": 26,
-    "J18 Elit": 26,
+    "EYOF": 26,
     "Alberta Cup": 26,
     "QM18AAA": 26,
-    "EYOF": 25,
+    "U16 AAA": 25,
+    "Mestis": 25,
+    "T1EHL 16U": 24,
     "Circle K Classic": 24,
+    "QBAAA": 24,
     "ODM": 24,
     "PHC": 23,
     "EHT": 23,
-    "U16 AAA": 23,
-    "T1EHL 16U": 23,
-    "Mestis": 23,
-    "WHL Cup": 22,
-    "ALLIANCE U16": 22,
+    "WHL Cup": 23,
+    "ALLIANCE U16": 23,
+    "T1EHL 14U": 22,
+    "HPHL 14U": 22,
     "Czechia": 22,
-    "T1EHL 14U": 21,
-    "HPHL 14U": 21,
-    "QBAAA": 21,
+    "ETAHL U16": 21,
     "Czechia U16": 20,
+    "HPHL 15U": 20,
     "HEO U15": 20,
     "UMHSEHL": 20,
-    "ETAHL U16": 20,
+    "J18 Allsvenskan": 20,
     "WYC U15": 19,
+    "SAAHL U15": 19,
+    "SMAAAHL": 19,
     "CSSHL U17": 19,
-    "HPHL 15U": 19,
     "HEO U18": 19,
-    "J18 Allsvenskan": 19,
-    "SAAHL U15": 18,
-    "SMAAAHL": 18,
+    "AMBHL": 19,
     "MMCR": 18,
     "AEHL U18": 18,
-    "AMBHL": 18,
-    "ETAHL U15": 16,
+    "ETAHL U15": 17,
+    "QBAAA R": 17,
     "AEHL U15": 16,
     "QM15AAA E": 16,
     "HEO U14": 16,
-    "QBAAA R": 16,
+    "AJHL": 16,
     "Svenska Cupen U20": 15,
     "U18 Region": 15,
+    "GTHL U15": 15,
     "WJC-20 D1A": 15,
-    "AJHL": 15,
     "18U AAA": 15,
     "Slovakia U18": 14,
     "U16 Div.2": 14,
+    "T1EHL 15U": 14,
     "MNHP-14": 14,
+    "Slovakia": 14,
     "Slovakia U20": 14,
-    "GTHL U15": 14,
     "Slovakia U16": 13,
     "13U AAA": 13,
-    "T1EHL 15U": 13,
     "CSSHL U15 AAA": 13,
-    "Slovakia": 13,
     "WJC-18 D1A": 13,
     "Slovakia2": 13,
     "Czechia2": 13,
@@ -136,97 +136,99 @@
     "NEPACK 15U": 12,
     "14U AA": 12,
     "WAAA U15": 12,
+    "HockeyEttan": 12,
+    "SCTA U16": 11,
     "HPHL 13U": 11,
     "OGQ": 11,
+    "NL": 11,
+    "U20-Elit": 11,
+    "U17-Elit": 11,
     "US 16U Nationals": 11,
     "CAHS": 11,
+    "Spengler Cup": 11,
     "U18 Nationell": 11,
-    "SCTA U16": 10,
+    "AYHL 16U": 10,
     "J18 Div.2": 10,
     "NAHL": 10,
-    "U17-Elit": 10,
-    "U20-Elit": 10,
-    "NL": 10,
     "Division 2": 10,
     "ACC-U14": 10,
-    "Spengler Cup": 10,
-    "HockeyEttan": 10,
-    "AYHL 16U": 9,
+    "T1EHL 13U": 10,
     "QM17E": 9,
     "U18 Mestis": 9,
     "U16 Mestis": 9,
     "MU18HL": 9,
     "WAAA U14": 9,
     "QM15AAA R": 9,
+    "QMAAA": 9,
     "US 14U Nationals": 9,
     "ACC-U15": 9,
     "NAPHL 16U": 9,
-    "T1EHL 13U": 9,
+    "QMEAA": 9,
     "OG": 8,
+    "SCTA U15": 8,
+    "AYHL 14U": 8,
+    "HPHL 16U": 8,
     "U15 AAA": 8,
     "Belarus Vysshaya": 8,
     "U18 AAA": 8,
     "ALLIANCE U15": 8,
+    "U15-Elit": 8,
     "NBBAAAHL": 8,
     "NBPEIMMHL": 8,
     "J20 Div.1": 8,
     "USHS-CA": 8,
-    "SCTA U15": 7,
-    "AYHL 14U": 7,
-    "HPHL 16U": 7,
+    "BEAST 16U": 7,
     "15U AA": 7,
     "MNHP 14U": 7,
     "U18 NCC": 7,
     "Norway U18": 7,
     "Norway U16": 7,
-    "U15-Elit": 7,
     "NEPACK 14U": 7,
     "NBPEIMU18HL": 7,
     "DHL Cup": 7,
     "CCHL": 7,
     "US 18U Nationals": 7,
     "WYC U16": 7,
-    "BEAST 16U": 6,
     "NAPHL 14U": 6,
     "DEL": 6,
+    "Mini Top": 6,
     "NMHL": 6,
-    "QMAAA": 6,
     "OMHA U16": 6,
     "AMMHL": 6,
     "Slovakia U18 2": 6,
     "HCBAA": 6,
     "Czechia U17 2": 6,
     "WSI U14 AAA": 6,
+    "ETAHL U18": 6,
     "QGC-16": 6,
-    "QMEAA": 6,
     "Telus Cup": 6,
     "NAPHL 15U": 6,
     "QM17AAA": 6,
     "MJAHL": 6,
-    "MNBEL 15U": 5,
     "MNHP 15O": 5,
-    "Mini Top": 5,
+    "MNBEL 15U": 5,
+    "SL": 5,
+    "JPL-Pro": 5,
     "MNHP-15": 5,
     "NEPACK 16U": 5,
     "Norway U20": 5,
     "AlpsHL": 5,
     "ALLIANCE U14": 5,
     "AMHL": 5,
-    "ETAHL U18": 5,
     "BCEHL U15": 5,
     "BEAST 15U": 5,
     "NCDC": 5,
     "Czechia U15": 5,
     "ECEL 16U": 5,
+    "NOJHL": 5,
     "Germany U17": 5,
     "J20 Region": 5,
     "NAPHL 18U": 5,
     "U20 SM-liiga": 4,
-    "Latvia U17": 4,
     "U20 Mestis": 4,
+    "Latvia U17": 4,
     "Top Novizen": 4,
-    "SL": 4,
-    "JPL-Pro": 4,
+    "Mini A": 4,
     "MJHL": 4,
     "Norway": 4,
     "NBU15AAAHL": 4,
@@ -238,14 +240,15 @@
     "BCEHL U18": 4,
     "NBU15MHL": 4,
     "Belarus U18": 4,
-    "NOJHL": 4,
     "MPHL": 4,
+    "USPHL 16U": 4,
     "Czechia U20 2": 4,
     "DNL U20": 4,
-    "AEHL U16": 4,
     "AEHL U17": 4,
+    "AEHL U16": 4,
     "J20 SuperElit": 4,
     "WYC U17": 4,
+    "SAAHL U18": 4,
     "PEIBAAA": 4,
     "BEAST 18U": 4,
     "NOHL U15": 4,
@@ -254,14 +257,16 @@
     "International-Jr": 3,
     "AYHL 13U": 3,
     "WJC-18 D1B": 3,
-    "Mini A": 3,
     "WAAA U17": 3,
     "Austria2": 3,
     "Macs Tournament": 3,
+    "U21-Elit": 3,
     "NAHL U15": 3,
     "TCQ-O": 3,
-    "Czechia3": 3,
     "Czechia U20 3": 3,
+    "Czechia3": 3,
+    "Division 3": 3,
+    "WSI U16": 3,
     "EHF 16U Elite": 3,
     "BCEHL U17": 3,
     "MNBEL 13U": 3,
@@ -270,10 +275,8 @@
     "Latvia": 3,
     "Czechia U16 2": 3,
     "Belarus": 3,
-    "USPHL 16U": 3,
     "NEPACK 18U": 3,
     "U17-Top": 3,
-    "SAAHL U18": 3,
     "SJHL": 3,
     "NSU15MHL": 3,
     "WHC U15": 3,
@@ -281,19 +284,17 @@
     "GNML": 3,
     "Norway U21": 2,
     "SCTA U14": 2,
+    "AYHL 15U": 2,
     "Novizen Elite": 2,
     "Top Mini": 2,
     "NAHL U18": 2,
-    "WJC-18 D2A": 2,
     "WJC-20 D2A": 2,
-    "U21-Elit": 2,
+    "WJC-18 D2A": 2,
     "LHPS M16": 2,
-    "Division 3": 2,
     "OJDL": 2,
     "MNHP-16": 2,
-    "WSI U16": 2,
-    "Denmark U17": 2,
     "Denmark U20": 2,
+    "Denmark U17": 2,
     "Belarus2": 2,
     "USPHL 18U": 2,
     "Latvia2": 2,
@@ -301,6 +302,7 @@
     "Germany U15 2": 2,
     "EOJHL": 2,
     "DEL2": 2,
+    "ICEHL": 2,
     "NAPrepHL U16": 2,
     "NBBMAAAHL": 2,
     "Slovakia U20 2": 2,
@@ -326,20 +328,19 @@
     "U20 Suomi-sarja": 1,
     "U19 Suomi-sarja": 1,
     "NWAHL 18U": 1,
-    "AYHL 15U": 1,
     "Czech U17": 1,
     "USHS-MI": 1,
-    "LHPS M18 Majeur": 1,
-    "LHPS M17 Mineur": 1,
     "LHPS M15 Elite": 1,
+    "LHPS M17 Mineur": 1,
+    "LHPS M18 Majeur": 1,
     "USHS-NY": 1,
-    "HSL U15": 1,
     "NEAJBHL": 1,
+    "HSL U15": 1,
     "NLBAAAHL": 1,
     "CSSHLE U18": 1,
     "Czechia4": 1,
-    "QBAA": 1,
     "QM15AAA": 1,
+    "QBAA": 1,
     "U17 SM-sarja": 1,
     "RSEQ C1": 1,
     "QIHL B1": 1,
@@ -348,9 +349,8 @@
     "PIJHL": 1,
     "PJHL": 1,
     "Elite Novizen": 1,
-    "ICEHL": 1,
-    "NAPrepHL U18": 1,
     "UT1HL 16U": 1,
+    "NAPrepHL U18": 1,
     "CSSHLE U17": 1,
     "NBU15MINHL": 1,
     "USHS-RI": 1,
@@ -358,41 +358,44 @@
     "MNHP 16U": 1,
     "ICEYSL": 1,
     "Division 4": 1,
+    "WJC-20 D2B": 1,
+    "WJC-18 D2B": 1,
+    "WJC-20 D1B": 1,
+    "WC D2A": 1,
+    "Slovenia U19": 1,
+    "Slovenia U17": 1,
     "IntHL U17": 1,
     "Croatia U19": 1,
-    "Slovenia U17": 1,
-    "WJC-18 D2B": 1,
-    "WC D2A": 1,
-    "WJC-20 D2B": 1,
-    "Slovenia U19": 1,
-    "WJC-20 D1B": 1,
     "MMHL": 1,
     "Denmark": 1,
     "USHS-FL": 1,
+    "France U17": 1,
     "PSHF U18": 1,
     "France U20": 1,
-    "France U17": 1,
     "Midget": 1,
     "PPHL 16U": 1,
     "Austria U17": 1,
     "NSMMHL": 1,
     "ECEL 18U": 1,
-    "Russia U16 2": 1,
     "Russia U17 2": 1,
+    "Russia U16 2": 1,
     "RSEQ M15 D1": 1,
     "USports": 1,
     "Germany U17 2": 1,
     "NAT1HL 16U": 1,
     "USHS-SD": 1,
-    "EP Cup Series 15O": 1,
     "E9HL U14": 1,
+    "EP Cup Series 15O": 1,
     "Norway U20 2": 1,
     "PJCHL": 1,
     "EHF 15U Elite": 1,
     "Germany4": 1,
     "U20 Region": 1,
     "14U A": 1,
-    "THF 15U": 1
+    "THF 15U": 1,
+    "SCAHL U15": 1,
+    "USHS-NJ": 1,
+    "AYHL 18U": 1
   },
   "review": [
     {
@@ -5355,6 +5358,1019 @@
       "candidate_ids": [],
       "candidate_details": [],
       "source_birth_date": "2006-03-01",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Marcus Kearsey",
+      "status": "review",
+      "candidate_ids": [
+        "8485116"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485116,
+          "name": "Marcus Kearsey",
+          "birth_date": "2006-03-17",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "CBJ"
+    },
+    {
+      "name": "Luken Huff",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "SEA"
+    },
+    {
+      "name": "Keith McInnis",
+      "nhl_id": 8486353,
+      "missing": [
+        "handedness"
+      ]
+    },
+    {
+      "name": "Gabriel Frasca",
+      "status": "review",
+      "candidate_ids": [
+        "8484809"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8484809,
+          "name": "Gabriel Frasca",
+          "birth_date": "2006-02-18",
+          "draft_details": null,
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Eric Burger",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Diego Buttazoni",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Daniil Anatsky",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Daniel Shlaine",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Carson Woodall",
+      "status": "review",
+      "candidate_ids": [
+        "8485777"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485777,
+          "name": "Carson Woodall",
+          "birth_date": "2006-05-26",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Bobby Cowan",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "NYI"
+    },
+    {
+      "name": "Artemi Nizameyev",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2005-11-20",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Yegor Klimovich",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2005-05-14",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Yaroslav Tsulygin",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Veit Oswald",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Thomas Verdon",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Remi Gelinas",
+      "status": "review",
+      "candidate_ids": [
+        "8485704"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485704,
+          "name": "Remi Gelinas",
+          "birth_date": "2005-05-25",
+          "draft_details": null,
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Peteris Bulans",
+      "status": "review",
+      "candidate_ids": [
+        "8485703"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485703,
+          "name": "Peteris Bulans",
+          "birth_date": "2005-03-08",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "VGK"
+    },
+    {
+      "name": "Ondrej Molnar",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Oleg Maistrenko",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2005-01-06",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Niks Fenenko",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2004-08-18",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Nikita Telegin",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Michael Hagens",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Magomed Sharakanov",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Kyle Chyzowski",
+      "status": "review",
+      "candidate_ids": [
+        "8485250"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485250,
+          "name": "Kyle Chyzowski",
+          "birth_date": "2004-08-16",
+          "draft_details": null,
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "TBL"
+    },
+    {
+      "name": "Kenta Isogai",
+      "status": "review",
+      "candidate_ids": [
+        "8485215"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485215,
+          "name": "Kenta Isogai",
+          "birth_date": "2004-08-28",
+          "draft_details": null,
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "LAK"
+    },
+    {
+      "name": "Justin Larose",
+      "status": "review",
+      "candidate_ids": [
+        "8485234"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485234,
+          "name": "Justin Larose",
+          "birth_date": "2005-04-26",
+          "draft_details": null,
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Justin Cloutier",
+      "status": "review",
+      "candidate_ids": [
+        "8485141"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485141,
+          "name": "Justin Cloutier",
+          "birth_date": "2005-06-20",
+          "draft_details": null,
+          "position": "R"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "PIT"
+    },
+    {
+      "name": "Isac Hedqvist",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Ignat Lutfullin",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2005-02-11",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Hunter Anderson",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Hannes Hellberg",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2004-09-03",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Grayson Burzynski",
+      "status": "review",
+      "candidate_ids": [
+        "8485744"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485744,
+          "name": "Grayson Burzynski",
+          "birth_date": "2005-06-04",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Elmeri Laakso",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Deagen McMillan",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Daniel Alexander Jencko",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Connor MacPherson",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2005-03-02",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Connor Hvidston",
+      "status": "review",
+      "candidate_ids": [
+        "8483744"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483744,
+          "name": "Connor Hvidston",
+          "birth_date": "2004-09-11",
+          "draft_details": {
+            "year": 2022,
+            "teamAbbrev": "ANA",
+            "round": 5,
+            "pickInRound": 10,
+            "overallPick": 139
+          },
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Charlie Major",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Carter Kowalyk",
+      "status": "review",
+      "candidate_ids": [
+        "8485188"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485188,
+          "name": "Carter Kowalyk",
+          "birth_date": "2005-07-08",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "CAR"
+    },
+    {
+      "name": "Arvid Bergstrom",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Artyom Kashtanov",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Vladislav Romanov",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Topi Ronni",
+      "nhl_id": 8483508,
+      "missing": [
+        "current_regular_season_stats"
+      ]
+    },
+    {
+      "name": "Tommi Mannisto",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Sloan Stanick",
+      "status": "review",
+      "candidate_ids": [
+        "8485137"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8485137,
+          "name": "Sloan Stanick",
+          "birth_date": "2003-08-01",
+          "draft_details": null,
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "VGK"
+    },
+    {
+      "name": "Shea Van Olm",
+      "status": "review",
+      "candidate_ids": [
+        "8486359"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486359,
+          "name": "Shea Van Olm",
+          "birth_date": "2004-03-05",
+          "draft_details": null,
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Robert Orr",
+      "status": "review",
+      "candidate_ids": [
+        "8482755"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8482755,
+          "name": "Robert Orr",
+          "birth_date": "2003-09-01",
+          "draft_details": {
+            "year": 2021,
+            "teamAbbrev": "CAR",
+            "round": 5,
+            "pickInRound": 8,
+            "overallPick": 136
+          },
+          "position": "R"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Phillip Sinn",
+      "status": "review",
+      "candidate_ids": [
+        "8486205"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486205,
+          "name": "Phillip Sinn",
+          "birth_date": "2004-01-13",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "SJS"
+    },
+    {
+      "name": "Nikita Nikora",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Nikita Khoruzhev",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Michael La Starza",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2004-01-14",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Max Namestnikov",
+      "status": "review",
+      "candidate_ids": [
+        "8483912"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483912,
+          "name": "Max Namestnikov",
+          "birth_date": "2004-02-06",
+          "draft_details": null,
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Matvei Polyakov",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Mathew Ward",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2004-01-24",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Lucas Lagerberg Hoen",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Kent Anderson",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Kasper Lundell",
+      "status": "review",
+      "candidate_ids": [
+        "8486430"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486430,
+          "name": "Kasper Lundell",
+          "birth_date": "2004-03-11",
+          "draft_details": null,
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Joshua Davies",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Jeremy Wilmer",
+      "status": "review",
+      "candidate_ids": [
+        "8486377"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486377,
+          "name": "Jeremy Wilmer",
+          "birth_date": "2003-08-16",
+          "draft_details": null,
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Jere Lassila",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Isa Parekh",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Ilya Kvochko",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2004-02-22",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Gustav Stjernberg",
+      "status": "review",
+      "candidate_ids": [
+        "8486118"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486118,
+          "name": "Gustav Stjernberg",
+          "birth_date": "2002-10-12",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "German Tochilkin",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Eli Sebastian",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Daniil Lazutin",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Charles Cote",
+      "status": "review",
+      "candidate_ids": [
+        "8483824"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483824,
+          "name": "Charles Cote",
+          "birth_date": "2004-07-02",
+          "draft_details": null,
+          "position": "D"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "C.J. Foley",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Bennet Rossmy",
+      "status": "review",
+      "candidate_ids": [
+        "8483851"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8483851,
+          "name": "Bennet Rossmy",
+          "birth_date": "2003-08-01",
+          "draft_details": null,
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Ben Boyd",
+      "status": "review",
+      "candidate_ids": [
+        "8482885"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8482885,
+          "name": "Ben Boyd",
+          "birth_date": "2003-08-23",
+          "draft_details": {
+            "year": 2021,
+            "teamAbbrev": "CBJ",
+            "round": 6,
+            "pickInRound": 5,
+            "overallPick": 165
+          },
+          "position": "L"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "UTA"
+    },
+    {
+      "name": "Artyom Barabosha",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "NJD"
+    },
+    {
+      "name": "Tobias Tomik",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": "2007-12-18",
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Ryland Cunningham",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Ryan Miller",
+      "status": "review",
+      "candidate_ids": [
+        "8468011",
+        "8485608"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8468011,
+          "name": "Ryan Miller",
+          "birth_date": "1980-07-17",
+          "draft_details": {
+            "year": 1999,
+            "teamAbbrev": "BUF",
+            "round": 5,
+            "pickInRound": 12,
+            "overallPick": 138
+          },
+          "position": "G"
+        },
+        {
+          "nhl_id": 8485608,
+          "name": "Ryan Miller",
+          "birth_date": "2007-05-03",
+          "draft_details": {
+            "year": 2025,
+            "teamAbbrev": "PIT",
+            "round": 5,
+            "pickInRound": 2,
+            "overallPick": 130
+          },
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Max Isaksson",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Liam Elofsson",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Layne Gallacher",
+      "status": "review",
+      "candidate_ids": [
+        "8486038"
+      ],
+      "candidate_details": [
+        {
+          "nhl_id": 8486038,
+          "name": "Layne Gallacher",
+          "birth_date": "2008-02-16",
+          "draft_details": null,
+          "position": "C"
+        }
+      ],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Kornei Korneyev",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Jimmy Rieber",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": "ANA"
+    },
+    {
+      "name": "James MacGregor",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
+      "source_draft": null,
+      "source_team": null
+    },
+    {
+      "name": "Jakub Dubravik",
+      "status": "not_found",
+      "candidate_ids": [],
+      "candidate_details": [],
+      "source_birth_date": null,
       "source_draft": null,
       "source_team": null
     }
