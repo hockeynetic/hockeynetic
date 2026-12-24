@@ -1,8 +1,12 @@
 name: NHL profile enrichment
 on:
+  push:
+    paths:
+      - 'scripts/enrich_nhl.py'
+      - '.github/workflows/enrich-nhl.yml'
   workflow_dispatch:
   schedule:
-    - cron: '17 8 * * *'
+    - cron: '17 */2 * * *'
 permissions:
   contents: write
 concurrency:
