@@ -6,8 +6,8 @@
     "review": 203
   },
   "historical_leagues": {
-    "WJC-18": 326,
     "NCAA": 326,
+    "WJC-18": 326,
     "AHL": 316,
     "Hlinka Gretzky Cup": 266,
     "WJC-20": 243,
@@ -41,8 +41,8 @@
     "CSSHL U18": 73,
     "15U AAA": 73,
     "U18 SM-sarja": 72,
-    "Russia U16": 71,
     "MHL": 71,
+    "Russia U16": 71,
     "U20 SM-sarja": 71,
     "WSI U14": 70,
     "OHL Cup": 63,
@@ -87,8 +87,8 @@
     "T1EHL 16U": 25,
     "Circle K Classic": 25,
     "ALLIANCE U16": 25,
-    "Czechia": 25,
     "ODM": 25,
+    "Czechia": 25,
     "WHL Cup": 24,
     "T1EHL 14U": 23,
     "EHT": 23,
@@ -137,8 +137,8 @@
     "International": 12,
     "NEPACK 15U": 12,
     "NAHL": 12,
-    "NL": 12,
     "U20-Elit": 12,
+    "NL": 12,
     "14U AA": 12,
     "WAAA U15": 12,
     "US 16U Nationals": 12,
@@ -183,8 +183,8 @@
     "U18 NCC": 7,
     "Mini Top": 7,
     "NMHL": 7,
-    "Norway U16": 7,
     "Norway U18": 7,
+    "Norway U16": 7,
     "NEPACK 14U": 7,
     "NBPEIMU18HL": 7,
     "DHL Cup": 7,
@@ -208,8 +208,8 @@
     "QM17AAA": 6,
     "MNBEL 15U": 5,
     "MNHP 15O": 5,
-    "SL": 5,
     "Mini A": 5,
+    "SL": 5,
     "JPL-Pro": 5,
     "NEPACK 16U": 5,
     "Norway U20": 5,
@@ -229,8 +229,8 @@
     "NAPHL 18U": 5,
     "NOHL U15": 5,
     "U20 SM-liiga": 4,
-    "Latvia U17": 4,
     "U20 Mestis": 4,
+    "Latvia U17": 4,
     "Top Novizen": 4,
     "MJHL": 4,
     "Norway": 4,
@@ -238,8 +238,8 @@
     "CSSHLV U15": 4,
     "Macs Tournament": 4,
     "LHPS M15 Majeur": 4,
-    "WSI U13 AAA": 4,
     "Division 3": 4,
+    "WSI U13 AAA": 4,
     "Continental Cup": 4,
     "BCEHL U17": 4,
     "NBU15MHL": 4,
@@ -287,22 +287,22 @@
     "Norway U21": 2,
     "SCTA U14": 2,
     "AYHL 15U": 2,
-    "Top Mini": 2,
     "Novizen Elite": 2,
+    "Top Mini": 2,
     "NAHL U18": 2,
-    "WJC-20 D2A": 2,
     "WJC-18 D2A": 2,
+    "WJC-20 D2A": 2,
     "LHPS M16": 2,
     "OJDL": 2,
     "MNHP-16": 2,
-    "Denmark U17": 2,
     "Denmark U20": 2,
+    "Denmark U17": 2,
     "Belarus2": 2,
     "USPHL 18U": 2,
     "Latvia2": 2,
     "RSEQ C1": 2,
-    "Germany U15": 2,
     "Germany U15 2": 2,
+    "Germany U15": 2,
     "DEL2": 2,
     "ICEHL": 2,
     "NBBMAAAHL": 2,
@@ -314,8 +314,8 @@
     "CISAA": 2,
     "WJC-20 D1B": 2,
     "Norway U16 2": 2,
-    "CPSHA": 2,
     "TNPHL": 2,
+    "CPSHA": 2,
     "Austria U18i": 2,
     "NOHL U14": 2,
     "NSMBHL": 2,
@@ -333,9 +333,9 @@
     "NWAHL 18U": 1,
     "Czech U17": 1,
     "USHS-MI": 1,
-    "LHPS M15 Elite": 1,
-    "LHPS M17 Mineur": 1,
     "LHPS M18 Majeur": 1,
+    "LHPS M17 Mineur": 1,
+    "LHPS M15 Elite": 1,
     "USHS-NY": 1,
     "NEAJBHL": 1,
     "HSL U15": 1,
@@ -344,36 +344,36 @@
     "U18 Div.1": 1,
     "U20 Div.1": 1,
     "Czechia4": 1,
-    "QM15AAA": 1,
     "QBAA": 1,
+    "QM15AAA": 1,
     "U17 SM-sarja": 1,
     "QIHL B1": 1,
     "Germany3": 1,
     "USHS-MO": 1,
-    "PIJHL": 1,
     "PJHL": 1,
+    "PIJHL": 1,
     "Elite Novizen": 1,
-    "CSSHLE U17": 1,
-    "NBU15MINHL": 1,
     "NAPrepHL U18": 1,
     "UT1HL 16U": 1,
+    "CSSHLE U17": 1,
+    "NBU15MINHL": 1,
     "USHS-RI": 1,
     "HCAA U15": 1,
     "MNHP 16U": 1,
     "ICEYSL": 1,
     "Division 4": 1,
     "Croatia U19": 1,
-    "WJC-20 D2B": 1,
-    "Slovenia U19": 1,
-    "IntHL U17": 1,
     "Slovenia U17": 1,
+    "WJC-20 D2B": 1,
     "WC D2A": 1,
     "WJC-18 D2B": 1,
+    "IntHL U17": 1,
+    "Slovenia U19": 1,
     "MMHL": 1,
     "Denmark": 1,
     "USHS-FL": 1,
-    "France U20": 1,
     "PSHF U18": 1,
+    "France U20": 1,
     "France U17": 1,
     "Midget": 1,
     "PPHL 16U": 1,
@@ -386,8 +386,8 @@
     "Germany U17 2": 1,
     "NAT1HL 16U": 1,
     "USHS-SD": 1,
-    "EP Cup Series 15O": 1,
     "E9HL U14": 1,
+    "EP Cup Series 15O": 1,
     "Norway U20 2": 1,
     "PJCHL": 1,
     "EHF 15U Elite": 1,
@@ -402,701 +402,21 @@
     "HEO U15 AA": 1,
     "Novizen Top": 1,
     "WC D1A": 1,
-    "Suomi-sarja": 1,
+    "U16 Suomi-sarja": 1,
+    "U18 Suomi-sarja": 1,
     "II-divisioona": 1,
     "U19 Ylempi": 1,
-    "U18 Suomi-sarja": 1,
-    "U16 Suomi-sarja": 1,
+    "Suomi-sarja": 1,
     "Ligue Magnus": 1,
     "J20 Elit": 1,
     "HPHL 18U": 1
   },
   "review": [
     {
-      "name": "Macklin Celebrini",
-      "nhl_id": 8484801,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Matthew Schaefer",
-      "nhl_id": 8485366,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Connor Bedard",
-      "nhl_id": 8484144,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Leo Carlsson",
-      "nhl_id": 8484153,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Lane Hutson",
-      "nhl_id": 8483457,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Ivan Demidov",
-      "nhl_id": 8484984,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Beckett Sennecke",
-      "nhl_id": 8484762,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Cole Hutson",
-      "nhl_id": 8484873,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Logan Cooley",
-      "nhl_id": 8483431,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Cutter Gauthier",
-      "nhl_id": 8483445,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Adam Fantilli",
-      "nhl_id": 8484166,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Juraj Slafkovský",
-      "nhl_id": 8483515,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Gavin McKenna",
-      "nhl_id": 8486067,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Ivar Stenberg",
-      "nhl_id": 8486103,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Michael Misa",
-      "nhl_id": 8485402,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Caleb Malhotra",
-      "nhl_id": 8486065,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Porter Martone",
-      "nhl_id": 8485406,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Viggo Björck",
-      "nhl_id": 8486025,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Ryan Leonard",
-      "nhl_id": 8484186,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Will Smith",
-      "nhl_id": 8484227,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Zach Benson",
-      "nhl_id": 8484145,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "James Hagens",
-      "nhl_id": 8485395,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Zeev Buium",
-      "nhl_id": 8484798,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Matvei Michkov",
-      "nhl_id": 8484387,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Chase Reid",
-      "nhl_id": 8486087,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Berkly Catton",
-      "nhl_id": 8484800,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Roman Kantserov",
-      "nhl_id": 8484390,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Carson Carels",
-      "nhl_id": 8486029,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Dmitri Simashev",
-      "nhl_id": 8484386,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Daxon Rudolph",
-      "nhl_id": 8486093,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Wyatt Cullen",
-      "nhl_id": 8486032,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Anton Silayev",
-      "nhl_id": 8484987,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Benjamin Kindel",
-      "nhl_id": 8485414,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Frank Nazar",
-      "nhl_id": 8483493,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Anton Frondell",
-      "nhl_id": 8485391,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Keaton Verhoeff",
-      "nhl_id": 8486112,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Malte Gustafsson",
-      "nhl_id": 8486042,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Caleb Desnoyers",
-      "nhl_id": 8485387,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Ilya Protas",
-      "nhl_id": 8484999,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Alberts Smits",
-      "nhl_id": 8485957,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Igor Chernyshov",
-      "nhl_id": 8484994,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Jake O'Brien",
-      "nhl_id": 8485383,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Brady Martin",
-      "nhl_id": 8485405,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Roger McQueen",
-      "nhl_id": 8485400,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "David Reinbacher",
-      "nhl_id": 8484220,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Gabriel Perreault",
-      "nhl_id": 8484210,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Alexander Zharovsky",
-      "nhl_id": 8485562,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Jimmy Snuggerud",
-      "nhl_id": 8483516,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Victor Eklund",
-      "nhl_id": 8485388,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Trevor Connelly",
-      "nhl_id": 8484803,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Michael Hage",
-      "nhl_id": 8484799,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Carter Bear",
-      "nhl_id": 8485362,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Sam Dickinson",
-      "nhl_id": 8484806,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Simon Nemec",
-      "nhl_id": 8483495,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Zayne Parekh",
-      "nhl_id": 8484768,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Artyom Levshunov",
-      "nhl_id": 8484783,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Yegor Surin",
-      "nhl_id": 8484993,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Oscar Hemming",
-      "nhl_id": 8486046,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Denton Mateychuk",
-      "nhl_id": 8483485,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Cole Reschny",
-      "nhl_id": 8485371,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Konsta Helenius",
-      "nhl_id": 8484797,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Kashawn Aitcheson",
-      "nhl_id": 8485352,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Stian Solberg",
-      "nhl_id": 8484859,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Justin Carbonneau",
-      "nhl_id": 8485382,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Daniil But",
-      "nhl_id": 8484388,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Lynden Lakovic",
-      "nhl_id": 8485412,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Tristan Luneau",
-      "nhl_id": 8483482,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Adam Jiricek",
-      "nhl_id": 8484790,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Tynan Lawrence",
-      "nhl_id": 8486059,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Dean Letourneau",
-      "nhl_id": 8484879,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Ryan Lin",
-      "nhl_id": 8486062,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Ethan Belchetz",
-      "nhl_id": 8486022,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Tom Willander",
-      "nhl_id": 8484240,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Jackson Smith",
-      "nhl_id": 8485361,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Calum Ritchie",
-      "nhl_id": 8484221,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Oliver Bonk",
-      "nhl_id": 8484148,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Eddie Genborg",
-      "nhl_id": 8485394,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Danila Yurov",
-      "nhl_id": 8483525,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Nikita Klepov",
-      "nhl_id": 8486052,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Easton Cowan",
-      "nhl_id": 8484158,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Sam Rinzel",
-      "nhl_id": 8483506,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Gleb Pugachyov",
-      "nhl_id": 8486086,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Radim Mrtka",
-      "nhl_id": 8485404,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Lian Bichsel",
-      "nhl_id": 8483425,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Shane Wright",
-      "nhl_id": 8483524,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Matvei Gridin",
-      "nhl_id": 8484860,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Carter Yakemchuk",
-      "nhl_id": 8484759,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Dalibor Dvorský",
-      "nhl_id": 8484164,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
       "name": "Maveric Lamoureux",
       "nhl_id": 8483472,
       "missing": [
-        "current_regular_season_stats",
-        "handedness"
-      ]
-    },
-    {
-      "name": "Marco Kasper",
-      "nhl_id": 8483464,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Oliver Suvanto",
-      "nhl_id": 8486104,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Axel Sandin Pellikka",
-      "nhl_id": 8484223,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Matthew Wood",
-      "nhl_id": 8484241,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Fraser Minten",
-      "nhl_id": 8483489,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Sam O'Reilly",
-      "nhl_id": 8484770,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Maddox Dagenais",
-      "nhl_id": 8486033,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Julius Miettinen",
-      "nhl_id": 8484773,
-      "missing": [
-        "handedness"
-      ]
-    },
-    {
-      "name": "Xavier Villeneuve",
-      "nhl_id": 8486113,
-      "missing": [
-        "handedness"
+        "current_regular_season_stats"
       ]
     },
     {
