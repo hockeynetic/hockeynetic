@@ -1,5 +1,6 @@
 """Collect regular-season NHL skaters and goalies, deduplicated by official ID."""
 import json, time
+from urllib.error import HTTPError
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
@@ -10,6 +11,10 @@ def get(url):
         try:
             with urlopen(Request(url, headers={"User-Agent":"Hockeynetic/1.0"}), timeout=40) as r:
                 return json.load(r)
+        except HTTPError as e:
+            print("NHL HTTP",e.code,e.read().decode(errors="replace")[:1500],flush=True)
+            if attempt == 2: raise
+            time.sleep(2 ** attempt)
         except Exception:
             if attempt == 2: raise
             time.sleep(2 ** attempt)
@@ -25,8 +30,9 @@ for season in seasons:
         seen = set()
         while True:
             params = {"isAggregate":"false","isGame":"false","start":start,"limit":100,
-                      "sort":json.dumps([{"property":"playerId","direction":"ASC"}]),
-                      "cayenneExp":f"seasonId={season} and gameTypeId=2 and gamesPlayed>=1"}
+                      "sort":json.dumps([{"property":"points" if kind=="skater" else "wins","direction":"DESC"},{"property":"playerId","direction":"ASC"}]),
+                      "factCayenneExp":"gamesPlayed>=1",
+                      "cayenneExp":f"seasonId={season} and gameTypeId=2"}
             result = get("https://api.nhle.com/stats/rest/en/"+kind+"/summary?"+urlencode(params))
             rows = result["data"]
             for row in rows:
