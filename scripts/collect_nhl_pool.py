@@ -32,7 +32,7 @@ for season in seasons:
         seen = set()
         while True:
             params = {"isAggregate":"true","isGame":"false","start":start,"limit":100,
-                      "sort":json.dumps([{"property":"points" if kind=="skater" else "wins","direction":"DESC"}],separators=(",",":")),
+
                       "factCayenneExp":"gamesPlayed>=1",
                       "cayenneExp":f"gameTypeId=2 and seasonId<={season} and seasonId>={season}"}
             result = get("https://api.nhle.com/stats/rest/en/"+kind+"/summary?"+urlencode(params))
