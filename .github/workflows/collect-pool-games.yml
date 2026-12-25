@@ -1,0 +1,35 @@
+name: NHL pool game extras
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/collect_pool_games.py
+      - .github/workflows/collect-pool-games.yml
+  schedule:
+    - cron: '23 */2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: pool-game-extras
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/collect_pool_games.py
+      - name: Save validated game cache
+        run: |
+          git config user.name "hockeynetic-bot"
+          git config user.email "hockeynetic-bot@users.noreply.github.com"
+          git add data/pool-games-*.json
+          git add -A data/pool-extras-*.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh NHL game extras"
+            git pull --rebase
+            git push
+          fi
