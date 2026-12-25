@@ -40,30 +40,30 @@ def special(gid,season):
         def handle_data(self,d):
             if d.strip(): self.cells.append(d.strip())
     box=get(f"gamecenter/{gid}/boxscore")
-    url=f"https://www.nhl.com/scores/htmlreports/{season}/ES{gid[-6:]}.HTM"
-    with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=30) as r:
-        p=Cells();p.feed(r.read().decode("latin-1"))
-    cells=p.cells
     sec=lambda t:sum(int(v)*60**i for i,v in enumerate(reversed(t.split(":"))))
     result={}
-    # Team summary lists visitors first, then home. Match sweater, position and total TOI.
-    cursor=cells.index("TEAM SUMMARY")
-    for side in ("awayTeam","homeTeam"):
-        cursor=cells.index("EV",cursor)+1
+    for side,report in (("awayTeam","TV"),("homeTeam","TH")):
+        url=f"https://www.nhl.com/scores/htmlreports/{season}/{report}{gid[-6:]}.HTM"
+        with urlopen(Request(url,headers={"User-Agent":"Mozilla/5.0"}),timeout=30) as r:
+            p=Cells();p.feed(r.read().decode("latin-1"))
+        cells=p.cells
+        headings=[i for i,v in enumerate(cells) if re.fullmatch(r"\d+\s+[^,]+,.+",v)]
+        bynumber={}
+        for i,end in zip(headings,headings[1:]+[len(cells)]):
+            number=int(cells[i].split()[0])
+            for j in range(i+1,end-6):
+                if cells[j]=="TOT" and cells[j+1].isdigit() and all(re.fullmatch(r"\d+:\d{2}",v) for v in cells[j+2:j+7]):
+                    total,ev,pp,pk=map(sec,cells[j+3:j+7])
+                    if abs(total-ev-pp-pk)<=2:
+                        bynumber[number]=(total,pp,pk)
         roster=box["playerByGameStats"][side]
-        for player in sorted(roster["forwards"]+roster["defense"],key=lambda x:x["sweaterNumber"]):
-            number=str(player["sweaterNumber"])
-            matches=[]
-            for i in range(cursor,len(cells)-8):
-                if cells[i]==number and cells[i+1]==player["position"] and "," in cells[i+2]:
-                    for j in range(i+3,min(i+16,len(cells)-5)):
-                        if cells[j]==player["toi"] and cells[j+1].isdigit() and all(re.fullmatch(r"\d{1,2}:\d{2}",v) for v in cells[j+2:j+6]):
-                            if abs(sec(cells[j])-sum(sec(v) for v in cells[j+3:j+6]))<=2:
-                                matches.append((i,sec(cells[j+3]),sec(cells[j+4])))
-                    if matches: break
-            if len(matches)!=1: raise ValueError(f"Unmatched TOI {gid} {side} {number} {player['toi']}")
-            i,pp,pk=matches[0];cursor=i+3
-            result[str(player["playerId"])]=dict(ppSeconds=pp,pkSeconds=pk)
+        for player in roster["forwards"]+roster["defense"]:
+            number=player["sweaterNumber"];total=sec(player["toi"])
+            row=bynumber.get(number)
+            if row is None and total==0: row=(0,0,0)
+            if row is None or abs(row[0]-total)>2:
+                raise ValueError(f"Unmatched shift TOI {gid} {side} {number} {player['toi']} {row}")
+            result[str(player["playerId"])]=dict(ppSeconds=row[1],pkSeconds=row[2])
     return gid,result
 def save(path,obj):
     tmp=path.with_suffix(".tmp")
