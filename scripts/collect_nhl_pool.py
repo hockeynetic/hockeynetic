@@ -21,18 +21,20 @@ def get(url):
 
 now = datetime.now(timezone.utc)
 year = now.year if now.month >= 9 else now.year - 1
+print("Collecting seasons ending with",year,flush=True)
 seasons = [int(f"{y}{y+1}") for y in range(year-2,year+1)]
 players = {}
 coverage = []
 for season in seasons:
     for kind in ("skater","goalie"):
+        print("Collecting",season,kind,flush=True)
         start = 0
         seen = set()
         while True:
-            params = {"isAggregate":"false","isGame":"false","start":start,"limit":100,
+            params = {"isAggregate":"true","isGame":"false","start":start,"limit":100,
                       "sort":json.dumps([{"property":"points" if kind=="skater" else "wins","direction":"DESC"},{"property":"playerId","direction":"ASC"}]),
                       "factCayenneExp":"gamesPlayed>=1",
-                      "cayenneExp":f"seasonId={season} and gameTypeId=2"}
+                      "cayenneExp":f"gameTypeId=2 and seasonId<={season} and seasonId>={season}"}
             result = get("https://api.nhle.com/stats/rest/en/"+kind+"/summary?"+urlencode(params))
             rows = result["data"]
             for row in rows:
