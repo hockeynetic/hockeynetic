@@ -85303,11 +85303,13 @@
       ]
     },
     "208": {
+      "identity_version": 2,
       "name": "Felix Unger Sorum",
       "source_birth_date": "2005-09-14",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": true,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484392,
       "birth_date": "2005-09-14",
       "birth_country": "NOR",
@@ -90118,11 +90120,13 @@
       "candidate_details": []
     },
     "221": {
+      "identity_version": 2,
       "name": "Lenni Hameenaho",
       "source_birth_date": "2004-11-07",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": true,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484177,
       "birth_date": "2004-11-07",
       "birth_country": "FIN",
@@ -91470,11 +91474,13 @@
       ]
     },
     "224": {
+      "identity_version": 2,
       "name": "Dmitri Buchelnikov",
       "source_birth_date": "2003-09-06",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": true,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483667,
       "birth_date": "2003-09-06",
       "birth_country": "RUS",
@@ -122875,11 +122881,13 @@
       ]
     },
     "321": {
+      "identity_version": 2,
       "name": "Jayden Perron",
       "source_birth_date": "2005-01-11",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484211,
       "birth_date": "2005-01-11",
       "birth_country": "CAN",
@@ -123120,11 +123128,13 @@
       ]
     },
     "322": {
+      "identity_version": 2,
       "name": "Étienne Morin",
       "source_birth_date": "2005-03-09",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484198,
       "birth_date": "2005-03-09",
       "birth_country": "CAN",
@@ -123456,11 +123466,13 @@
       ]
     },
     "323": {
+      "identity_version": 2,
       "name": "Nico Myatovic",
       "source_birth_date": "2004-12-01",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484201,
       "birth_date": "2004-12-01",
       "birth_country": "CAN",
@@ -123774,11 +123786,13 @@
       ]
     },
     "324": {
+      "identity_version": 2,
       "name": "Isaiah George",
       "source_birth_date": "2004-02-15",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483448,
       "birth_date": "2004-02-15",
       "birth_country": "CAN",
@@ -124178,19 +124192,23 @@
       ]
     },
     "325": {
+      "identity_version": 2,
       "name": "Benjamin Kevan",
       "source_birth_date": "2007-01-03",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "326": {
+      "identity_version": 2,
       "name": "Nathan Villeneuve",
       "source_birth_date": "2006-04-13",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484760,
       "birth_date": "2006-04-13",
       "birth_country": "CAN",
@@ -124505,11 +124523,13 @@
       ]
     },
     "327": {
+      "identity_version": 2,
       "name": "David Goyette",
       "source_birth_date": "2004-03-27",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483449,
       "birth_date": "2004-03-27",
       "birth_country": "CAN",
@@ -124935,11 +124955,13 @@
       ]
     },
     "328": {
+      "identity_version": 2,
       "name": "Miguel Marques",
       "source_birth_date": "2006-03-08",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484778,
       "birth_date": "2006-03-08",
       "birth_country": "CAN",
@@ -125251,11 +125273,13 @@
       ]
     },
     "329": {
+      "identity_version": 2,
       "name": "Aatos Koivu",
       "source_birth_date": "2006-06-22",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484877,
       "birth_date": "2006-06-22",
       "birth_country": "FIN",
@@ -125555,11 +125579,13 @@
       ]
     },
     "330": {
+      "identity_version": 2,
       "name": "Tristan Bertucci",
       "source_birth_date": "2005-07-12",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484146,
       "birth_date": "2005-07-12",
       "birth_country": "CAN",
@@ -126708,11 +126734,13 @@
       ]
     },
     "334": {
+      "identity_version": 2,
       "name": "Filip Ekberg",
       "source_birth_date": "2007-04-14",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485688,
       "birth_date": "2007-04-14",
       "birth_country": "SWE",
@@ -127176,11 +127204,13 @@
       ]
     },
     "335": {
+      "identity_version": 2,
       "name": "Conrad Fondrk",
       "source_birth_date": "2007-06-01",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485390,
       "birth_date": "2007-06-01",
       "birth_country": "USA",
@@ -127415,11 +127445,13 @@
       ]
     },
     "336": {
+      "identity_version": 2,
       "name": "Adam Jecho",
       "source_birth_date": "2006-03-24",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484792,
       "birth_date": "2006-03-24",
       "birth_country": "CZE",
@@ -127821,11 +127853,13 @@
       ]
     },
     "337": {
+      "identity_version": 2,
       "name": "William Whitelaw",
       "source_birth_date": "2005-02-05",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484239,
       "birth_date": "2005-02-05",
       "birth_country": "USA",
@@ -128175,11 +128209,13 @@
       ]
     },
     "338": {
+      "identity_version": 2,
       "name": "Maxim Strbak",
       "source_birth_date": "2005-04-13",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484233,
       "birth_date": "2005-04-13",
       "birth_country": "SVK",
@@ -128553,11 +128589,13 @@
       ]
     },
     "339": {
+      "identity_version": 2,
       "name": "Gleb Trikozov",
       "source_birth_date": "2004-08-12",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483519,
       "birth_date": "2004-08-12",
       "birth_country": "RUS",
@@ -128910,11 +128948,13 @@
       ]
     },
     "340": {
+      "identity_version": 2,
       "name": "Lavr Gashilov",
       "source_birth_date": "2007-09-23",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486256,
       "birth_date": "2007-09-23",
       "birth_country": "RUS",
@@ -129147,11 +129187,13 @@
       ]
     },
     "341": {
+      "identity_version": 2,
       "name": "Alessandro Di Iorio",
       "source_birth_date": "2008-03-17",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486034,
       "birth_date": "2008-03-17",
       "birth_country": "CAN",
@@ -129367,11 +129409,13 @@
       ]
     },
     "342": {
+      "identity_version": 2,
       "name": "Gabriel Eliasson",
       "source_birth_date": "2006-09-09",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484847,
       "birth_date": "2006-09-09",
       "birth_country": "SWE",
@@ -130162,11 +130206,13 @@
       ]
     },
     "344": {
+      "identity_version": 2,
       "name": "Leon Muggli",
       "source_birth_date": "2006-07-09",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484772,
       "birth_date": "2006-07-09",
       "birth_country": "CHE",
@@ -130651,11 +130697,13 @@
       ]
     },
     "345": {
+      "identity_version": 2,
       "name": "Juraj Pekarcik",
       "source_birth_date": "2005-09-12",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484393,
       "birth_date": "2005-09-12",
       "birth_country": "SVK",
@@ -131067,11 +131115,13 @@
       ]
     },
     "346": {
+      "identity_version": 2,
       "name": "Egor Barabanov",
       "source_birth_date": "2006-05-16",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486020,
       "birth_date": "2006-05-16",
       "birth_country": "RUS",
@@ -131313,11 +131363,13 @@
       ]
     },
     "347": {
+      "identity_version": 2,
       "name": "Ryan Chesley",
       "source_birth_date": "2004-02-27",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483430,
       "birth_date": "2004-02-27",
       "birth_country": "USA",
@@ -131704,11 +131756,13 @@
       ]
     },
     "348": {
+      "identity_version": 2,
       "name": "Thomas Vandenberg",
       "source_birth_date": "2008-09-08",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486108,
       "birth_date": "2008-09-08",
       "birth_country": "CAN",
@@ -131988,11 +132042,13 @@
       ]
     },
     "350": {
+      "identity_version": 2,
       "name": "Kamil Bednarik",
       "source_birth_date": "2006-05-26",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484788,
       "birth_date": "2006-05-26",
       "birth_country": "USA",
@@ -132245,11 +132301,13 @@
       ]
     },
     "351": {
+      "identity_version": 2,
       "name": "Mathieu Cataford",
       "source_birth_date": "2005-03-01",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484155,
       "birth_date": "2005-03-01",
       "birth_country": "CAN",
@@ -132580,11 +132638,13 @@
       ]
     },
     "352": {
+      "identity_version": 2,
       "name": "Rudolfs Berzkalns",
       "source_birth_date": "2008-03-03",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486023,
       "birth_date": "2008-03-03",
       "birth_country": "LVA",
@@ -132806,11 +132866,13 @@
       ]
     },
     "353": {
+      "identity_version": 2,
       "name": "Brek Liske",
       "source_birth_date": "2008-01-09",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486063,
       "birth_date": "2008-01-09",
       "birth_country": "CAN",
@@ -133022,11 +133084,13 @@
       ]
     },
     "354": {
+      "identity_version": 2,
       "name": "Luca Romano",
       "source_birth_date": "2007-06-25",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485370,
       "birth_date": "2007-06-25",
       "birth_country": "CAN",
@@ -133492,11 +133556,13 @@
       ]
     },
     "356": {
+      "identity_version": 2,
       "name": "Eriks Mateiko",
       "source_birth_date": "2005-11-18",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484775,
       "birth_date": "2005-11-18",
       "birth_country": "LVA",
@@ -133854,11 +133920,13 @@
       ]
     },
     "357": {
+      "identity_version": 2,
       "name": "Christian Humphreys",
       "source_birth_date": "2006-02-04",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484871,
       "birth_date": "2006-02-04",
       "birth_country": "USA",
@@ -134226,11 +134294,13 @@
       ]
     },
     "358": {
+      "identity_version": 2,
       "name": "Martin Misiak",
       "source_birth_date": "2004-09-30",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484195,
       "birth_date": "2004-09-30",
       "birth_country": "SVK",
@@ -134637,11 +134707,13 @@
       ]
     },
     "359": {
+      "identity_version": 2,
       "name": "Jesse Pulkkinen",
       "source_birth_date": "2004-12-27",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484766,
       "birth_date": "2004-12-27",
       "birth_country": "FIN",
@@ -135728,11 +135800,13 @@
       ]
     },
     "363": {
+      "identity_version": 2,
       "name": "Lars Steiner",
       "source_birth_date": "2007-11-12",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486302,
       "birth_date": "2007-11-12",
       "birth_country": "CHE",
@@ -136056,12 +136130,14 @@
       ]
     },
     "364": {
+      "identity_version": 2,
       "name": "Charlie Trethewey",
       "source_birth_date": "2007-08-02",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "365": {
       "identity_version": 2,
@@ -136090,11 +136166,13 @@
       ]
     },
     "366": {
+      "identity_version": 2,
       "name": "Theodor Hallquisth",
       "source_birth_date": "2007-06-14",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485396,
       "birth_date": "2007-06-14",
       "birth_country": "SWE",
@@ -136703,12 +136781,14 @@
       ]
     },
     "368": {
+      "identity_version": 2,
       "name": "Artyom Gonchar",
       "source_birth_date": null,
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "369": {
       "identity_version": 2,
@@ -137580,11 +137660,13 @@
       ]
     },
     "371": {
+      "identity_version": 2,
       "name": "Clarke Caswell",
       "source_birth_date": "2006-02-02",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485036,
       "birth_date": "2006-02-02",
       "birth_country": "CAN",
@@ -137865,11 +137947,13 @@
       ]
     },
     "372": {
+      "identity_version": 2,
       "name": "Adam Kleber",
       "source_birth_date": "2006-03-24",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484875,
       "birth_date": "2006-03-24",
       "birth_country": "USA",
@@ -138430,11 +138514,13 @@
       ]
     },
     "374": {
+      "identity_version": 2,
       "name": "Andrew Gibson",
       "source_birth_date": "2005-02-13",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484174,
       "birth_date": "2005-02-13",
       "birth_country": "CAN",
@@ -138693,11 +138779,13 @@
       ]
     },
     "375": {
+      "identity_version": 2,
       "name": "Matyas Sapovaliv",
       "source_birth_date": "2004-02-12",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483511,
       "birth_date": "2004-02-12",
       "birth_country": "CZE",
@@ -139109,11 +139197,13 @@
       ]
     },
     "376": {
+      "identity_version": 2,
       "name": "Jack Hughes",
       "source_birth_date": "2003-11-02",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483456,
       "birth_date": "2003-11-02",
       "birth_country": "USA",
@@ -139995,11 +140085,13 @@
       ]
     },
     "378": {
+      "identity_version": 2,
       "name": "Cruz Lucius",
       "source_birth_date": "2004-04-05",
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483479,
       "birth_date": "2004-04-05",
       "birth_country": "USA",
@@ -140269,12 +140361,14 @@
       ]
     },
     "379": {
+      "identity_version": 2,
       "name": "Zach Lansard",
       "source_birth_date": null,
-      "checked_at": "2026-12-24T05:51:16.869193+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "380": {
       "identity_version": 2,
@@ -141052,11 +141146,13 @@
       ]
     },
     "383": {
+      "identity_version": 2,
       "name": "Matthew Gard",
       "source_birth_date": "2007-04-07",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485392,
       "birth_date": "2007-04-07",
       "birth_country": "CAN",
@@ -141670,11 +141766,13 @@
       ]
     },
     "387": {
+      "identity_version": 2,
       "name": "Marek Alscher",
       "source_birth_date": "2004-04-07",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483687,
       "birth_date": "2004-04-07",
       "birth_country": "CZE",
@@ -142603,12 +142701,14 @@
       ]
     },
     "389": {
+      "identity_version": 2,
       "name": "Mikey Berchild",
       "source_birth_date": "2008-02-16",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "390": {
       "identity_version": 2,
@@ -142903,11 +143003,13 @@
       ]
     },
     "391": {
+      "identity_version": 2,
       "name": "Michal Svrcek",
       "source_birth_date": "2007-01-26",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485592,
       "birth_date": "2007-01-26",
       "birth_country": "SVK",
@@ -143476,11 +143578,13 @@
       ]
     },
     "392": {
+      "identity_version": 2,
       "name": "Lukas Fischer",
       "source_birth_date": "2006-09-09",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484810,
       "birth_date": "2006-09-09",
       "birth_country": "USA",
@@ -143778,11 +143882,13 @@
       ]
     },
     "393": {
+      "identity_version": 2,
       "name": "Lasse Boelius",
       "source_birth_date": "2007-03-16",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485374,
       "birth_date": "2007-03-16",
       "birth_country": "FIN",
@@ -144383,11 +144489,13 @@
       ]
     },
     "395": {
+      "identity_version": 2,
       "name": "Tomas Mrsic",
       "source_birth_date": "2006-02-26",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485021,
       "birth_date": "2006-02-26",
       "birth_country": "CAN",
@@ -144753,11 +144861,13 @@
       ]
     },
     "396": {
+      "identity_version": 2,
       "name": "Rasmus Kumpulainen",
       "source_birth_date": "2005-08-08",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484184,
       "birth_date": "2005-08-08",
       "birth_country": "FIN",
@@ -145133,11 +145243,13 @@
       ]
     },
     "397": {
+      "identity_version": 2,
       "name": "Carson Wetsch",
       "source_birth_date": "2006-05-04",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484845,
       "birth_date": "2006-05-04",
       "birth_country": "CAN",
@@ -145491,11 +145603,13 @@
       ]
     },
     "398": {
+      "identity_version": 2,
       "name": "Noah Dower Nilsson",
       "source_birth_date": "2005-04-25",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484161,
       "birth_date": "2005-04-25",
       "birth_country": "SWE",
@@ -146411,11 +146525,13 @@
       ]
     },
     "400": {
+      "identity_version": 2,
       "name": "Jakub Dvorak",
       "source_birth_date": "2005-05-25",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484163,
       "birth_date": "2005-05-25",
       "birth_country": "CZE",
@@ -147055,11 +147171,13 @@
       ]
     },
     "402": {
+      "identity_version": 2,
       "name": "Alexander Rykov",
       "source_birth_date": "2005-07-14",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484402,
       "birth_date": "2005-07-14",
       "birth_country": "RUS",
@@ -147457,11 +147575,13 @@
       ]
     },
     "403": {
+      "identity_version": 2,
       "name": "Angus Booth",
       "source_birth_date": "2004-04-27",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483699,
       "birth_date": "2004-04-27",
       "birth_country": "CAN",
@@ -147865,11 +147985,13 @@
       ]
     },
     "404": {
+      "identity_version": 2,
       "name": "Oscar Holmertz",
       "source_birth_date": "2008-03-21",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486236,
       "birth_date": "2008-03-21",
       "birth_country": "SWE",
@@ -148269,11 +148391,13 @@
       ]
     },
     "405": {
+      "identity_version": 2,
       "name": "Nils Bartholdsson",
       "source_birth_date": "2008-04-25",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486237,
       "birth_date": "2008-04-25",
       "birth_country": "SWE",
@@ -148819,11 +148943,13 @@
       ]
     },
     "407": {
+      "identity_version": 2,
       "name": "Viktor Klingsell",
       "source_birth_date": "2007-02-10",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485436,
       "birth_date": "2007-02-10",
       "birth_country": "SWE",
@@ -149328,11 +149454,13 @@
       ]
     },
     "408": {
+      "identity_version": 2,
       "name": "Riley Patterson",
       "source_birth_date": "2006-03-22",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484874,
       "birth_date": "2006-03-22",
       "birth_country": "CAN",
@@ -149976,11 +150104,13 @@
       ]
     },
     "411": {
+      "identity_version": 2,
       "name": "Jayson Shaugabay",
       "source_birth_date": "2005-04-05",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484226,
       "birth_date": "2005-04-05",
       "birth_country": "USA",
@@ -150332,11 +150462,13 @@
       ]
     },
     "412": {
+      "identity_version": 2,
       "name": "Jakub Stancl",
       "source_birth_date": "2005-04-10",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484229,
       "birth_date": "2005-04-10",
       "birth_country": "CZE",
@@ -151195,11 +151327,13 @@
       ]
     },
     "414": {
+      "identity_version": 2,
       "name": "Aram Minnetian",
       "source_birth_date": "2005-03-19",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484194,
       "birth_date": "2005-03-19",
       "birth_country": "USA",
@@ -151586,11 +151720,13 @@
       ]
     },
     "416": {
+      "identity_version": 2,
       "name": "Rieger Lorenz",
       "source_birth_date": "2004-03-30",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483478,
       "birth_date": "2004-03-30",
       "birth_country": "CAN",
@@ -152271,11 +152407,13 @@
       ]
     },
     "418": {
+      "identity_version": 2,
       "name": "Mikkel Eriksen",
       "source_birth_date": "2007-09-13",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485596,
       "birth_date": "2007-09-13",
       "birth_country": "NOR",
@@ -152791,11 +152929,13 @@
       ]
     },
     "419": {
+      "identity_version": 2,
       "name": "Beckham Edwards",
       "source_birth_date": "2008-01-06",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486036,
       "birth_date": "2008-01-06",
       "birth_country": "CAN",
@@ -153191,11 +153331,13 @@
       ]
     },
     "421": {
+      "identity_version": 2,
       "name": "Maxmilian Curran",
       "source_birth_date": "2006-08-27",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484846,
       "birth_date": "2006-08-27",
       "birth_country": "CZE",
@@ -153789,11 +153931,13 @@
       ]
     },
     "423": {
+      "identity_version": 2,
       "name": "David Lewandowski",
       "source_birth_date": "2007-02-20",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485441,
       "birth_date": "2007-02-20",
       "birth_country": "DEU",
@@ -154179,11 +154323,13 @@
       ]
     },
     "424": {
+      "identity_version": 2,
       "name": "Will Skahan",
       "source_birth_date": "2006-05-14",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484863,
       "birth_date": "2006-05-14",
       "birth_country": "USA",
@@ -154465,11 +154611,13 @@
       ]
     },
     "425": {
+      "identity_version": 2,
       "name": "Matvei Shuravin",
       "source_birth_date": "2006-03-22",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485004,
       "birth_date": "2006-03-22",
       "birth_country": "RUS",
@@ -155167,11 +155315,13 @@
       ]
     },
     "427": {
+      "identity_version": 2,
       "name": "Noah Warren",
       "source_birth_date": "2004-07-15",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483521,
       "birth_date": "2004-07-15",
       "birth_country": "CAN",
@@ -155559,11 +155709,13 @@
       ]
     },
     "428": {
+      "identity_version": 2,
       "name": "Emil Pieniniemi",
       "source_birth_date": "2005-03-02",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484213,
       "birth_date": "2005-03-02",
       "birth_country": "FIN",
@@ -155940,11 +156092,13 @@
       ]
     },
     "429": {
+      "identity_version": 2,
       "name": "Alex Ciernik",
       "source_birth_date": "2004-10-08",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484156,
       "birth_date": "2004-10-08",
       "birth_country": "DEU",
@@ -156440,11 +156594,13 @@
       ]
     },
     "430": {
+      "identity_version": 2,
       "name": "Dylan James",
       "source_birth_date": "2003-10-12",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483459,
       "birth_date": "2003-10-12",
       "birth_country": "CAN",
@@ -156770,19 +156926,23 @@
       ]
     },
     "431": {
+      "identity_version": 2,
       "name": "Danny Zhilkin",
       "source_birth_date": "2003-12-19",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "432": {
+      "identity_version": 2,
       "name": "Calle Odelius",
       "source_birth_date": "2004-05-30",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483498,
       "birth_date": "2004-05-30",
       "birth_country": "SWE",
@@ -157378,11 +157538,13 @@
       ]
     },
     "433": {
+      "identity_version": 2,
       "name": "Aleksanteri Kaskimaki",
       "source_birth_date": "2004-02-06",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483463,
       "birth_date": "2004-02-06",
       "birth_country": "FIN",
@@ -158345,11 +158507,13 @@
       ]
     },
     "436": {
+      "identity_version": 2,
       "name": "Luke Schairer",
       "source_birth_date": "2008-01-30",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486097,
       "birth_date": "2008-01-30",
       "birth_country": "USA",
@@ -158615,11 +158779,13 @@
       ]
     },
     "438": {
+      "identity_version": 2,
       "name": "Viggo Gustafsson",
       "source_birth_date": "2006-09-11",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485000,
       "birth_date": "2006-09-11",
       "birth_country": "SWE",
@@ -159116,11 +159282,13 @@
       ]
     },
     "439": {
+      "identity_version": 2,
       "name": "Tyler Hopkins",
       "source_birth_date": "2007-01-23",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485398,
       "birth_date": "2007-01-23",
       "birth_country": "CAN",
@@ -161061,11 +161229,13 @@
       ]
     },
     "446": {
+      "identity_version": 2,
       "name": "Ethan Procyszyn",
       "source_birth_date": "2006-07-11",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484867,
       "birth_date": "2006-07-11",
       "birth_country": "CAN",
@@ -161349,19 +161519,23 @@
       ]
     },
     "447": {
+      "identity_version": 2,
       "name": "AJ Spellacy",
       "source_birth_date": null,
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "448": {
+      "identity_version": 2,
       "name": "Vinzenz Rohrer",
       "source_birth_date": "2004-09-09",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483507,
       "birth_date": "2004-09-09",
       "birth_country": "AUT",
@@ -161933,14 +162107,14 @@
           }
         },
         {
-          "assists": 15,
+          "assists": 17,
           "gameTypeId": 2,
-          "gamesPlayed": 28,
+          "gamesPlayed": 29,
           "goals": 17,
           "leagueAbbrev": "NL",
           "pim": 10,
-          "plusMinus": 18,
-          "points": 32,
+          "plusMinus": 20,
+          "points": 34,
           "season": 20262027,
           "sequence": 11,
           "teamName": {
@@ -161950,11 +162124,13 @@
       ]
     },
     "449": {
+      "identity_version": 2,
       "name": "Tuomas Uronen",
       "source_birth_date": "2005-03-19",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484466,
       "birth_date": "2005-03-19",
       "birth_country": "FIN",
@@ -162270,11 +162446,13 @@
       ]
     },
     "450": {
+      "identity_version": 2,
       "name": "Kalan Lind",
       "source_birth_date": "2005-01-25",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484187,
       "birth_date": "2005-01-25",
       "birth_country": "CAN",
@@ -162714,11 +162892,13 @@
       ]
     },
     "452": {
+      "identity_version": 2,
       "name": "Paul Ludwinski",
       "source_birth_date": "2004-04-23",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483480,
       "birth_date": "2004-04-23",
       "birth_country": "CAN",
@@ -163004,11 +163184,13 @@
       ]
     },
     "453": {
+      "identity_version": 2,
       "name": "Gavin Hayes",
       "source_birth_date": "2004-05-14",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483453,
       "birth_date": "2004-05-14",
       "birth_country": "USA",
@@ -163759,11 +163941,13 @@
       ]
     },
     "456": {
+      "identity_version": 2,
       "name": "Evan Jardine",
       "source_birth_date": "2007-10-23",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486261,
       "birth_date": "2007-10-23",
       "birth_country": "USA",
@@ -164493,11 +164677,13 @@
       ]
     },
     "459": {
+      "identity_version": 2,
       "name": "Kieren Dervin",
       "source_birth_date": "2007-03-31",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485430,
       "birth_date": "2007-03-31",
       "birth_country": "CAN",
@@ -164993,11 +165179,13 @@
       ]
     },
     "461": {
+      "identity_version": 2,
       "name": "Mac Swanson",
       "source_birth_date": "2006-01-10",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8485102,
       "birth_date": "2006-01-10",
       "birth_country": "DEU",
@@ -166072,11 +166260,13 @@
       ]
     },
     "464": {
+      "identity_version": 2,
       "name": "Carey Terrance",
       "source_birth_date": "2005-05-10",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8484236,
       "birth_date": "2005-05-10",
       "birth_country": "USA",
@@ -166361,12 +166551,14 @@
       ]
     },
     "465": {
+      "identity_version": 2,
       "name": "Cameron Allen",
       "source_birth_date": "2005-01-07",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "not_found",
-      "candidate_ids": []
+      "candidate_ids": [],
+      "candidate_details": []
     },
     "466": {
       "identity_version": 2,
@@ -166721,11 +166913,13 @@
       ]
     },
     "468": {
+      "identity_version": 2,
       "name": "Michael Buchinger",
       "source_birth_date": "2004-04-25",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483427,
       "birth_date": "2004-04-25",
       "birth_country": "CAN",
@@ -166983,11 +167177,13 @@
       ]
     },
     "469": {
+      "identity_version": 2,
       "name": "Julian Lutz",
       "source_birth_date": "2004-02-29",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483483,
       "birth_date": "2004-02-29",
       "birth_country": "DEU",
@@ -167400,11 +167596,13 @@
       ]
     },
     "470": {
+      "identity_version": 2,
       "name": "Alexander Perevalov",
       "source_birth_date": "2004-04-16",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8483501,
       "birth_date": "2004-04-16",
       "birth_country": "RUS",
@@ -167812,7 +168010,7 @@
         {
           "assists": 4,
           "gameTypeId": 2,
-          "gamesPlayed": 31,
+          "gamesPlayed": 32,
           "goals": 11,
           "leagueAbbrev": "VHL",
           "pim": 18,
@@ -167827,11 +168025,13 @@
       ]
     },
     "471": {
+      "identity_version": 2,
       "name": "Olivers Murnieks",
       "source_birth_date": "2008-07-31",
-      "checked_at": "2026-12-24T05:53:35.600507+00:00",
+      "checked_at": "2026-12-25T04:00:11.338274+00:00",
       "alias_checked": false,
       "status": "matched",
+      "identity_method": "name_birth_date",
       "nhl_id": 8486265,
       "birth_date": "2008-07-31",
       "birth_country": "LVA",
