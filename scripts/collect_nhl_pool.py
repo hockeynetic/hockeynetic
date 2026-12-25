@@ -1,0 +1,49 @@
+"""Collect regular-season NHL skaters and goalies, deduplicated by official ID."""
+import json, time
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlencode
+from datetime import datetime, timezone
+
+def get(url):
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url, headers={"User-Agent":"Hockeynetic/1.0"}), timeout=40) as r:
+                return json.load(r)
+        except Exception:
+            if attempt == 2: raise
+            time.sleep(2 ** attempt)
+
+now = datetime.now(timezone.utc)
+year = now.year if now.month >= 9 else now.year - 1
+seasons = [int(f"{y}{y+1}") for y in range(year-2,year+1)]
+players = {}
+coverage = []
+for season in seasons:
+    for kind in ("skater","goalie"):
+        start = 0
+        seen = set()
+        while True:
+            params = {"isAggregate":"false","isGame":"false","start":start,"limit":100,
+                      "sort":json.dumps([{"property":"playerId","direction":"ASC"}]),
+                      "cayenneExp":f"seasonId={season} and gameTypeId=2 and gamesPlayed>=1"}
+            result = get("https://api.nhle.com/stats/rest/en/"+kind+"/summary?"+urlencode(params))
+            rows = result["data"]
+            for row in rows:
+                pid = int(row["playerId"])
+                if int(row["gamesPlayed"]) < 1: continue
+                seen.add(pid)
+                p = players.setdefault(pid,{"nhl_id":pid,"name":row.get("skaterFullName") or row.get("goalieFullName"),"position":row.get("positionCode") or ("G" if kind=="goalie" else None),"seasons":{}})
+                p["seasons"][str(season)] = row
+            start += len(rows)
+            if start >= int(result["total"]): break
+            if not rows: raise RuntimeError("Incomplete pagination")
+            time.sleep(.25)
+        if not seen: raise RuntimeError(f"No results for {season} {kind}")
+        coverage.append({"season":season,"kind":kind,"players":len(seen)})
+out = Path("data/nhl-pool-universe.json")
+out.parent.mkdir(exist_ok=True)
+tmp = out.with_suffix(".tmp")
+tmp.write_text(json.dumps({"source":"NHL Stats REST API","seasons":seasons,"coverage":coverage,"players":sorted(players.values(),key=lambda p:p["nhl_id"])},ensure_ascii=False,separators=(",",":"))+"\n")
+tmp.replace(out)
+print(json.dumps({"unique_players":len(players),"coverage":coverage}))
