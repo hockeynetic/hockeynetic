@@ -25,31 +25,23 @@ print("Collecting seasons ending with",year,flush=True)
 seasons = [int(f"{y}{y+1}") for y in range(year-2,year+1)]
 players = {}
 coverage = []
+teams="ANA BOS BUF CAR CBJ CGY CHI COL DAL DET EDM FLA LAK MIN MTL NJD NSH NYI NYR OTT PHI PIT SEA SJS STL TBL TOR UTA VAN VGK WPG WSH".split()
 for season in seasons:
-    for kind in ("skater","goalie"):
-        print("Collecting",season,kind,flush=True)
-        start = 0
-        seen = set()
-        while True:
-            params = {"isAggregate":"true","isGame":"false","start":start,"limit":100,
-
-                      "factCayenneExp":"gamesPlayed>=1",
-                      "cayenneExp":f"gameTypeId=2 and seasonId<={season} and seasonId>={season}"}
-            result = get("https://api.nhle.com/stats/rest/en/"+kind+"/summary?"+urlencode(params))
-            rows = result["data"]
-            for row in rows:
-                pid = int(row["playerId"])
-                if int(row["gamesPlayed"]) < 1: continue
+    seen=set()
+    for team in teams:
+        data=get(f"https://api-web.nhle.com/v1/club-stats/{team}/{season}/2")
+        for kind in ("skaters","goalies"):
+            for row in data[kind]:
+                if int(row.get("gamesPlayed",0))<1: continue
+                pid=int(row["playerId"])
                 seen.add(pid)
-                p = players.setdefault(pid,{"nhl_id":pid,"name":row.get("skaterFullName") or row.get("goalieFullName"),"position":row.get("positionCode") or ("G" if kind=="goalie" else None),"seasons":{}})
-                p["seasons"][str(season)] = row
-            start += len(rows)
-            if start >= int(result["total"]): break
-            if not rows: raise RuntimeError("Incomplete pagination")
-            time.sleep(.25)
-        if len(seen)<int(result["total"]): raise RuntimeError("Incomplete unique player coverage")
-        if not seen: raise RuntimeError(f"No results for {season} {kind}")
-        coverage.append({"season":season,"kind":kind,"players":len(seen)})
+                name=" ".join(row.get(k,{}).get("default","") for k in ("firstName","lastName"))
+                p=players.setdefault(pid,{"nhl_id":pid,"name":name,"position":row.get("positionCode") or ("G" if kind=="goalies" else None),"seasons":{}})
+                p["seasons"].setdefault(str(season),{})[team]=row
+        print(season,team,len(seen),flush=True)
+        time.sleep(.15)
+    if len(seen)<500: raise RuntimeError(f"Incomplete season {season}: {len(seen)}")
+    coverage.append({"season":season,"teams":len(teams),"players":len(seen)})
 out = Path("data/nhl-pool-universe.json")
 out.parent.mkdir(exist_ok=True)
 tmp = out.with_suffix(".tmp")
