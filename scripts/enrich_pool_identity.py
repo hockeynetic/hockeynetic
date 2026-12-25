@@ -29,3 +29,25 @@ for start in range(0,len(pending),100):
     tmp.replace(out)
     print("Verified",len(cache),"of",len(players),flush=True)
 print("Remaining",sum(not cache.get(str(p["nhl_id"]),{}).get("birth_date") for p in players))
+
+# Audit every player against independent official career totals.
+audit={"players":len(players),"verified":0,"player_seasons":0,"issues":[]}
+for p in players:
+    pid=str(p["nhl_id"])
+    row=cache.get(pid,{})
+    seasons=row.get("career_seasons")
+    totals=row.get("career_totals",{})
+    if not isinstance(seasons,list) or not isinstance(totals.get("gamesPlayed"),int):
+        audit["issues"].append({"id":pid,"reason":"Missing career data"})
+        continue
+    audit["player_seasons"]+=len({r["season"] for r in seasons})
+    diffs={}
+    for k in ("gamesPlayed","goals","assists","points","wins"):
+        if not isinstance(totals.get(k),int): continue
+        values=[r.get(k) for r in seasons]
+        actual=sum(values) if all(isinstance(v,int) for v in values) else None
+        if actual!=totals[k]: diffs[k]={"sum":actual,"official":totals[k]}
+    if diffs: audit["issues"].append({"id":pid,"name":row.get("name"),"differences":diffs})
+    else: audit["verified"]+=1
+Path("data/nhl-career-audit.json").write_text(json.dumps(audit,ensure_ascii=False,indent=2))
+print("CAREER AUDIT",json.dumps(audit,ensure_ascii=False),flush=True)
