@@ -38,14 +38,14 @@ def save(path,obj):
 def main():
     universe=json.loads(Path("data/nhl-pool-universe.json").read_text())
     teams="ANA BOS BUF CAR CBJ CGY CHI COL DAL DET EDM FLA LAK MIN MTL NJD NSH NYI NYR OTT PHI PIT SEA SJS STL TBL TOR UTA VAN VGK WPG WSH".split()
-    for season in universe["seasons"]:
+    for season in reversed(universe["seasons"]):
         ids=set()
         for team in teams:
             for g in get(f"club-schedule-season/{team}/{season}")["games"]:
                 if g["gameType"]==2 and g["gameState"] in ("OFF","FINAL"): ids.add(str(g["id"]))
         path=Path(f"data/pool-games-{season}.json")
         cache=json.loads(path.read_text()) if path.exists() else {}
-        missing=sorted(ids-set(cache))[:250]
+        missing=sorted(ids-set(cache))[:1500]
         with ThreadPoolExecutor(max_workers=4) as pool:
             for gid,rows in pool.map(game,missing): cache[gid]=rows
         save(path,cache)
