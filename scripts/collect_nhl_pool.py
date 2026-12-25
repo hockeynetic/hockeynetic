@@ -31,8 +31,8 @@ for season in seasons:
         start = 0
         seen = set()
         while True:
-            params = {"isAggregate":"true","isGame":"false","start":start,"limit":100,
-                      "sort":json.dumps([{"property":"points" if kind=="skater" else "wins","direction":"DESC"},{"property":"playerId","direction":"ASC"}]),
+            params = {"isAggregate":"true","isGame":"false","start":start,"limit":-1,
+                      "sort":json.dumps([{"property":"points" if kind=="skater" else "wins","direction":"DESC"}],separators=(",",":")),
                       "factCayenneExp":"gamesPlayed>=1",
                       "cayenneExp":f"gameTypeId=2 and seasonId<={season} and seasonId>={season}"}
             result = get("https://api.nhle.com/stats/rest/en/"+kind+"/summary?"+urlencode(params))
@@ -47,6 +47,7 @@ for season in seasons:
             if start >= int(result["total"]): break
             if not rows: raise RuntimeError("Incomplete pagination")
             time.sleep(.25)
+        if len(seen)<int(result["total"]): raise RuntimeError("Incomplete unique player coverage")
         if not seen: raise RuntimeError(f"No results for {season} {kind}")
         coverage.append({"season":season,"kind":kind,"players":len(seen)})
 out = Path("data/nhl-pool-universe.json")
