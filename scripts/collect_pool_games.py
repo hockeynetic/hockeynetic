@@ -36,6 +36,17 @@ def save(path,obj):
     tmp.write_text(json.dumps(obj,separators=(",",":")))
     tmp.replace(path)
 def main():
+    # Inspect official game report schemas before choosing special-teams source.
+    gid="2024020001"
+    for endpoint in ("boxscore","landing","play-by-play"):
+        d=get(f"gamecenter/{gid}/{endpoint}")
+        print("PROBE",endpoint,list(d),flush=True)
+        if endpoint=="boxscore":
+            print("PROBE skater",d["playerByGameStats"]["homeTeam"]["forwards"][0],flush=True)
+        if endpoint=="landing":
+            print("PROBE summary",list(d.get("summary",{})),flush=True)
+    d=get("player/8478402/game-log/20242025/2")
+    print("PROBE game log",d.get("gameLog",[{}])[0],flush=True)
     universe=json.loads(Path("data/nhl-pool-universe.json").read_text())
     teams="ANA BOS BUF CAR CBJ CGY CHI COL DAL DET EDM FLA LAK MIN MTL NJD NSH NYI NYR OTT PHI PIT SEA SJS STL TBL TOR UTA VAN VGK WPG WSH".split()
     for season in reversed(universe["seasons"]):
