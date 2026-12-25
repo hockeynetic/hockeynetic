@@ -1,0 +1,34 @@
+name: NHL pool universe
+on:
+  push:
+    paths:
+      - 'scripts/collect_nhl_pool.py'
+      - '.github/workflows/collect-nhl-pool.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '35 9 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: nhl-pool-universe
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/collect_nhl_pool.py
+      - name: Save official player universe
+        run: |
+          git config user.name hockeynetic-bot
+          git config user.email hockeynetic-bot@users.noreply.github.com
+          git add data/nhl-pool-universe.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh NHL pool universe"
+            git pull --rebase
+            git push
+          fi
