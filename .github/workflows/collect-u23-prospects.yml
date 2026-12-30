@@ -1,0 +1,43 @@
+name: Collect U23 prospects
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/collect-u23-prospects.yml'
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect official NHL data
+        run: |
+          python - <<'PY'
+          import json, urllib.request, pathlib, time
+          teams = 'ANA BOS BUF CAR CBJ CGY CHI COL DAL DET EDM FLA LAK MIN MTL NJD NSH NYI NYR OTT PHI PIT SEA SJS STL TBL TOR UTA VAN VGK WPG WSH'.split()
+          result = {}
+          for team in teams:
+              url = 'https://api-web.nhle.com/v1/prospects/' + team
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(url, timeout=30) as r:
+                          data = json.load(r)
+                      players = [p for k in ('forwards','defensemen','goalies') for p in data[k]]
+                      assert players and all(p.get('id') and p.get('birthDate') for p in players)
+                      result[team] = players
+                      break
+                  except Exception:
+                      if attempt == 2: raise
+                      time.sleep(3)
+              print(team, len(result[team]))
+          assert len(result)==32
+          pathlib.Path('data').mkdir(exist_ok=True)
+          pathlib.Path('data/organization-prospects.json').write_text(json.dumps(result, ensure_ascii=False, separators=(',',':')))
+          PY
+      - name: Save collected identities
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/organization-prospects.json
+          git diff --cached --quiet || (git commit -m 'Refresh official organization prospect identities' && git push)
