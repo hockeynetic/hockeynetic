@@ -762,8 +762,8 @@ function cardRow(p,team,showLineup=false){const tr=make("div","gm-player");const
 
 const GM_PHOTO_EXCEPTIONS={"8473503":"https://assets.nhle.com/mugs/nhl/latest/8473503.png","8477992":"https://assets.nhle.com/mugs/nhl/latest/8477992.png","8480950":"https://assets.nhle.com/mugs/nhl/latest/8480950.png"};
 function draftPhoto(p){if(!p.id.startsWith("nhl-"))return null;const id=p.id.slice(4);if(!/^\d+$/.test(id)||!p.nhlTeam||! /^[A-Z]{3}$/.test(p.nhlTeam))return null;return GM_PHOTO_EXCEPTIONS[id]||"https://assets.nhle.com/mugs/nhl/20262027/"+p.nhlTeam+"/"+id+".png"}
-function draftReveal(p,animate){const card=make("div","gm-reveal"+(animate?" revealing":""));card.dataset.pos=p.pos;const visual=make("div","gm-portrait");const initials=p.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("");visual.append(make("span","gm-portrait-fallback",initials));const url=draftPhoto(p);if(url){const img=make("img");img.alt="";img.addEventListener("load",()=>visual.classList.add("has-photo"),{once:true});img.addEventListener("error",()=>img.remove(),{once:true});img.src=url;visual.append(img)}const info=make("div","gm-reveal-info"),top=make("div","gm-reveal-top");top.append(make("span","gm-position-chip",POSITION_NAMES[p.pos]),make("span",null,p.pos==="C"?(p.nhlTeam?"Entraîneur LNH · "+p.nhlTeam:"Carte fictive"):(p.nhlTeam||"LNH")+" · "+p.age+" ans"));info.append(top,make("h3",null,p.name));const stats=make("div","gm-card-stats");function stat(label,value,cls){const x=make("div","gm-card-stat "+cls);x.append(make("span",null,label),make("b",null,value));return x}if(p.pos==="G")stats.append(stat("GAR",gmDisplayRating(p,"gar"),"gar"));else stats.append(stat("OV",gmDisplayOV(p),"ov"),stat("OFF",gmDisplayRating(p,"off"),"off"),stat("DÉF",gmDisplayRating(p,"def"),"def"));info.append(stats,make("div","gm-reveal-salary",p.pos==="C"?"Bonus permanents · aucun salaire":money(p.salary)+(p.salaryVerified?" · Cap Hit":" · salaire test")));card.append(visual,info);return card}
-function stagePanel(g,animate){const stage=make("div","gm-stage"),top=make("div","gm-stage-top");const latest=g.draft.picks.filter(p=>p.team===gmLocalTeam(g).code).at(-1);top.append(make("strong",null,latest?"Votre dernière sélection":"Votre premier choix"),make("span",null,g.phase==="draft_complete"?"Terminé":g.draft.picks.length+" / "+g.teams.length*15+" choix"));stage.append(top);const track=make("div","gm-round-track");track.setAttribute("aria-label","Progression des 15 rondes");for(let r=1;r<=15;r++)track.append(make("span","gm-round-step "+(r<g.draft.round?"done":r===g.draft.round?"now":"")));stage.append(track);if(latest){const p=gmLocalTeam(g).roster.find(x=>x.id===latest.cardId);if(p)stage.append(draftReveal(p,animate))}else{const empty=make("div","gm-stage-empty");empty.append(make("b",null,"Prêt à piger?"),make("small",null,"La carte reste secrète jusqu’à votre sélection."));stage.append(empty)}return stage}
+function draftReveal(p,animate,teamCode){const card=make("div","gm-reveal"+(animate?" revealing":""));card.dataset.pos=p.pos;if(teamCode){card.dataset.team=teamCode;card.style.setProperty("--team-accent",lookup(teamCode)?.[2]||"#4b9ac4")}const visual=make("div","gm-portrait");const initials=p.name.split(/\s+/).slice(0,2).map(x=>x[0]).join("");visual.append(make("span","gm-portrait-fallback",initials));const url=draftPhoto(p);if(url){const img=make("img");img.alt="";img.addEventListener("load",()=>visual.classList.add("has-photo"),{once:true});img.addEventListener("error",()=>img.remove(),{once:true});img.src=url;visual.append(img)}const info=make("div","gm-reveal-info"),teamBrand=make("div","gm-reveal-team");if(teamCode){teamBrand.append(franchiseLogo(teamCode),make("strong",null,(lookup(teamCode)?.[1]||teamCode)+" · VOTRE ÉQUIPE"))}const top=make("div","gm-reveal-top");top.append(make("span","gm-position-chip",POSITION_NAMES[p.pos]),make("span",null,p.pos==="C"?(p.nhlTeam?"Entraîneur LNH · "+p.nhlTeam:"Carte fictive"):(p.nhlTeam||"LNH")+" · "+p.age+" ans"));if(teamCode)info.append(teamBrand);info.append(top,make("h3",null,p.name));const stats=make("div","gm-card-stats");function stat(label,value,cls){const x=make("div","gm-card-stat "+cls);x.append(make("span",null,label),make("b",null,value));return x}if(p.pos==="G")stats.append(stat("GAR",gmDisplayRating(p,"gar"),"gar"));else stats.append(stat("OV",gmDisplayOV(p),"ov"),stat("OFF",gmDisplayRating(p,"off"),"off"),stat("DÉF",gmDisplayRating(p,"def"),"def"));info.append(stats,make("div","gm-reveal-salary",p.pos==="C"?"Bonus permanents · aucun salaire":money(p.salary)+(p.salaryVerified?" · Cap Hit":" · salaire test")));card.append(visual,info);return card}
+function stagePanel(g,animate){const stage=make("div","gm-stage"),top=make("div","gm-stage-top");const latest=g.draft.picks.filter(p=>p.team===gmLocalTeam(g).code).at(-1);top.append(make("strong",null,latest?"Votre dernière sélection":"Votre premier choix"),make("span",null,g.phase==="draft_complete"?"Terminé":g.draft.picks.length+" / "+g.teams.length*15+" choix"));stage.append(top);const track=make("div","gm-round-track");track.setAttribute("aria-label","Progression des 15 rondes");for(let r=1;r<=15;r++)track.append(make("span","gm-round-step "+(r<g.draft.round?"done":r===g.draft.round?"now":"")));stage.append(track);if(latest){const p=gmLocalTeam(g).roster.find(x=>x.id===latest.cardId);if(p)stage.append(draftReveal(p,animate,gmLocalTeam(g).code))}else{const empty=make("div","gm-stage-empty");empty.append(make("b",null,"Prêt à piger?"),make("small",null,"La carte reste secrète jusqu’à votre sélection."));stage.append(empty)}return stage}
 function draftQuota(counts){const row=make("div","gm-quota-row");for(const k of ["A","D","G","C"]){const x=make("div","gm-quota-item");x.append(make("span",null,{A:"Attaquants",D:"Défenseurs",G:"Gardiens",C:"Coachs"}[k]),make("b",null,counts[k]+" / "+QUOTAS[k]));row.append(x)}return row}
 function draftCap(g,salary){const cap=g.config.cap,box=make("div","gm-cap-box"+(salary>cap?" over":"")),top=make("div","gm-cap-top");top.append(make("span",null,"Masse salariale"),make("b",null,money(salary)+" / "+money(cap)));const track=make("div","gm-cap-track"),fill=make("div");fill.style.width=Math.min(100,100*salary/cap)+"%";track.append(fill);box.append(top,track,make("span","fine",salary>cap?"Dépassement de "+money(salary-cap):"Espace disponible : "+money(cap-salary)));return box}
 
@@ -1312,6 +1312,37 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
  .gm-activity-compact .gm-activity-row>img{width:26px!important;height:26px!important;flex-basis:26px!important}
  .gm-activity-compact .gm-activity-row strong{font-size:12px!important}
  .gm-activity-compact .gm-activity-row span{font-size:10px!important}
+}
+
+
+/* Carte de repêchage : identité visuelle de la franchise du DG */
+.gm-reveal[data-team]{
+ --card-accent:var(--team-accent);
+ color:#f6fbff!important;
+ background:
+  radial-gradient(circle at 100% 0%,color-mix(in srgb,var(--team-accent) 44%,transparent),transparent 58%),
+  linear-gradient(135deg,color-mix(in srgb,var(--team-accent) 50%,#12364f),#09263d 72%,#071d31)!important;
+ border:2px solid var(--team-accent)!important;
+ box-shadow:0 7px 18px #00152288,inset 0 1px #ffffff22,0 0 0 3px color-mix(in srgb,var(--team-accent) 18%,transparent)!important;
+}
+.gm-reveal[data-team]:before{inset:0;width:auto;height:auto;background:linear-gradient(120deg,transparent 45%,color-mix(in srgb,var(--team-accent) 20%,transparent));opacity:1;transform:none}
+.gm-reveal-team{grid-column:1/-1;display:flex;align-items:center;gap:7px;min-width:0;margin-bottom:1px;padding:0 0 7px;border-bottom:1px solid #ffffff28;position:relative}
+.gm-reveal-team img{width:27px;height:27px;object-fit:contain;filter:drop-shadow(0 2px 3px #00152288);flex:none}
+.gm-reveal-team strong{font-size:9px;letter-spacing:.13em;color:#fff;text-shadow:0 1px 3px #001522;line-height:1.2}
+.gm-reveal[data-team] .gm-portrait{background:linear-gradient(145deg,#d7e9f1,#f4f9fc);border:1px solid #ffffff66}
+.gm-reveal[data-team] .gm-reveal-top{color:#d6eaf5}
+.gm-reveal[data-team] .gm-reveal-info h3{color:#fff;text-shadow:0 2px 5px #00152288}
+.gm-reveal[data-team] .gm-reveal-salary{color:#e5f4fc}
+.gm-reveal[data-team] .gm-card-stat{background:#f3f8fb;border-color:#c4d9e5}
+.gm-reveal[data-team] .gm-card-stat span{color:#435d6e}
+.gm-reveal[data-team] .gm-card-stat b{color:#12364f}
+.gm-reveal[data-team] .gm-card-stat.ov{background:var(--team-accent);border-color:var(--team-accent)}
+.gm-reveal[data-team] .gm-card-stat.ov span,.gm-reveal[data-team] .gm-card-stat.ov b{color:#fff;text-shadow:0 1px 2px #00152266}
+@media(max-width:480px){
+ .gm-reveal[data-team]{grid-template-columns:minmax(76px,31%) minmax(0,1fr);gap:8px;padding:9px}
+ .gm-reveal-team{gap:6px;padding-bottom:6px}
+ .gm-reveal-team img{width:24px;height:24px}
+ .gm-reveal-team strong{font-size:8px}
 }
 
 </style></html>
