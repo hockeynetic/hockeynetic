@@ -799,7 +799,7 @@ function dieFace(value,tie=false,index=0){const d=make("span","gm-d20"+(tie?" ti
 function orderList(g,animate=false){const list=make("div","gm-order-list"+(animate?" rolled":""));turnOrderFor(g).forEach((code,i)=>{const t=g.teams.find(x=>x.code===code),row=make("div","gm-order-row"+(t.code===gmLocalTeam(g).code?" mine":"")),info=make("div","gm-order-team"),dice=make("div","gm-order-dice");const rolls=(g.orderDraw?.batches||[]).flatMap(b=>b.rolls.filter(x=>x.team===code).map(x=>x.result));info.append(make("strong",null,t.name),make("small",null,t.code===gmLocalTeam(g).code?"Vous"+(rolls.length>1?" · Départage "+rolls.slice(1).join(" → "):""):(rolls.length>1?"Départage "+rolls.slice(1).join(" → "):"")));if(rolls.length){dice.append(dieFace(rolls[0],false,i));if(rolls.length>1)dice.append(dieFace(rolls.at(-1),true,i))}else dice.append(make("span","fine","Ordre initial"));const logo=make("div","gm-order-logo");logo.append(franchiseLogo(code));row.append(make("span","gm-order-rank",i+1),logo,info,dice);list.append(row)});return list}
 function openingCeremony(g,animate){const shell=make("div","gm-order-ceremony");if(!g.turnOrder){shell.append(dieFace("D20"),make("h3",null,"Qui repêchera en premier?"),make("p",null,"Chaque DG lance un D20. Le plus haut résultat commence. Seuls les DG à égalité relancent."));const button=action("Lancer les D20","gm-order-btn",()=>{button.disabled=true;if(!persistTransition(g.id,g,drawOpeningOrder,true))button.disabled=false});shell.append(button);return shell}const rank=turnOrderFor(g).indexOf(gmLocalTeam(g).code)+1;shell.append(dieFace(rank),make("h3",null,"Vous repêchez "+(rank===1?"1er":rank+"e")+"!"),make("p",null,"L’ordre des DG est fixé pour les 15 rondes et tous les tours du plateau."));const wrap=make("div");wrap.append(shell,orderList(g,animate),make("p","muted",g.orderDraw?.batches.length>1?"Les dés dorés indiquent les départages entre équipes à égalité.":"Aucune égalité : l’ordre est final."));return wrap}
 function orderSummary(g){const box=make("details","gm-order-info"),rank=turnOrderFor(g).indexOf(gmLocalTeam(g).code)+1;box.append(make("summary",null,"Ordre de jeu · Votre rang : "+rank+" / "+g.teams.length),orderList(g));if(!g.orderDraw)box.append(make("div","gm-before-choices","Ordre initial conservé pour cette partie déjà commencée."));return box}
-function resultsForRound(g,round,label){const picks=g.draft.picks.filter(p=>p.round===round);if(!picks.length)return null;const block=make("div");block.append(make("h3",null,label));const list=make("div","gm-lineup-results");for(const pick of picks){const t=g.teams.find(x=>x.code===pick.team),p=t.roster.find(x=>x.id===pick.cardId);if(p)list.append(roundResult(p,t))}block.append(list);return block}
+function resultsForRound(g,round,label){const picks=g.draft.picks.filter(p=>p.round===round);if(!picks.length)return null;const block=make("details","gm-round-results");const summary=make("summary","gm-round-results-summary"),title=make("strong",null,label),meta=make("span",null,picks.length+" sélection"+(picks.length>1?"s":"")+" · Afficher");summary.append(title,meta);block.append(summary);const list=make("div","gm-lineup-results");for(const pick of picks){const t=g.teams.find(x=>x.code===pick.team),p=t.roster.find(x=>x.id===pick.cardId);if(p)list.append(roundResult(p,t))}block.append(list);return block}
 
 function draftPanel(g,animate=false){const panel=make("section","panel gm-draft");panel.id="draft-panel";const heading=make("div","row-head");heading.append(make("h2",null,"Repêchage inaugural"),make("span","gm-kicker",g.phase==="draft_complete"?"15 / 15":Math.min(g.draft.round,15)+" / 15"));panel.append(heading);const error=make("div","error");error.id="draft-error";error.setAttribute("role","alert");
 if(g.phase==="draft_pending"){panel.append(openingCeremony(g,animate));if(!g.turnOrder){panel.append(error);return panel}panel.append(draftQuota({A:0,D:0,G:0,C:0}),make("p","muted","7 attaquants, 5 défenseurs, 2 gardiens et 1 entraîneur par DG. Aucune carte en double, aucune dépense de trésorerie."),make("div","notice","Banque de test : 924 joueurs LNH (identités Hockeynetic), cotes et salaires estimés pour le jeu; 32 entraîneurs-chefs LNH. Les montants ne sont pas des contrats LNH vérifiés."),action("Commencer le repêchage","full",()=>persistTransition(g.id,g,initDraft)),error);return panel}
@@ -1047,4 +1047,123 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
 .gm-match-side .gm-match-rating small{font-size:10px;font-weight:900;letter-spacing:.12em;color:#c7e5f4}
 .gm-match-side .gm-match-rating b{font-size:20px;line-height:1.1;font-weight:900;color:#fff;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.gm-match-side .gm-match-ratings{gap:5px;width:100%}.gm-match-side .gm-match-rating{padding:6px 3px}.gm-match-side .gm-match-rating small{font-size:10px}.gm-match-side .gm-match-rating b{font-size:19px}}
+
+/* Hockey GM · salle de repêchage mobile refresh */
+.gm-draft{background:linear-gradient(180deg,#f4f9fc 0%,#fff 240px);border:1px solid #c7dce8;box-shadow:0 12px 30px #06283d18}
+.gm-draft>.row-head{align-items:center;margin-bottom:10px}
+.gm-draft>.row-head h2{font-size:clamp(20px,5vw,26px);font-weight:900;letter-spacing:-.7px;color:#092f49}
+.gm-draft .gm-kicker{background:#0b3b59;color:#fff;border-radius:999px;padding:6px 11px;font-size:11px;letter-spacing:.4px}
+.gm-order-info{border:1px solid #c5d9e5;border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 3px 10px #0b34500b}
+.gm-order-info>summary{padding:11px 13px;font-size:12px;font-weight:850;color:#123b55;list-style:none;display:flex;align-items:center;gap:8px}
+.gm-order-info>summary:after{content:"＋";margin-left:auto;color:#287da4;font-size:17px}
+.gm-order-info[open]>summary:after{content:"−"}
+.gm-draft-turn{border-radius:13px!important;padding:12px!important;gap:10px!important;box-shadow:0 5px 14px #08263b20}
+.gm-draft-turn-info{gap:3px}
+.gm-draft-turn-info>small{font-size:10px;letter-spacing:1px}
+.gm-draft-turn-info>strong{font-size:clamp(16px,4.6vw,21px);line-height:1.1}
+.gm-stage{border:1px solid #34718e;box-shadow:0 8px 18px #06283d24}
+.gm-stage-top strong{letter-spacing:.5px}
+.gm-round-track{gap:4px}
+.gm-round-step{height:7px;border-radius:99px}
+.gm-reveal{grid-template-columns:minmax(76px,29%) minmax(0,1fr);min-height:112px;padding:8px;gap:8px}
+.gm-portrait{min-height:94px}
+.gm-reveal-info h3{font-size:clamp(16px,4.6vw,22px)}
+.gm-card-stat{min-width:37px;padding:4px 5px}
+.gm-card-stat b{font-size:17px}
+.gm-choices{gap:8px}
+.gm-deck{min-height:112px;border-radius:12px;padding:8px 6px}
+.gm-deck-symbol{width:34px;height:34px;font-size:22px;border-radius:9px}
+.gm-deck-name{font-size:12px}
+.gm-deck-quota,.gm-deck-cta{font-size:10px}
+.gm-quota-row{gap:5px}
+.gm-quota-item{border-radius:9px;padding:7px 2px;background:linear-gradient(180deg,#f7fbfd,#eaf3f8)}
+.gm-quota-item span{font-size:9px;line-height:1.1;min-height:20px}
+.gm-quota-item b{font-size:14px}
+.gm-cap-box{border-radius:11px;padding:10px 12px}
+.gm-round-results{margin:14px 0;border:1px solid #c9dce7;border-radius:12px;background:#fff;overflow:hidden;box-shadow:0 3px 10px #0b34500b}
+.gm-round-results>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px;background:linear-gradient(110deg,#0b3552,#174d6a);color:#fff;border-left:4px solid #e87522;cursor:pointer}
+.gm-round-results>summary::-webkit-details-marker{display:none}
+.gm-round-results>summary:after{content:"＋";font-size:18px;color:#b9d9e8}
+.gm-round-results[open]>summary:after{content:"−"}
+.gm-round-results-summary strong{font-size:12px;line-height:1.2}
+.gm-round-results-summary span{font-size:10px;color:#d5eaf4;white-space:nowrap}
+.gm-round-results .gm-lineup-results{padding:8px;gap:7px}
+.gm-round-results .gm-result-card{border-radius:9px}
+.gm-lineup-list{gap:8px}
+.gm-lineup-team{border-radius:12px;box-shadow:0 4px 12px #08263b10}
+.gm-lineup-team>summary{padding:11px 10px;gap:8px}
+.gm-lineup-body{padding:9px 7px 11px}
+.gm-lineup-banner{border-radius:10px!important}
+.gm-lineup-power{gap:7px!important}
+.gm-lineup-power-item{border-radius:10px!important}
+.gm-line-card{border-radius:9px;box-shadow:0 3px 8px #08263b12}
+.gm-line-card .gm-mini-photo{height:43px}
+.gm-line-person{padding:4px 3px 0}
+.gm-line-person strong{font-size:10px;min-height:2.2em}
+.gm-line-person small{font-size:8px}
+.gm-line-stat{padding:3px 2px}
+.gm-line-stat b{font-size:13px}
+.gm-line-money{font-size:9px;padding:4px 1px}
+.gm-line-card.empty{min-height:70px}
+.gm-draft .gm-source-note{padding:8px 10px;border-radius:8px;background:#edf4f8;color:#567184;line-height:1.35}
+@media(max-width:749px){
+ .gm-draft{padding:12px;margin-top:10px;border-radius:16px}
+ .gm-draft>h3{font-size:15px;margin:15px 0 5px}
+ .gm-draft>p.muted{font-size:11px;line-height:1.35;margin:5px 0 9px}
+ .gm-stage{padding:11px;border-radius:13px;margin:10px 0}
+ .gm-stage-empty{padding:10px 7px}
+ .gm-stage-empty b{font-size:19px}
+ .gm-reveal{grid-template-columns:86px minmax(0,1fr);min-height:102px}
+ .gm-portrait{min-height:88px}
+ .gm-reveal-info h3{font-size:17px}
+ .gm-card-stat span{font-size:8px}
+ .gm-card-stat b{font-size:15px}
+ .gm-result-body{grid-template-columns:36px minmax(0,1fr);gap:6px;padding:7px}
+ .gm-result-body>.gm-mini-photo{height:40px;width:36px}
+ .gm-result-info strong{font-size:11px}
+ .gm-result-info small{font-size:9px}
+ .gm-result-score{grid-column:1/-1;max-width:none;justify-content:flex-start;padding-left:42px}
+ .gm-result-score .gm-line-stat{min-width:35px;max-width:44px;flex:none}
+ .gm-result-score .gm-line-salary{width:auto;margin-left:auto;align-self:center}
+ .gm-lineup-team>summary{gap:7px;padding:9px}
+ .gm-lineup-teamname strong{font-size:13px}
+ .gm-lineup-cap{font-size:11px}
+ .gm-lineup-cap small{font-size:8px}
+ .gm-lineup-body{padding:8px 5px 10px}
+ .gm-lineup-sheet{gap:8px}
+ .gm-lineup-group{padding:7px;border:1px solid #d9e5ec;border-radius:10px;background:#ffffff}
+ .gm-lineup-heading{font-size:11px;margin-bottom:6px}
+ .gm-formation-row{gap:4px;margin-bottom:4px}
+ .gm-line-card{flex-basis:calc((100% - 8px)/3)}
+ .gm-line-card .gm-mini-photo{height:35px}
+ .gm-line-card .gm-mini-photo .gm-initials{font-size:18px}
+ .gm-line-person strong{font-size:9px;min-height:2.2em}
+ .gm-line-stat{padding:3px 1px}
+ .gm-line-stat span{font-size:7px}
+ .gm-line-stat b{font-size:12px}
+ .gm-line-money{font-size:8px}
+ .gm-line-card.empty{min-height:62px}
+ .gm-line-card.empty span{font-size:9px;line-height:1.15}
+ .gm-bench{margin-top:6px}
+ .gm-bench-grid{gap:5px}
+ .gm-round-results{margin:10px 0}
+ .gm-round-results>summary{padding:10px}
+ .gm-round-results .gm-lineup-results{grid-template-columns:1fr}
+ .gm-draft .gm-source-note{font-size:9px}
+}
+@media(max-width:380px){
+ .gm-draft{padding:9px}
+ .gm-draft .gm-kicker{padding:5px 8px}
+ .gm-choices{gap:6px}
+ .gm-deck{min-height:103px}
+ .gm-quota-item span{font-size:8px}
+ .gm-lineup-team>summary{padding:8px 7px}
+ .gm-lineup-cap{font-size:10px}
+ .gm-lineup-body{padding:6px 3px}
+ .gm-lineup-group{padding:5px}
+ .gm-line-card .gm-mini-photo{height:30px}
+ .gm-line-person strong{font-size:8px}
+ .gm-line-stat b{font-size:11px}
+}
+
 </style></html>
