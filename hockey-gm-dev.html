@@ -1512,4 +1512,37 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
  .gm-reveal-team strong{font-size:9px;letter-spacing:.45px}
  .gm-card-stat{padding:5px 2px}
 }
+</style>
+<style id="gm-draft-overall-polish">
+/* Cartes de repêchage : OV mis en vedette, OFF/DÉF différenciés et lisibles. */
+.gm-reveal[data-team] .gm-card-stats{gap:6px;margin:2px 0 9px}
+.gm-reveal[data-team] .gm-card-stat{
+  position:relative;min-height:55px;display:flex;flex-direction:column;justify-content:center;
+  border-radius:10px;padding:6px 4px;overflow:hidden;
+  box-shadow:0 3px 0 #00152235,inset 0 1px 0 #ffffffa8;
+  transition:transform .16s ease,filter .16s ease
+}
+.gm-reveal[data-team] .gm-card-stat span{font-size:9px;font-weight:900;letter-spacing:1px}
+.gm-reveal[data-team] .gm-card-stat b{font-size:clamp(21px,5vw,27px);line-height:1;font-weight:950;letter-spacing:-.7px}
+.gm-reveal[data-team] .gm-card-stat.ov{
+  background:linear-gradient(150deg,color-mix(in srgb,var(--team-accent) 78%,white),var(--team-accent))!important;
+  border:1px solid #ffffffa8!important;box-shadow:0 3px 0 color-mix(in srgb,var(--team-accent) 60%,#001522),inset 0 1px 0 #ffffff88,0 0 13px color-mix(in srgb,var(--team-accent) 40%,transparent)
+}
+.gm-reveal[data-team] .gm-card-stat.ov span,.gm-reveal[data-team] .gm-card-stat.ov b{color:#fff!important;text-shadow:0 1px 3px #00152288}
+.gm-reveal[data-team] .gm-card-stat.off{background:linear-gradient(145deg,#e7f7ff,#b9e5f6)!important;border:1px solid #80c9e8!important;border-bottom:3px solid #42a9d5!important}
+.gm-reveal[data-team] .gm-card-stat.off span{color:#176080!important}
+.gm-reveal[data-team] .gm-card-stat.off b{color:#07577f!important}
+.gm-reveal[data-team] .gm-card-stat.def{background:linear-gradient(145deg,#fff0f1,#f6cbd1)!important;border:1px solid #e9a1ad!important;border-bottom:3px solid #d65368!important}
+.gm-reveal[data-team] .gm-card-stat.def span{color:#8b3443!important}
+.gm-reveal[data-team] .gm-card-stat.def b{color:#9e243a!important}
+.gm-reveal[data-team] .gm-card-stat.gar{background:linear-gradient(145deg,#fff7df,#f4dfa6)!important;border:1px solid #e4c36e!important;border-bottom:3px solid #c49327!important}
+.gm-reveal[data-team] .gm-card-stat.gar span{color:#795515!important}
+.gm-reveal[data-team] .gm-card-stat.gar b{color:#79500b!important}
+@media(max-width:480px){
+ .gm-reveal[data-team] .gm-card-stats{gap:5px}
+ .gm-reveal[data-team] .gm-card-stat{min-height:49px;padding:5px 2px;border-radius:8px}
+ .gm-reveal[data-team] .gm-card-stat span{font-size:8px;letter-spacing:.7px}
+ .gm-reveal[data-team] .gm-card-stat b{font-size:clamp(19px,5.3vw,24px)}
+}
+@media(prefers-reduced-motion:reduce){.gm-reveal[data-team] .gm-card-stat{transition:none}}
 </style></html>
