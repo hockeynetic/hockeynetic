@@ -1216,4 +1216,75 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
 .gm-match-center .gm-match-side>.gm-match-ratings{box-sizing:border-box;min-width:0}
 .gm-match-center .gm-match-side>.gm-match-ratings .gm-match-rating{min-width:0;box-sizing:border-box}
 .gm-match-center .gm-match-side>.gm-match-ratings .gm-match-rating b{grid-column:auto;grid-row:auto}
+
+/* Hockey GM · repêchage en mode aréna : remplacer les surfaces grises/blanches par un habillage de jeu */
+.gm-draft{
+ color:#eff8ff!important;
+ background:
+  radial-gradient(ellipse at 50% 0%,#174d6b 0%,transparent 42%),
+  radial-gradient(ellipse at 100% 35%,#123d58 0%,transparent 48%),
+  linear-gradient(155deg,#071d30 0%,#0b2b43 48%,#071a2b 100%)!important;
+ border:1px solid #31617a!important;
+ box-shadow:0 14px 32px #00101f70,inset 0 1px #ffffff12!important;
+}
+.gm-draft>.row-head h2,.gm-draft>h3{color:#f4fbff!important;text-shadow:0 2px 8px #00152280}
+.gm-draft>p,.gm-draft>p.muted,.gm-draft .muted{color:#c4dce9!important}
+.gm-draft .gm-order-info{
+ background:linear-gradient(145deg,#123b55,#0b2a42)!important;
+ border:1px solid #3a718c!important;
+ box-shadow:0 5px 14px #00152255!important;
+}
+.gm-draft .gm-order-info>summary{color:#f0f8ff!important}
+.gm-draft .gm-order-info>summary:after{color:#ffad52!important}
+.gm-draft .gm-stage{
+ background:linear-gradient(145deg,#103c57,#09263d)!important;
+ border:1px solid #3d7895!important;
+ box-shadow:0 9px 22px #00152270,inset 0 1px #ffffff18!important;
+ color:#f3faff!important;
+}
+.gm-draft .gm-stage-top,.gm-draft .gm-stage-top strong{color:#f4fbff!important}
+.gm-draft .gm-stage-top small,.gm-draft .gm-stage small{color:#c5deeb!important}
+.gm-draft .gm-round-track{background:#ffffff10;border-radius:99px;padding:3px}
+.gm-draft .gm-round-step{background:#456579}
+.gm-draft .gm-cap-box{
+ background:linear-gradient(145deg,#123b55,#0a2941)!important;
+ border:1px solid #3a6c84!important;color:#eff8ff!important;
+}
+.gm-draft .gm-cap-box strong,.gm-draft .gm-cap-box b{color:#fff!important}
+.gm-draft .gm-quota-item{
+ background:linear-gradient(155deg,#194a64,#0c2e47)!important;
+ border:1px solid #47758a!important;
+ box-shadow:inset 0 1px #ffffff16,0 3px 8px #00152250!important;
+ color:#f3faff!important;
+}
+.gm-draft .gm-quota-item span{color:#c9e0ec!important}
+.gm-draft .gm-quota-item b{color:#fff!important}
+.gm-draft .gm-lineup-team{
+ background:linear-gradient(145deg,#123b55,#0a2940)!important;
+ border:1px solid #3b718b!important;
+ box-shadow:0 5px 14px #00152255!important;
+ color:#f2f9ff!important;
+}
+.gm-draft .gm-lineup-team>summary{color:#f4fbff!important}
+.gm-draft .gm-lineup-body{background:linear-gradient(180deg,#0d3049,#081f33)!important}
+.gm-draft .gm-lineup-group{
+ background:linear-gradient(145deg,#143e57,#0b2a42)!important;
+ border:1px solid #3b6d83!important;
+ color:#f4fbff!important;
+}
+.gm-draft .gm-lineup-heading,.gm-draft .gm-lineup-heading small{color:#e7f4fb!important}
+.gm-draft .gm-lineup-banner{color:#fff!important}
+.gm-draft .gm-bench{background:#0a2940!important;border-color:#416a80!important}
+.gm-draft .gm-bench-heading,.gm-draft .gm-bench-heading small{color:#dcecf5!important}
+.gm-draft .gm-source-note{background:#123b55!important;border:1px solid #3b718b!important;color:#d7eaf4!important}
+.gm-draft .gm-round-results{border-color:#3b718b!important}
+.gm-draft .gm-round-results .gm-lineup-results{background:radial-gradient(ellipse at 50% 0,#194b66 0%,#0b2c43 75%)!important}
+.gm-draft .gm-lineup-teamname strong,.gm-draft .gm-lineup-cap{color:#f2f9ff!important}
+.gm-draft .gm-lineup-cap small{color:#c3dce9!important}
+@media(max-width:749px){
+ .gm-draft{padding:12px!important}
+ .gm-draft>.row-head h2{font-size:clamp(20px,5vw,26px)!important}
+ .gm-draft>p.muted{color:#c4dce9!important}
+}
+
 </style></html>
