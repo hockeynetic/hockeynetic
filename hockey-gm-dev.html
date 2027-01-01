@@ -157,6 +157,46 @@
 
 /* Mobile board: breathing room around the five decks */
 @media(max-width:600px){.gm-board .gm-board-center{padding:3% 4%;gap:3px;justify-content:center}.gm-board .gm-board-piles{width:80%;max-width:210px;gap:8px;margin:5px auto 7px}.gm-board .gm-board-pile{width:25%;aspect-ratio:.82;padding:4px 1px;border-radius:5px;flex-shrink:0;box-shadow:2px 2px 0 #aeb9c8,3px 4px 0 var(--pile)}.gm-board .gm-board-pile small{font-size:clamp(5px,1.3vw,7px)}.gm-board .gm-board-pile span{font-size:clamp(6px,1.5vw,9px)}.gm-board .gm-board-pile strong{font-size:clamp(14px,4vw,24px)}.gm-board .gm-board-pile.ready{box-shadow:0 0 8px 3px white,0 0 14px 5px #ffffff80}.gm-board .gm-board-center>h2{font-size:clamp(12px,3.5vw,20px)}.gm-board .gm-board-center>p{font-size:clamp(9px,2.5vw,12px)}.gm-board .gm-board-die{font-size:clamp(20px,6vw,32px)}}
+
+/* Compact mobile table: keep all game actions in the existing flow. */
+@media(max-width:600px){
+.gm-board-live{padding:8px!important;gap:6px}
+.gm-board-live>h2{font-size:19px;margin:2px 0 7px}
+.gm-board-live .gm-table-hero{display:grid;grid-template-columns:36px minmax(0,1fr) 48px;gap:7px;padding:9px;margin:5px 0;align-items:center}
+.gm-board-live .gm-table-hero>img{width:34px;height:34px}
+.gm-board-live .gm-table-identity{gap:2px;min-width:0}
+.gm-board-live .gm-table-identity small{font-size:8px}
+.gm-board-live .gm-table-identity strong{font-size:14px;line-height:1.15}
+.gm-board-live .gm-table-identity span{font-size:10px;line-height:1.2}
+.gm-board-live .gm-table-progress{display:flex;flex-direction:column;gap:3px;border:0;padding:0;margin:0;grid-column:3;grid-row:1;min-width:0;text-align:center}
+.gm-board-live .gm-table-progress small,.gm-board-live .gm-table-progress span{display:none}
+.gm-board-live .gm-table-progress strong{font-size:15px;white-space:nowrap}
+.gm-board-live .gm-table-track{width:100%;height:4px}
+.gm-board-live .gm-turn-queue{padding:5px 7px;margin:5px 0}
+.gm-board-live .gm-turn-queue-head{margin:0 0 4px;gap:4px}
+.gm-board-live .gm-turn-queue-head h3{font-size:10px;margin:0}
+.gm-board-live .gm-turn-queue-head span{font-size:9px}
+.gm-board-live .gm-turn-queue-grid{display:flex;overflow-x:auto;gap:4px;padding:2px;scrollbar-width:thin}
+.gm-board-live .gm-turn-team{flex:1 0 45px;min-width:45px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 2px;gap:2px;text-align:center;border-radius:6px}
+.gm-board-live .gm-turn-team img{width:25px;height:25px}
+.gm-board-live .gm-turn-team-info{display:block}
+.gm-board-live .gm-turn-team-info strong{font-size:9px;white-space:nowrap}
+.gm-board-live .gm-turn-team-info small{display:none}
+.gm-board-live .gm-board-command{display:flex;align-items:center;justify-content:space-between;gap:5px;padding:5px 7px;margin:5px 0}
+.gm-board-live .gm-board-command>div{min-width:0}
+.gm-board-live .gm-board-command strong{font-size:11px}
+.gm-board-live .gm-board-command span{font-size:10px}
+.gm-board-live .gm-board-command .btn{width:auto;flex-shrink:0;font-size:11px;padding:7px 9px;margin:0}
+.gm-board-live .gm-table-legend{padding:4px;gap:3px 6px;margin:5px 0}
+.gm-board-live .gm-table-legend small{font-size:8px}
+.gm-board-live .gm-board-action{padding:8px;margin:6px 0}
+.gm-board-live .gm-board-action>h2{font-size:17px;margin:3px 0}
+.gm-board-live .gm-event-card.gm-event-back,.gm-board-live .gm-event-card.gm-event-face{max-width:205px;min-height:0;padding:13px 10px;gap:8px;margin:8px auto 12px}
+.gm-board-live .gm-event-back .gm-event-symbol{width:62px;height:62px;font-size:44px}
+.gm-board-live .gm-event-back h2{font-size:17px}
+.gm-board-live .gm-event-teaser{font-size:10px}
+.gm-board-live .gm-event-back button{padding:8px;font-size:12px}
+}
 </style>
 <style>[hidden]{display:none!important}.gm-home{padding:28px 0}.gm-home-intro{margin-bottom:24px}.gm-home-intro h2{font-size:clamp(25px,5vw,42px);margin:8px 0}.gm-home-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.gm-home-options button{display:grid;gap:16px;text-align:left;border:1px solid #285875;border-radius:14px;background:linear-gradient(135deg,#08263b,#165a7b);color:white;padding:32px;min-height:190px}.gm-home-options button:hover{border-color:#d9b56a;box-shadow:0 6px 20px #08263b22}.gm-home-options strong{font-size:26px}.gm-home-options small{color:#b9d9e7;letter-spacing:1px}.gm-home-options span{font-size:14px}#gm-return{margin-bottom:18px}#setup.setup-grid{grid-template-columns:minmax(0,1fr)!important}#setup .teams-panel{grid-column:1!important;grid-row:2!important}#setup .sticky{grid-column:1!important;grid-row:3!important;position:static!important;width:100%!important;max-width:none!important}#setup .panel{min-width:0!important}@media(max-width:650px){.gm-home-options{grid-template-columns:1fr}.gm-home-options button{min-height:145px;padding:22px}}</style><style id="gm-config-game-style">
 #create-view .gm-config{background:linear-gradient(135deg,#071e30,#103b53);color:#f1f8fc;border:1px solid #27566c;padding:clamp(16px,3vw,32px);box-shadow:0 12px 30px #09283e25}
