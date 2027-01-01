@@ -252,12 +252,34 @@
 .gm-board-live>.gm-hand{background:#182d40;border-color:#52677c}.gm-board-live>.gm-hand summary{color:#d8c4f8}.gm-board-live>.gm-order-info{color:#132e40}
 @media(max-width:600px){.gm-board-live{padding:10px}.gm-board-live .gm-table-hero{gap:9px;flex-wrap:wrap;padding:12px}.gm-board-live .gm-table-identity{flex:1 1 65%}.gm-board-live .gm-table-progress{flex:1 1 100%;border-left:0;border-top:1px solid #ffffff30;padding:8px 0 0;grid-template-columns:minmax(0,1fr) auto;text-align:left;align-items:center}.gm-board-live .gm-table-progress strong{font-size:19px;text-align:right}.gm-board-live .gm-table-track{align-self:center}.gm-turn-queue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gm-turn-queue-head{flex-wrap:wrap}.gm-board-command{flex-direction:column;align-items:stretch}.gm-board-command .btn{width:100%}.gm-board-wait span{margin-left:0;width:100%}.gm-board-live .gm-table-legend small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.gm-board-live .gm-table-hero.gm-turn-mine{animation:none}}
-</style></head>
+</style><style id="gm-main-menu-refresh">
+#home-view .gm-home-intro{margin-bottom:26px}
+#home-view .gm-home-intro>small{font-size:12px;font-weight:800;letter-spacing:.10em;color:#486779}
+#home-view .gm-home-intro h2{line-height:1.14;letter-spacing:-.035em;margin:12px 0}
+#home-view .gm-home-options{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#home-view .gm-home-options>button{--menu-accent:#82c6e2;display:flex;flex-direction:column;align-items:stretch;gap:14px;position:relative;min-height:238px;min-width:0;padding:25px;text-align:left;overflow:hidden;background:linear-gradient(135deg,#0d2537,#173e55);border:1px solid #3a6076;border-top:4px solid var(--menu-accent);color:#f5fbff;border-radius:15px;box-shadow:0 6px 15px #092c3d14;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+#home-view .gm-home-options>#tab-saves{--menu-accent:#a5b6e8;background:linear-gradient(135deg,#14273d,#223b59)}
+#home-view .gm-home-options>#tab-rooms{--menu-accent:#64e6c2;background:linear-gradient(135deg,#103e3e,#123143 78%);border-color:#58ad9b;border-top-color:var(--menu-accent);box-shadow:0 5px 19px #0d655b25}
+#home-view .gm-home-options>button:hover{transform:translateY(-3px);border-color:var(--menu-accent);box-shadow:0 11px 25px #0a344b36}
+#home-view .gm-home-options>button:focus-visible{outline:3px solid #166d9a;outline-offset:4px}
+#home-view .gm-home-options .gm-menu-mode{display:flex;align-items:center;gap:7px;font-size:11px;line-height:1.35;font-weight:800;letter-spacing:.085em;color:var(--menu-accent)}
+#home-view .gm-menu-mode i{display:inline-block;width:7px;height:7px;flex:none;background:#64e6c2;border-radius:50%;box-shadow:0 0 8px #64e6c266}
+#home-view .gm-home-options>button>strong{font-size:clamp(21px,2.2vw,28px);line-height:1.13;letter-spacing:-.025em;color:#f5fbff}
+#home-view .gm-home-options #save-count{display:inline-block;vertical-align:middle;font-size:12px;font-weight:800;color:#e2e8ff;background:#ffffff1a;border-radius:6px;padding:3px 6px;letter-spacing:0}
+#home-view .gm-home-options #save-count:empty{display:none}
+#home-view .gm-home-options .gm-menu-description{font-size:14px;line-height:1.5;color:#cee1ed;flex:1}
+#home-view .gm-home-options .gm-menu-action{border-top:1px solid #ffffff29;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--menu-accent);font-size:13px;font-weight:800;line-height:1.4}
+#home-view .gm-menu-action b{font-size:21px;line-height:1;font-weight:500}
+@media(max-width:880px){#home-view .gm-home-options>button{padding:20px;min-height:220px;gap:12px}}
+@media(max-width:700px){#home-view .gm-home-options{grid-template-columns:1fr;gap:12px}#home-view .gm-home-options>button{min-height:0;padding:20px;gap:10px}#home-view .gm-home-options>button>strong{font-size:24px}}
+@media(prefers-reduced-motion:reduce){#home-view .gm-home-options>button{transition:none}#home-view .gm-home-options>button:hover{transform:none}}
+</style>
+</head>
 <body>
 <header><div class="head"><div class="brand">HOCKEYNETIC<span>Hockey GM</span></div><a class="back" href="index.html">← Hockeynetic</a></div></header>
 <section class="hero"><div><span class="tag">Développement · v0.3.1</span><h1>Hockey GM</h1><p>Bâtissez votre franchise. Affrontez des DG aux stratégies distinctes. Visez le championnat.</p></div></section>
 <main class="shell">
-<nav id="gm-return" hidden><button class="btn secondary" id="gm-home" type="button">← Menu principal</button></nav><section id="home-view" class="gm-home"><div class="gm-home-intro"><small>HOCKEYNETIC · MODE DIRECTEUR GÉNÉRAL</small><h2>À vous de bâtir votre dynastie.</h2><p>Repêchez, négociez et dirigez votre franchise.</p></div><div class="gm-home-options"><button id="tab-create" type="button"><small>01 · COMMENCER</small><strong>Nouvelle partie</strong><span>Configurez votre ligue et choisissez votre franchise. →</span></button><button id="tab-saves" type="button"><small>02 · REPRENDRE</small><strong>Charger une partie <span id="save-count"></span></strong><span>Retrouvez vos saisons sauvegardées. →</span></button><button id="tab-rooms" type="button"><small>03 · MULTIJOUEUR</small><strong>Salons privés</strong><span>Créer un salon ou rejoindre un ami avec un code. →</span></button></div></section>
+<nav id="gm-return" hidden><button class="btn secondary" id="gm-home" type="button">← Menu principal</button></nav><section id="home-view" class="gm-home"><div class="gm-home-intro"><small>HOCKEYNETIC · MODE DIRECTEUR GÉNÉRAL</small><h2>À vous de bâtir votre dynastie.</h2><p>Repêchez, négociez et dirigez votre franchise.</p></div><div class="gm-home-options"><button id="tab-create" type="button"><small class="gm-menu-mode">SOLO · NOUVELLE SAISON</small><strong>Nouvelle partie</strong><span class="gm-menu-description">Configurez votre ligue et choisissez votre franchise.</span><span class="gm-menu-action">Créer une saison <b aria-hidden="true">→</b></span></button><button id="tab-saves" type="button"><small class="gm-menu-mode">SOLO · SAUVEGARDES</small><strong>Charger une partie <span id="save-count"></span></strong><span class="gm-menu-description">Retrouvez vos saisons sauvegardées.</span><span class="gm-menu-action">Mes sauvegardes <b aria-hidden="true">→</b></span></button><button id="tab-rooms" type="button"><small class="gm-menu-mode"><i aria-hidden="true"></i> MULTIJOUEUR EN LIGNE</small><strong>Salons privés</strong><span class="gm-menu-description">Créez votre ligue privée ou rejoignez vos amis avec un code d’invitation.</span><span class="gm-menu-action">Jouer avec des amis <b aria-hidden="true">→</b></span></button></div></section>
 <div id="storage-warning" class="notice" hidden role="alert"></div>
 <section id="create-view" hidden><div class="gm-setup-banner"><div><small>MODE DIRECTEUR GÉNÉRAL</small><h2>Une nouvelle saison commence.</h2><p>Choisissez votre franchise, configurez votre ligue et bâtissez votre équipe.</p></div><div class="gm-setup-rink" aria-hidden="true"><i></i></div></div>
 <form id="setup" class="grid setup-grid">
