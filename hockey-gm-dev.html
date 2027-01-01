@@ -1345,4 +1345,29 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
  .gm-reveal-team strong{font-size:8px}
 }
 
+
+/* Quartier général : en-tête d'équipe plus compact */
+.season-head{padding:16px!important;margin-bottom:8px!important}
+.season-head .detail-title{gap:10px!important;margin-bottom:12px!important;min-width:0}
+.season-head .gm-hq-logo{width:64px!important;height:64px!important}
+.season-head .gm-hq-kicker{font-size:9px!important;letter-spacing:.13em!important}
+.season-head h2{font-size:clamp(22px,3vw,32px)!important;line-height:1.04!important;margin:3px 0!important}
+.season-head .gm-hq-sub{font-size:12px!important;line-height:1.2}
+.season-head .season-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
+.season-head .season-metrics>*{min-width:0;padding:8px 9px!important;border-radius:9px!important}
+.season-head .season-metrics span{font-size:10px!important;line-height:1.1!important}
+.season-head .season-metrics strong{display:block;font-size:clamp(15px,2vw,21px)!important;line-height:1.15!important;letter-spacing:-.45px!important;overflow-wrap:anywhere}
+@media(max-width:600px){
+ .season-head{padding:11px!important}
+ .season-head .detail-title{gap:8px!important;margin-bottom:8px!important}
+ .season-head .gm-hq-logo{width:48px!important;height:48px!important}
+ .season-head .gm-hq-kicker{font-size:8px!important}
+ .season-head h2{font-size:21px!important;line-height:1.05!important}
+ .season-head .gm-hq-sub{font-size:10px!important}
+ .season-head .season-metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important}
+ .season-head .season-metrics>*{padding:6px 8px!important;border-radius:8px!important}
+ .season-head .season-metrics span{font-size:9px!important}
+ .season-head .season-metrics strong{font-size:17px!important}
+}
+
 </style></html>
