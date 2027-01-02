@@ -646,6 +646,7 @@ const GM_PHILOSOPHY="Chaque DG virtuel cherche à maximiser les chances de gagne
 const DIFFICULTIES={"Facile":"Adversaires plus indulgents dans leurs décisions.","Normal":"Adversaires avec des stratégies cohérentes et équilibrées.","Difficile":"Adversaires qui évaluent plus soigneusement leurs options.","Expert":"Adversaires qui optimisent davantage leurs décisions, sans avantage caché."};
 const RULES={draftRounds:15,roster:{A:{min:7,max:10,active:6},D:{min:5,max:7,active:4},G:{min:2,max:3,active:1},C:{min:1,max:1,active:1}},board:"S A E M R D E M A R L M G E R A M D E C R M A E D R L M E G E A R M D E L C R M".split(" "),retention:false,homeAdvantage:false};
 const $=id=>document.getElementById(id), clone=x=>JSON.parse(JSON.stringify(x)), lookup=code=>TEAMS.find(t=>t[0]===code);
+function gmNormalizeTeamNames(g){if(Array.isArray(g?.teams))for(const t of g.teams){const canonical=lookup(t.code)?.[1];if(canonical)t.name=canonical;}return g;}
 function randomInt(n){if(!Number.isInteger(n)||n<1)throw Error("Tirage invalide");const a=new Uint32Array(1),limit=4294967296-4294967296%n;do{crypto.getRandomValues(a)}while(a[0]>=limit);return a[0]%n}
 function resolveProfile(value,map){const keys=Object.keys(map);return value==="Aléatoire"?keys[randomInt(keys.length)]:value}
 function selectOptions(el,values,selected){el.replaceChildren(...values.map(v=>{const o=document.createElement("option");o.value=String(v);o.textContent=String(v);o.selected=String(v)===String(selected);return o}))}
@@ -655,8 +656,8 @@ function newGame(config,slots){validate(config,slots);const id=crypto.randomUUID
 // Local perspective is deliberately outside shared game state.
 const gmLocalFranchises=new Map();
 function gmLocalTeam(g){const code=gmLocalFranchises.get(g.id);return (code?g.teams.find(t=>t.code===code&&t.human):null)||g.teams[0]}
-function saveGame(g,storage=localStorage){if(g.version!==VERSION||!g.id)throw Error("Sauvegarde invalide.");storage.setItem(PREFIX+g.id,JSON.stringify(g))}
-function readGame(id,storage=localStorage){const raw=storage.getItem(PREFIX+id);if(!raw)return null;const g=JSON.parse(raw);if(g.version!==VERSION||g.id!==id||!Array.isArray(g.teams)||!g.config||!Array.isArray(g.calendar))throw Error("Format de sauvegarde non reconnu.");if(g.phase!=="draft_pending"&&!g.turnOrder)g.turnOrder=g.teams.map(t=>t.code);return g}
+function saveGame(g,storage=localStorage){if(g.version!==VERSION||!g.id)throw Error("Sauvegarde invalide.");gmNormalizeTeamNames(g);storage.setItem(PREFIX+g.id,JSON.stringify(g))}
+function readGame(id,storage=localStorage){const raw=storage.getItem(PREFIX+id);if(!raw)return null;const g=JSON.parse(raw);if(g.version!==VERSION||g.id!==id||!Array.isArray(g.teams)||!g.config||!Array.isArray(g.calendar))throw Error("Format de sauvegarde non reconnu.");gmNormalizeTeamNames(g);if(g.phase!=="draft_pending"&&!g.turnOrder)g.turnOrder=g.teams.map(t=>t.code);return g}
 function listGames(storage=localStorage){const entries=[];for(let i=0;i<storage.length;i++){const key=storage.key(i);if(key&&key.startsWith(PREFIX)){try{const g=readGame(key.slice(PREFIX.length),storage);if(g&&g.teams.filter(t=>t.human).length===1)entries.push(g)}catch{}}}return entries.sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt))}
 let slots=[{code:"MTL"},{code:"BOS"},{code:"COL"},{code:"TOR"}];let currentView="home";
 function resizeSlots(n){while(slots.length<n){const team=TEAMS.find(t=>!slots.some(s=>s.code===t[0]));slots.push({code:team[0]})}slots=slots.slice(0,n)}
@@ -694,6 +695,7 @@ section("7. Classement","Victoire : 2 points. Défaite en prolongation ou en tir
 section("Blessures et suspensions","Une blessure réduit OFF et DÉF ou GAR de 2 pendant deux matchs. Une suspension rend un patineur indisponible pour un match. Les salaires restent inchangés. Une nouvelle formation est proposée et doit être confirmée par le DG humain.");section("Fatigue des gardiens","Le seuil de départs consécutifs sans pénalité dépend de la cote GAR : GAR 90+ = 5 départs; 85–89 = 4; 80–84 = 3; moins de 80 = 2. Chaque départ au-delà du seuil réduit la force DÉF collective du club de 2 points, jusqu’à un maximum de −6. La pénalité touche la moyenne défensive de l’équipe et non la cote individuelle du gardien. Un match complet de repos remet le compteur à zéro. En séries, la fatigue est réinitialisée entre les matchs.");section("8. Revenus","Sur une case Revenus, lancez un D6. Chaque point rapporte 1 M$ à la banque de la franchise.");
 return box}
 function renderDetail(g,animate=false){
+ gmNormalizeTeamNames(g);
  const root=$("detail-view"),done=g.phase==="draft_complete",human=gmLocalTeam(g);
  if(seasonGame!==g.id){seasonGame=g.id;seasonTab=null;seasonSub="calendar"}
  if(g.lineupReview)seasonTab="lineup";if(!seasonTab||done&&seasonTab==="draft")seasonTab=done?"board":"draft";
