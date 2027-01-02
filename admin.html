@@ -366,4 +366,17 @@ html.hn-admin-portal .member-portal-card[hidden]{display:none!important}
  #memberAdmin .member-role-save{flex:1}
  #memberAdmin .member-card-actions button{min-height:38px}
 }
+</style><style id="gmCoachPageStyles">
+#workspace.gm-coach-only>section:not(#gmCoachPage),#workspace.gm-coach-only>.workspacebar,#workspace.gm-coach-only>#gmBulkEditor{display:none!important}
+#gmCoachPage{display:block!important;min-height:calc(100vh - 96px);padding:clamp(12px,2vw,28px);background:#f1f5f8;border:1px solid #dce5ec;border-radius:12px;color:#173044}
+#gmCoachPage[hidden]{display:none!important}
+.gmCoachHero{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#07334d;color:white;border-radius:10px;padding:22px 24px;margin-bottom:16px}
+.gmCoachHero .eyebrow{color:#a9c9dc}.gmCoachHero h2{font-size:clamp(23px,3vw,32px);margin:6px 0;color:white}.gmCoachHero p{margin:4px 0 0;color:#d4e4ee;max-width:680px}
+.gmCoachHero button{background:white;color:#07334d;font-weight:700;min-height:40px}
+.gmCoachToolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:white;border:1px solid #dce5ec;border-radius:9px;padding:14px 16px;margin-bottom:12px}
+.gmCoachToolbar>div:first-child{display:grid;gap:4px}.gmCoachToolbar strong{font-size:17px;color:#07334d}.gmCoachToolbar small{color:#617789}
+.gmCoachActions{display:flex;gap:8px;flex-wrap:wrap}.gmCoachActions button{min-height:40px;font-weight:700}.gmCoachActions [data-add]{background:white;color:#07334d;border:1px solid #b9cbd8}.gmCoachActions [data-save]{background:#07334d;color:white}
+.gmCoachTableWrap{overflow:auto;background:white;border:1px solid #dce5ec;border-radius:9px;max-height:calc(100vh - 310px)}
+.gmCoachTable{width:100%;min-width:690px;border-collapse:separate;border-spacing:0}.gmCoachTable thead{position:sticky;top:0;z-index:2;background:#07334d;color:white}.gmCoachTable th{padding:12px 14px;text-align:left;font-size:11px;letter-spacing:.35px;white-space:nowrap}.gmCoachTable td{padding:7px 10px;border-bottom:1px solid #e5ebf0}.gmCoachTable tbody tr:nth-child(even){background:#f0f5f9}.gmCoachTable tbody tr:hover{background:#e4eef5}.gmCoachTable input{width:100%;min-width:0;border:1px solid transparent;background:transparent;padding:8px 7px;text-align:center;font-weight:600;color:#173044}.gmCoachTable input:focus{background:white;border-color:#8eafc4;outline:2px solid #c4d9e7}.gmCoachTable .gmCoachTeam{max-width:80px;font-weight:800;text-align:left}.gmCoachTable .gmCoachName{text-align:left;min-width:220px;font-weight:750}.gmCoachTable .gmCoachRating{max-width:105px}.gmCoachOV{font-weight:900;color:#07334d;font-size:16px;text-align:center;font-variant-numeric:tabular-nums;background:#e6f0f6}.gmCoachRemove{background:white;color:#9b2d2d;border:1px solid #e4caca;padding:6px 10px}.gmCoachStatus{font-size:12px;color:#617789;margin:10px 2px}
+@media(max-width:650px){#workspace.gm-coach-only{padding:6px!important;min-width:0}.gmCoachHero{padding:16px;align-items:flex-start}.gmCoachHero h2{font-size:22px}.gmCoachHero button{width:100%}.gmCoachToolbar{padding:10px;align-items:stretch}.gmCoachActions{width:100%}.gmCoachActions button{flex:1}.gmCoachTableWrap{max-height:70dvh}.gmCoachTable{min-width:620px}.gmCoachTable th{padding:9px 8px}.gmCoachTable td{padding:5px 6px}.gmCoachTable .gmCoachName{min-width:180px}}
 </style></html>
