@@ -1630,4 +1630,36 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
  .gm-cal-period{grid-template-columns:72px 1fr auto;font-size:11px}
  .gm-cal-period-dice{font-size:10px}
 }
+
+/* Harmonisation du calendrier avec l'identité Hockey GM : bleu profond, contrastes nets */
+.gm-cal-day{background:linear-gradient(145deg,#0b3049,#0e3d5a);border-color:#245773;box-shadow:0 7px 20px #00152145}
+.gm-cal-dayhead{background:linear-gradient(100deg,#071f33,#125879);border-bottom:1px solid #2a617c}
+.gm-cal-games{background:transparent}
+.gm-cal-match{background:linear-gradient(145deg,#123e59,#0d3049);border:1px solid #32617b;box-shadow:inset 0 1px #ffffff12,0 3px 9px #00152155}
+.gm-cal-team-side{color:#f1f7fb}
+.gm-cal-score{color:#d5e8f2}
+.gm-cal-match:hover,.gm-cal-match:focus-visible{background:linear-gradient(145deg,#195474,#10405d);border-color:#55b4d5;box-shadow:0 6px 15px #00152170}
+.gm-cal-match.selected{background:linear-gradient(145deg,#17658a,#104767);border:2px solid #55c2e6;box-shadow:0 0 0 3px #55c2e626}
+.gm-cal-match.is-done .gm-cal-score,.gm-cal-match.is-done .gm-cal-card-status{color:#71dfb4}
+.gm-cal-match.is-live{background:linear-gradient(145deg,#59431f,#3e321e);border-color:#d49a3c}
+.gm-cal-match.is-live .gm-cal-team-side,.gm-cal-match.is-live .gm-cal-score{color:#fff4dc}
+.gm-cal-match.is-live .gm-cal-card-status{color:#ffd078}
+.gm-cal-card-status{color:#a9c3d2}
+.gm-cal-detail{background:linear-gradient(145deg,#0d3853,#08283f);border:1px solid #2d617c;color:#f1f7fb;box-shadow:inset 0 1px #ffffff12,0 6px 18px #00152150}
+.gm-cal-detail-title>small{color:#9fc3d5}
+.gm-cal-detail-side{color:#f5f9fc}
+.gm-cal-detail-side b{color:#67c8e8}
+.gm-cal-detail-dash{color:#9bb8c8}
+.gm-cal-periods{background:linear-gradient(145deg,#174761,#10354e);border:1px solid #2c6079}
+.gm-cal-periods>strong{color:#a9ccdc}
+.gm-cal-period{border-bottom-color:#315d73;color:#edf6fa}
+.gm-cal-period-dice{color:#b6cfdb}
+.gm-cal-empty{background:#17445e;color:#c6dce7;border:1px solid #32647c}
+.gm-cal-detail .gm-goal-summary{background:linear-gradient(145deg,#123e59,#0b3049);border:1px solid #2d6079;color:#f1f7fb}
+.gm-cal-detail .gm-goal-summary h4{color:#b9d7e4}
+.gm-cal-detail .gm-goal-event{border-bottom-color:#315b70}
+.gm-cal-detail .gm-goal-event small{color:#b6d0dc}
+@media(max-width:600px){
+ .gm-cal-detail{background:linear-gradient(145deg,#0d3853,#08283f)}
+}
 </style></html>
