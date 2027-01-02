@@ -749,7 +749,59 @@ if(pending){const resolved=pending.tile==="R"&&Number.isInteger(pending.revenueD
 
 function gmTeamMark(code,label=code){const b=make("span","gm-stat-team");b.style.setProperty("--team",lookup(code)?.[2]||"#013254");const img=franchiseLogo(code);img.loading="lazy";b.append(img,make("strong","gm-team-label-desktop",label),make("strong","gm-team-label-mobile",code));if(gmSharedRoomId&&gmRoomTeamUsernames?.[code])b.append(make("small","gm-team-online-user","@"+gmRoomTeamUsernames[code]));return b}
 function gmStatsHeader(title,sub){const h=make("div","gm-stat-header");h.append(make("small",null,"HOCKEY GM · SAISON RÉGULIÈRE"),make("h2",null,title),make("p",null,sub));return h}
-function gmCalendar(g){const w=make("div","gm-stat-wrap"),human=gmLocalTeam(g).code;w.append(gmStatsHeader("Calendrier",g.calendar.length+" journées · "+g.config.games+" matchs par équipe"));const tools=make("div","gm-cal-tools"),select=make("select"),list=make("div","gm-cal-list");select.setAttribute("aria-label","Filtrer le calendrier");for(const [v,l] of [["all","Toutes les équipes"],["mine","Mon équipe"]]){const o=make("option",null,l);o.value=v;select.append(o)}tools.append(select);w.append(tools,list);function draw(){list.replaceChildren();for(const d of g.calendar){const block=make("section","gm-cal-day"),head=make("div","gm-cal-dayhead"),finished=d.matches.every(m=>m.status==="completed"||m.status==="final"||Array.isArray(m.score));head.append(make("strong",null,"JOUR "+d.day),make("span",null,finished?"Terminé":d.day===g.day+1?"Prochaine journée":"À venir"));block.append(head);const games=make("div","gm-cal-games");for(const m of d.matches.filter(m=>select.value==="all"||m.teams.includes(human))){const row=make("div","gm-cal-match"+(m.teams.includes(human)?" mine":""));const score=Array.isArray(m.score)&&m.score.length===2?m.score.join(" – "):"VS";row.append(gmTeamMark(m.teams[0]),make("strong","gm-cal-score",score),gmTeamMark(m.teams[1]));games.append(row)}block.append(games);list.append(block)}}select.addEventListener("change",draw);draw();return w}
+function gmCalendarMatchPanel(m,g,dayNumber){
+ const panel=make("section","gm-cal-detail"),teams=m.teams.map(c=>g.teams.find(t=>t.code===c)),done=m.status==="completed";
+ const top=make("div","gm-cal-detail-head"),title=make("div","gm-cal-detail-title");
+ title.append(make("small",null,"JOUR "+dayNumber+" · "+(done?"MATCH TERMINÉ":m.status==="live"?"MATCH EN COURS":"APERÇU DU MATCH")));
+ const matchup=make("div","gm-cal-detail-match");
+ teams.forEach((t,i)=>{const side=make("div","gm-cal-detail-side");side.append(franchiseLogo(t.code),make("strong",null,t.code),make("b",null,Array.isArray(m.score)?String(m.score[i]):"—"));matchup.append(side);if(i===0)matchup.append(make("span","gm-cal-detail-dash","–"))});
+ title.append(matchup);top.append(title,action("Fermer","secondary",()=>{calendarSelected=null;renderCalendar()}));panel.append(top);
+ if(!done&&!m.periods?.length){panel.append(make("p","gm-cal-empty","Les statistiques et le sommaire seront disponibles après le match."));return panel}
+ const periods=make("div","gm-cal-periods");periods.append(make("strong",null,"DÉROULEMENT DU MATCH"));
+ for(const p of m.periods||[]){const line=make("div","gm-cal-period"),label=make("b",null,p.label==="PROL."?"Prolongation":p.label==="TAB"?"Tirs de barrage":p.label);line.append(label);
+  if(p.dice){const dice=make("span","gm-cal-period-dice",p.dice.map((d,i)=>m.teams[i]+" "+d+(p.mods?" ("+(p.mods[i]>=0?"+":"")+p.mods[i]+")":"")).join(" · "));line.append(dice)}
+  line.append(make("strong",null,(p.goals||[0,0]).join(" – ")));periods.append(line)}
+ panel.append(periods);
+ if((m.periods||[]).some(p=>p.scoring||p.label==="TAB"))panel.append(gmGoalSummary(m));
+ panel.append(gmMatchScoring(m,g),gmMatchGoalies(m));
+ return panel
+}
+let calendarSelected=null;
+function gmCalendar(g){
+ const w=make("div","gm-stat-wrap"),human=gmLocalTeam(g).code;
+ w.append(gmStatsHeader("Calendrier",g.calendar.length+" journées · "+g.config.games+" matchs par équipe"));
+ const tools=make("div","gm-cal-tools"),select=make("select"),list=make("div","gm-cal-list");
+ select.setAttribute("aria-label","Filtrer le calendrier");
+ for(const [v,l] of [["all","Toutes les équipes"],["mine","Mon équipe"]]){const o=make("option",null,l);o.value=v;select.append(o)}
+ tools.append(select);w.append(tools,list);
+ function draw(){
+  list.replaceChildren();
+  for(const d of g.calendar){
+   const block=make("section","gm-cal-day"),head=make("div","gm-cal-dayhead"),finished=d.matches.every(m=>m.status==="completed"||m.status==="final");
+   const played=d.matches.filter(m=>m.status==="completed").length;
+   head.append(make("strong",null,"JOUR "+d.day),make("span",null,finished?"✓ Journée terminée":d.day===g.day+1?"Prochaine journée":played?played+" / "+d.matches.length+" matchs terminés":"À venir"));
+   block.append(head);const games=make("div","gm-cal-games");
+   for(const m of d.matches.filter(m=>select.value==="all"||m.teams.includes(human))){
+    const key=d.day+"|"+m.teams.join("-"),selected=calendarSelected===key,done=m.status==="completed",live=m.status==="live";
+    const row=make("div","gm-cal-match"+(m.teams.includes(human)?" mine":"")+(selected?" selected":"")+(done?" is-done":live?" is-live":""));
+    row.setAttribute("role","button");row.setAttribute("tabindex","0");row.setAttribute("aria-expanded",String(selected));
+    const left=make("div","gm-cal-team-side");left.append(franchiseLogo(m.teams[0]),make("strong",null,m.teams[0]));
+    const right=make("div","gm-cal-team-side");right.append(franchiseLogo(m.teams[1]),make("strong",null,m.teams[1]));
+    const score=Array.isArray(m.score)?m.score.join(" – "):"VS";
+    row.append(left,make("strong","gm-cal-score",score),right);
+    const status=make("small","gm-cal-card-status",done?"TERMINÉ":live?(m.periods?.length>=3?"PROLONGATION / TAB":"EN COURS"):"À VENIR");row.append(status);
+    const open=()=>{calendarSelected=selected?null:key;draw()};
+    row.addEventListener("click",open);row.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+    games.append(row);
+   }
+   block.append(games);
+   if(calendarSelected?.startsWith(d.day+"|")){const m=d.matches.find(x=>d.day+"|"+x.teams.join("-")===calendarSelected);if(m)block.append(gmCalendarMatchPanel(m,g,d.day))}
+   list.append(block);
+  }
+ }
+ function renderCalendar(){draw()}
+ select.addEventListener("change",()=>{calendarSelected=null;draw()});draw();return w
+}
 function gmStandings(g){const w=make("div","gm-stat-wrap");w.append(gmStatsHeader("Classement",g.teams.length+" franchises · "+g.config.qualifiers+" places en séries"));const table=make("table","gm-standing-table"),thead=make("thead"),hr=make("tr");for(const l of ["#","Équipe","PJ","V","D","DP","BP","BC","DIFF","PTS"])hr.append(make("th",null,l));thead.append(hr);table.append(thead);const body=make("tbody"),teams=[...g.teams].sort((a,b)=>b.standings.points-a.standings.points||a.standings.played-b.standings.played||b.standings.wins-a.standings.wins||(b.standings.gf-b.standings.ga)-(a.standings.gf-a.standings.ga)||a.code.localeCompare(b.code));teams.forEach((t,i)=>{const st=t.standings,tr=make("tr",(t.human?"mine ":"")+(i<g.config.qualifiers?"qualified":""));tr.append(make("td","gm-rank",String(i+1)));const team=make("td");team.append(gmTeamMark(t.code,GM_STANDING_NAMES[t.code]||lookup(t.code)?.[1]||t.code));tr.append(team);for(const v of [st.played,st.wins,st.losses,st.otLosses,st.gf,st.ga,st.gf-st.ga,st.points])tr.append(make("td",null,String(v)));body.append(tr)});table.append(body);const scroll=make("div","gm-standing-scroll");scroll.append(table);w.append(scroll,make("p","muted","Trait vert : position donnant accès aux séries. DP : défaites en prolongation ou tirs de barrage. Le classement évoluera avec les résultats des matchs."));return w}
 
 const CARD_SOURCE="Hockeynetic · identités LNH 2026-27 / cotes et salaires de test";
@@ -1537,4 +1589,45 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
  .gm-reveal[data-team] .gm-card-stat b{font-size:clamp(19px,5.3vw,24px)}
 }
 @media(prefers-reduced-motion:reduce){.gm-reveal[data-team] .gm-card-stat{transition:none}}
+
+/* Calendrier Hockey GM · cartes interactives et fiche de match */
+.gm-cal-list{gap:15px}
+.gm-cal-day{border:1px solid #bfd0dc;border-radius:15px;background:linear-gradient(145deg,#f8fbfd,#eaf2f7);box-shadow:0 5px 16px #001d3020}
+.gm-cal-dayhead{padding:12px 16px;background:linear-gradient(100deg,#07334f,#155a78);color:#fff;font-size:12px;letter-spacing:.5px}
+.gm-cal-games{gap:10px;padding:11px}
+.gm-cal-match{position:relative;min-height:76px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);padding:13px 12px 25px;cursor:pointer;transition:transform .15s,border-color .15s,box-shadow .15s;box-shadow:0 2px 7px #00314d10}
+.gm-cal-match:hover,.gm-cal-match:focus-visible{transform:translateY(-2px);border-color:#2686ad;box-shadow:0 5px 13px #00314d20;outline:none}
+.gm-cal-match.selected{border:2px solid #0c789f;background:#e5f5fb;box-shadow:0 0 0 3px #0c789f20}
+.gm-cal-match.is-done .gm-cal-score{color:#087a58;font-weight:900}
+.gm-cal-match.is-live{border-color:#d58b25;background:#fff9ec}
+.gm-cal-team-side{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;color:#07334f;font-size:13px;font-weight:850}
+.gm-cal-team-side img{width:36px;height:36px;object-fit:contain;flex:none}
+.gm-cal-card-status{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:9px;font-weight:900;letter-spacing:1px;color:#668091}
+.gm-cal-match.is-done .gm-cal-card-status{color:#087a58}
+.gm-cal-match.is-live .gm-cal-card-status{color:#a76300}
+.gm-cal-detail{margin:0 11px 12px;padding:16px;border:1px solid #b8cedb;border-radius:13px;background:linear-gradient(145deg,#fff,#f0f6fa);color:#07334f;box-shadow:inset 0 1px #fff}
+.gm-cal-detail-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:12px}
+.gm-cal-detail-title>small{font-size:10px;letter-spacing:1.3px;font-weight:900;color:#668091}
+.gm-cal-detail-match{display:flex;align-items:center;gap:14px;margin-top:8px}
+.gm-cal-detail-side{display:flex;align-items:center;gap:8px;font-size:16px}
+.gm-cal-detail-side img{width:38px;height:38px;object-fit:contain}
+.gm-cal-detail-side b{font-size:22px;color:#0b789e}
+.gm-cal-detail-dash{font-weight:900;color:#8ba1af}
+.gm-cal-periods{display:grid;gap:6px;margin:12px 0;padding:12px;border-radius:10px;background:#e7f0f5}
+.gm-cal-periods>strong{font-size:10px;letter-spacing:1px;color:#547184}
+.gm-cal-period{display:grid;grid-template-columns:90px 1fr auto;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid #d1e0e8;font-size:12px}
+.gm-cal-period:last-child{border-bottom:0}
+.gm-cal-period-dice{color:#607b8d;font-size:11px}
+.gm-cal-empty{padding:12px;border-radius:9px;background:#eaf2f7;color:#557080}
+.gm-cal-detail .gm-goal-summary{margin-top:12px}
+@media(max-width:600px){
+ .gm-cal-games{grid-template-columns:1fr;padding:8px}
+ .gm-cal-match{min-height:68px;padding:9px 8px 23px}
+ .gm-cal-team-side{font-size:12px;gap:5px}
+ .gm-cal-team-side img{width:30px;height:30px}
+ .gm-cal-detail{margin:0 8px 9px;padding:11px}
+ .gm-cal-detail-head{align-items:center}
+ .gm-cal-period{grid-template-columns:72px 1fr auto;font-size:11px}
+ .gm-cal-period-dice{font-size:10px}
+}
 </style></html>
