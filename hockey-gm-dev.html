@@ -197,6 +197,23 @@
 .gm-board-live .gm-event-teaser{font-size:10px}
 .gm-board-live .gm-event-back button{padding:8px;font-size:12px}
 }
+
+/* Correctif mobile : l'en-tête du sommaire calendrier doit rester dans sa carte. */
+.gm-cal-detail{box-sizing:border-box;width:calc(100% - 22px);max-width:100%;min-width:0;overflow:hidden}
+.gm-cal-detail-head{min-width:0;max-width:100%;flex-wrap:wrap;align-items:flex-start}
+.gm-cal-detail-title{min-width:0;max-width:100%;flex:1 1 240px}
+.gm-cal-detail-match{min-width:0;max-width:100%;flex-wrap:wrap;gap:8px}
+.gm-cal-detail-head>button{box-sizing:border-box;flex:0 0 auto;max-width:100%;white-space:nowrap}
+@media(max-width:600px){
+ .gm-cal-detail{width:calc(100% - 16px);padding:11px}
+ .gm-cal-detail-head{display:flex;flex-direction:column;align-items:stretch;gap:9px}
+ .gm-cal-detail-title{width:100%;flex:1 1 auto}
+ .gm-cal-detail-match{gap:6px;flex-wrap:wrap}
+ .gm-cal-detail-side{gap:5px;font-size:14px}
+ .gm-cal-detail-side img{width:30px;height:30px}
+ .gm-cal-detail-side b{font-size:19px}
+ .gm-cal-detail-head>button{align-self:flex-end;width:auto;min-width:88px;padding:8px 14px;font-size:12px}
+}
 </style>
 <style>[hidden]{display:none!important}.gm-home{padding:28px 0}.gm-home-intro{margin-bottom:24px}.gm-home-intro h2{font-size:clamp(25px,5vw,42px);margin:8px 0}.gm-home-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.gm-home-options button{display:grid;gap:16px;text-align:left;border:1px solid #285875;border-radius:14px;background:linear-gradient(135deg,#08263b,#165a7b);color:white;padding:32px;min-height:190px}.gm-home-options button:hover{border-color:#d9b56a;box-shadow:0 6px 20px #08263b22}.gm-home-options strong{font-size:26px}.gm-home-options small{color:#b9d9e7;letter-spacing:1px}.gm-home-options span{font-size:14px}#gm-return{margin-bottom:18px}#setup.setup-grid{grid-template-columns:minmax(0,1fr)!important}#setup .teams-panel{grid-column:1!important;grid-row:2!important}#setup .sticky{grid-column:1!important;grid-row:3!important;position:static!important;width:100%!important;max-width:none!important}#setup .panel{min-width:0!important}@media(max-width:650px){.gm-home-options{grid-template-columns:1fr}.gm-home-options button{min-height:145px;padding:22px}}</style><style id="gm-config-game-style">
 #create-view .gm-config{background:linear-gradient(135deg,#071e30,#103b53);color:#f1f8fc;border:1px solid #27566c;padding:clamp(16px,3vw,32px);box-shadow:0 12px 30px #09283e25}
