@@ -1690,4 +1690,53 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
 .gm-cal-list .gm-cal-match.is-live .gm-cal-card-status{color:#ffd47e!important}
 .gm-cal-list .gm-cal-match.selected .gm-cal-card-status{color:#d8f6ff!important}
 
+
+/* Classement : harmonisation complète avec le thème sombre Hockey GM */
+.gm-stat-wrap .gm-standing-scroll{
+ background:linear-gradient(145deg,#0d344e,#08283f)!important;
+ border:1px solid #32627c!important;
+ border-radius:13px!important;
+ box-shadow:inset 0 1px #ffffff12,0 6px 16px #00152145!important;
+}
+.gm-stat-wrap .gm-standing-table{
+ background:transparent!important;
+ color:#f2f8fc!important;
+}
+.gm-stat-wrap .gm-standing-table th{
+ background:linear-gradient(100deg,#071f33,#125879)!important;
+ color:#fff!important;
+ border-bottom:1px solid #39718d!important;
+}
+.gm-stat-wrap .gm-standing-table td{
+ background:linear-gradient(90deg,#123e59,#0e334c)!important;
+ color:#edf6fb!important;
+ border-bottom:1px solid #31566d!important;
+}
+.gm-stat-wrap .gm-standing-table tbody tr:nth-child(even) td{
+ background:linear-gradient(90deg,#153f59,#10344c)!important;
+}
+.gm-stat-wrap .gm-standing-table td:last-child{
+ background:linear-gradient(145deg,#174f70,#103b59)!important;
+ color:#8de2ff!important;
+ font-weight:900!important;
+}
+.gm-stat-wrap .gm-standing-table tbody tr.mine td,
+.gm-stat-wrap .gm-standing-table tbody tr.mine:nth-child(even) td{
+ background:linear-gradient(100deg,#07547b,#0b4165)!important;
+ color:#fff!important;
+ border-bottom-color:#287da2!important;
+}
+.gm-stat-wrap .gm-standing-table tbody tr.mine td:last-child{
+ background:linear-gradient(145deg,#087da7,#075078)!important;
+ color:#fff!important;
+}
+.gm-stat-wrap .gm-standing-table .qualified .gm-rank{
+ box-shadow:inset 4px 0 #43d39b!important;
+ color:#a5f3d0!important;
+}
+.gm-stat-wrap .gm-standing-table .gm-stat-team,
+.gm-stat-wrap .gm-standing-table .gm-stat-team strong{color:#fff!important}
+.gm-stat-wrap .gm-standing-table .gm-rank{color:#d8eaf4!important}
+.gm-stat-wrap>p.muted{color:#b7d0dd!important}
+
 </style></html>
