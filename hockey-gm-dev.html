@@ -1662,4 +1662,32 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
 @media(max-width:600px){
  .gm-cal-detail{background:linear-gradient(145deg,#0d3853,#08283f)}
 }
+
+/* Correctif contraste : toutes les cartes du calendrier restent foncées, y compris celles de votre équipe */
+.gm-cal-list .gm-cal-match,
+.gm-cal-list .gm-cal-match.mine{
+ background:linear-gradient(145deg,#123e59 0%,#0a2d46 100%) !important;
+ border:1px solid #39718d !important;
+ color:#f4f9fc !important;
+}
+.gm-cal-list .gm-cal-match.selected,
+.gm-cal-list .gm-cal-match.mine.selected{
+ background:linear-gradient(135deg,#087da7 0%,#075078 55%,#103b5a 100%) !important;
+ border:2px solid #72d5f2 !important;
+ color:#fff !important;
+ box-shadow:0 0 0 3px #4bc5ed35,inset 0 1px #ffffff25,0 5px 14px #00152180 !important;
+}
+.gm-cal-list .gm-cal-match .gm-cal-team-side,
+.gm-cal-list .gm-cal-match .gm-cal-team-side strong,
+.gm-cal-list .gm-cal-match .gm-cal-score{color:#f4f9fc !important}
+.gm-cal-list .gm-cal-match .gm-cal-card-status{color:#b9d5e2 !important}
+.gm-cal-list .gm-cal-match.is-done .gm-cal-score,
+.gm-cal-list .gm-cal-match.is-done .gm-cal-card-status{color:#75e2b8 !important}
+.gm-cal-list .gm-cal-match.is-live,
+.gm-cal-list .gm-cal-match.mine.is-live{background:linear-gradient(135deg,#64491f,#3b321f)!important;border-color:#e3aa4d!important}
+.gm-cal-list .gm-cal-match.is-live .gm-cal-team-side,
+.gm-cal-list .gm-cal-match.is-live .gm-cal-score{color:#fff7e7!important}
+.gm-cal-list .gm-cal-match.is-live .gm-cal-card-status{color:#ffd47e!important}
+.gm-cal-list .gm-cal-match.selected .gm-cal-card-status{color:#d8f6ff!important}
+
 </style></html>
