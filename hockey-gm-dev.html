@@ -1281,6 +1281,20 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key.startsWith(PREFIX))
 
 <style id="gm-online-username-game-labels">.gm-stat-team{flex-wrap:wrap}.gm-team-online-user{display:block;flex-basis:100%;font-size:9px!important;line-height:1.05;color:#8ce0c0!important;font-weight:850;letter-spacing:.01em;text-align:center;white-space:nowrap}</style>
 
+
+<style id="gm-draft-order-dark-cards">
+/* Cartes de l'ordre du repêchage : contraste adapté au thème Hockey GM */
+.gm-order-row{background:linear-gradient(135deg,#123b55 0%,#08283f 100%)!important;border:1px solid #37647d!important;color:#f5fbff!important;box-shadow:inset 0 1px 0 #ffffff12,0 3px 8px #00152235}
+.gm-order-row.mine{background:linear-gradient(135deg,#174b69 0%,#0b304a 100%)!important;border:1px solid #e2bd69!important;box-shadow:inset 0 0 0 1px #e2bd6922,0 0 0 1px #e2bd6918}
+.gm-order-rank{color:#fff!important;text-shadow:0 1px 3px #001522}
+.gm-order-team strong{color:#fff!important}
+.gm-order-team small{color:#c2d9e7!important}
+.gm-order-row .gm-order-logo{background:transparent!important}
+.gm-order-info{background:#092b43!important;border-color:#37647d!important}
+.gm-order-info>summary{color:#f5fbff!important}
+.gm-order-info .gm-order-row{border-radius:8px}
+.gm-before-choices{color:#c2d9e7!important}
+</style>
 </body>
 <style id="gm-order-clean-logos">.gm-order-row .gm-order-logo{display:flex;align-items:center;justify-content:center;width:100%;height:42px;background:transparent;border:0;overflow:visible}.gm-order-row .gm-order-logo .gm-franchise-logo{display:block;width:40px;height:40px;object-fit:contain;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important}.gm-order-row{grid-template-columns:28px 46px minmax(0,1fr) auto}@media(max-width:350px){.gm-order-row{grid-template-columns:22px 34px minmax(0,1fr) auto}.gm-order-row .gm-order-logo .gm-franchise-logo{width:32px;height:32px}}
 /* Final mobile overrides, after all desktop styles */
