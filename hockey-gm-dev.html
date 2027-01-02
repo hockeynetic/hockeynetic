@@ -845,6 +845,7 @@ function cardRow(p,team,showLineup=false){const tr=make("div","gm-player");const
 const GM_PHOTO_EXCEPTIONS={"8473503":"https://assets.nhle.com/mugs/nhl/latest/8473503.png","8477992":"https://assets.nhle.com/mugs/nhl/latest/8477992.png","8480950":"https://assets.nhle.com/mugs/nhl/latest/8480950.png"};
 // Portraits officiels confirmés pour les entraîneurs-chefs. Les autres conservent les initiales jusqu'à validation de leur portrait.
 const GM_COACH_PHOTOS={
+
 "ANA":"https://media.d3.nhle.com/image/private/t_w_720/f_auto/prd/jfykg4knjx1zz3cuvyur.jpg",
 "CAR":"https://media.d3.nhle.com/image/private/t_w_720/f_auto/prd/lueql8eead41i6jpotkq.jpg",
 "CGY":"https://media.d3.nhle.com/image/private/t_ratio3_4-size20/f_auto/prd/zwe4qyhw3bcmvhffx4z1.jpg",
@@ -864,7 +865,19 @@ const GM_COACH_PHOTOS={
 "LAK":"https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/ltsir7sblenbc3fw4xir.jpg",
 "BUF":"https://media.d3.nhle.com/image/private/t_ratio1_1-size30/f_auto/prd/xdl4mjkt8hm3a1rkxg0e.jpg",
 "MTL":"https://media.d3.nhle.com/image/private/t_ratio3_4-size20/dpr_2.0/f_auto/prd/z8lmmxon7rrqlkssnz3o.jpg",
-"MIN":"https://media.d3.nhle.com/image/private/t_w_720/f_auto/prd/rnudblyqbmrq3tynfyiw.jpg"
+"MIN":"https://media.d3.nhle.com/image/private/t_w_720/f_auto/prd/rnudblyqbmrq3tynfyiw.jpg",
+"CBJ":"https://media.d3.nhle.com/image/private/t_w_720/f_auto/prd/oovxpxnpjat3bme9aegy.jpg",
+"EDM":"https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/v1782227313/prd/ibjh4pfpizcufdrdohov.jpg",
+"NSH":"https://media.d3.nhle.com/image/private/t_ratio3_4-size20/f_auto/prd/mhxulafug32q4cqbwlsw.jpg",
+"SJS":"https://s.hdnux.com/photos/01/40/16/43/25225426/3/rawImage.jpg",
+"SEA":"https://media.d3.nhle.com/image/private/t_ratio16_9-size50/prd/olrrnlseqmykihj76lzm.png",
+"STL":"https://media.d3.nhle.com/image/private/t_ratio1_1-size20/prd/ui0w6uflwngoocebjkhh",
+"TBL":"https://assets-cms.thescore.com/uploads/image/file/823663/w640xh480_GettyImages-2257313999.jpg?ts=1772066621",
+"TOR":"https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/prd/iod5lpnqd4n9onsxzewq.jpg",
+"UTA":"https://www.sltrib.com/resizer/v2/26H2O3KTAND3XATTAPP5N57IRI.jpg?auth=c22c88953ef35e77f708a2b1696ea6e51b97c8d84c9c95c718014c80d2a43091&quality=88&width=1200",
+"VAN":"https://s.yimg.com/ny/api/res/1.2/PgaJ95QLvp.Q27NN.J7WEQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MDtjZj13ZWJw/https%3A/media.zenfs.com/en/ftw_outdoors_usa_today_article_609/1897f584958b7599e006a3be997de137",
+"VGK":"https://media.d3.nhle.com/image/private/t_ratio16_9-size20/f_auto/prd/kr69hcpupwh6ofvurnc3.jpg",
+"WPG":"https://media.d3.nhle.com/image/private/t_ratio3_4-size20/f_auto/prd/nu8s3fsejuruxfnbt1ol.jpg"
 };
 function draftPhoto(p){if(p.pos==="C")return GM_COACH_PHOTOS[p.nhlTeam]||null;if(!p.id.startsWith("nhl-"))return null;const id=p.id.slice(4);if(!/^\d+$/.test(id)||!p.nhlTeam||! /^[A-Z]{3}$/.test(p.nhlTeam))return null;return GM_PHOTO_EXCEPTIONS[id]||"https://assets.nhle.com/mugs/nhl/20262027/"+p.nhlTeam+"/"+id+".png"}
 function draftPhotoFallback(p){if(!p.id.startsWith("nhl-"))return null;const id=p.id.slice(4);return /^\d+$/.test(id)?"https://assets.nhle.com/mugs/nhl/latest/"+id+".png":null}
