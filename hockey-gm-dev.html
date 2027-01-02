@@ -437,7 +437,63 @@ body:has(#detail-view:not([hidden])) .foot{color:#a9c6d8}
  .gm-prematch-goalie-status{font-size:9px;padding:4px 7px}
  .gm-prematch-disclosure-count{white-space:normal;text-align:center}
 }
-</style><style id="gm-ai-philosophy-style">.ai-philosophy{display:flex;align-items:center;gap:10px;min-width:0;padding:10px 12px;border:1px solid #ffffff1c;border-radius:10px;background:linear-gradient(110deg,#123d55,#102c40)}.ai-philosophy-badge{flex:none;border-radius:20px;background:#2d7597;color:#fff;padding:6px 10px;font-size:11px;font-weight:850}.ai-philosophy small{color:#c6dbe7;font-size:11px;line-height:1.35}</style><style id="gm-prematch-goalie-fatigue-style">.gm-prematch-goalie{grid-template-columns:42px minmax(0,1fr);align-items:center;column-gap:10px;padding:10px}.gm-prematch-goalie-info{gap:5px}.gm-prematch-goalie-info .gm-prematch-goalie-load{font-size:11px;color:#d5e6f1}.gm-prematch-goalie-status{grid-column:2;white-space:normal;line-height:1.25}.gm-prematch-goalie-status.tired{background:#9b741d35;border:1px solid #d6a83e55;color:#ffd36b!important}.gm-prematch-goalie-status.rested{background:#247c5830;border:1px solid #55bd8b40;color:#8ef0b9!important}.gm-prematch-goalie-info .gm-prematch-goalie-rating{font-size:13px;color:#f5f9fc;letter-spacing:.02em}.gm-prematch-goalie-info .gm-prematch-goalie-load{font-size:11px;color:#d5e6f1}.gm-prematch-goalie-threshold{display:block;font-size:11px;color:#a9c7d9;margin-top:2px}</style><style>.gm-match-confirmations{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0 14px;padding:10px;background:#102b40;border:1px solid #45657a;border-radius:12px}.gm-match-confirmations>strong{grid-column:1/-1;font-size:11px;letter-spacing:.08em;color:#c5dced}.gm-match-confirmation{display:grid;grid-template-columns:28px auto 1fr;align-items:center;gap:6px;min-width:0;padding:7px;background:#1a3a50;border:1px solid #ffffff20;border-radius:8px}.gm-match-confirmation img{width:26px;height:26px;object-fit:contain}.gm-match-confirmation strong{font-size:12px}.gm-match-confirmation span{font-size:10px;text-align:right;color:#ffd27a}.gm-match-confirmation.confirmed{border-color:#4fb58a66}.gm-match-confirmation.confirmed span{color:#8de5b8}.gm-match-confirmation.waiting{border-color:#e4ad4b77}.gm-match-confirmation.waiting span{color:#ffd27a}@media(max-width:420px){.gm-match-confirmations{grid-template-columns:1fr}.gm-match-confirmations>strong{grid-column:auto}}</style></head>
+</style><style id="gm-ai-philosophy-style">.ai-philosophy{display:flex;align-items:center;gap:10px;min-width:0;padding:10px 12px;border:1px solid #ffffff1c;border-radius:10px;background:linear-gradient(110deg,#123d55,#102c40)}.ai-philosophy-badge{flex:none;border-radius:20px;background:#2d7597;color:#fff;padding:6px 10px;font-size:11px;font-weight:850}.ai-philosophy small{color:#c6dbe7;font-size:11px;line-height:1.35}</style><style id="gm-prematch-goalie-fatigue-style">.gm-prematch-goalie{grid-template-columns:42px minmax(0,1fr);align-items:center;column-gap:10px;padding:10px}.gm-prematch-goalie-info{gap:5px}.gm-prematch-goalie-info .gm-prematch-goalie-load{font-size:11px;color:#d5e6f1}.gm-prematch-goalie-status{grid-column:2;white-space:normal;line-height:1.25}.gm-prematch-goalie-status.tired{background:#9b741d35;border:1px solid #d6a83e55;color:#ffd36b!important}.gm-prematch-goalie-status.rested{background:#247c5830;border:1px solid #55bd8b40;color:#8ef0b9!important}.gm-prematch-goalie-info .gm-prematch-goalie-rating{font-size:13px;color:#f5f9fc;letter-spacing:.02em}.gm-prematch-goalie-info .gm-prematch-goalie-load{font-size:11px;color:#d5e6f1}.gm-prematch-goalie-threshold{display:block;font-size:11px;color:#a9c7d9;margin-top:2px}</style><style>.gm-match-confirmations{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0 14px;padding:10px;background:#102b40;border:1px solid #45657a;border-radius:12px}.gm-match-confirmations>strong{grid-column:1/-1;font-size:11px;letter-spacing:.08em;color:#c5dced}.gm-match-confirmation{display:grid;grid-template-columns:28px auto 1fr;align-items:center;gap:6px;min-width:0;padding:7px;background:#1a3a50;border:1px solid #ffffff20;border-radius:8px}.gm-match-confirmation img{width:26px;height:26px;object-fit:contain}.gm-match-confirmation strong{font-size:12px}.gm-match-confirmation span{font-size:10px;text-align:right;color:#ffd27a}.gm-match-confirmation.confirmed{border-color:#4fb58a66}.gm-match-confirmation.confirmed span{color:#8de5b8}.gm-match-confirmation.waiting{border-color:#e4ad4b77}.gm-match-confirmation.waiting span{color:#ffd27a}@media(max-width:420px){.gm-match-confirmations{grid-template-columns:1fr}.gm-match-confirmations>strong{grid-column:auto}}</style><style>
+/* Séries éliminatoires : affichage compact façon tableau de jeu */
+.gm-po{gap:10px}
+.gm-po-bilan{gap:8px;padding:11px;border-radius:12px}
+.gm-po-bilan h2{font-size:21px;margin:0}
+.gm-po-bilan>p{font-size:12px;opacity:.8}
+.gm-po-bilan-card{gap:6px;padding:9px;border-radius:9px}
+.gm-po-bilan-card .gm-match-score{display:grid;grid-template-columns:1fr;gap:4px;margin:2px 0}
+.gm-po-bilan-card .gm-match-side{display:grid;grid-template-columns:28px minmax(0,1fr) auto;grid-template-rows:1fr;align-items:center;justify-items:start;gap:7px;min-height:38px;padding:5px 9px;border-radius:7px;border-top-width:2px;box-shadow:none}
+.gm-po-bilan-card .gm-match-side img{width:27px;height:27px;filter:none}
+.gm-po-bilan-card .gm-match-side strong{font-size:12px;letter-spacing:.04em}
+.gm-po-bilan-card .gm-match-side b{font-size:21px;line-height:1}
+.gm-po-bilan-card>strong{font-size:12px;text-align:left}
+.gm-po-bilan-card .gm-po-elimination{text-align:left;font-size:10px}
+.gm-po-bilan-history{gap:4px}
+.gm-po-bilan-history span{padding:4px 6px;font-size:10px}
+.gm-po-live-centre{gap:8px}
+.gm-po-live-centre>h3{font-size:16px}
+.gm-po-live-centre>p{font-size:11px}
+.gm-po-live-card{gap:6px;padding:9px;border-radius:10px}
+.gm-po-live-card .gm-match-score{display:grid;grid-template-columns:1fr;gap:4px;margin:0}
+.gm-po-live-card .gm-match-side{display:grid;grid-template-columns:28px minmax(0,1fr) auto;grid-template-rows:1fr;align-items:center;justify-items:start;gap:7px;min-height:38px;padding:5px 9px;border-radius:7px;border-top-width:2px;box-shadow:none}
+.gm-po-live-card .gm-match-side img{width:27px;height:27px;filter:none}
+.gm-po-live-card .gm-match-side strong{font-size:12px;letter-spacing:.02em}
+.gm-po-live-card .gm-match-side b{font-size:21px;line-height:1}
+.gm-po-live-top small{font-size:9px}
+.gm-po-live-top strong{font-size:11px}
+.gm-po-live-leader{font-size:10px;text-align:left}
+.gm-po-live-status{font-size:9px}
+.gm-po-live-periods span{font-size:9px;padding:3px 5px}
+.gm-po-live-card .gm-po-bilan-history span{font-size:9px;padding:3px 5px}
+.gm-po-bracket{gap:8px}
+.gm-po-round{min-width:0}
+.gm-po-pair{padding:5px}
+.gm-po-team{gap:5px;padding:5px}
+.gm-po-team img{width:22px;height:22px}
+@media(min-width:720px){
+ .gm-po-bilan{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gm-po-bilan>small,.gm-po-bilan>h2,.gm-po-bilan>p{grid-column:1/-1}
+ .gm-po-live-centre{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gm-po-live-centre>h3,.gm-po-live-centre>p{grid-column:1/-1}
+}
+@media(max-width:600px){
+ .gm-po{gap:8px}
+ .gm-po-bilan{padding:9px;gap:7px}
+ .gm-po-bilan h2{font-size:18px}
+ .gm-po-bilan-card,.gm-po-live-card{padding:7px;gap:5px}
+ .gm-po-bilan-card .gm-match-side,.gm-po-live-card .gm-match-side{grid-template-columns:24px minmax(0,1fr) auto;min-height:33px;padding:4px 7px;gap:5px}
+ .gm-po-bilan-card .gm-match-side img,.gm-po-live-card .gm-match-side img{width:23px;height:23px}
+ .gm-po-bilan-card .gm-match-side strong,.gm-po-live-card .gm-match-side strong{font-size:11px}
+ .gm-po-bilan-card .gm-match-side b,.gm-po-live-card .gm-match-side b{font-size:19px}
+ .gm-po-bilan-card>small{font-size:9px}
+ .gm-po-live-top{gap:4px}
+ .gm-po-live-top small{font-size:8px}
+ .gm-po-live-top strong{font-size:10px}
+}
+</style></head>
 <body>
 <header><div class="head"><div class="brand">HOCKEYNETIC<span>Hockey GM</span></div><a class="back" href="index.html">← Hockeynetic</a></div></header>
 <section class="hero"><div><span class="tag">Développement · v0.3.1</span><h1>Hockey GM</h1><p>Bâtissez votre franchise. Affrontez des DG aux stratégies distinctes. Visez le championnat.</p></div></section>
